@@ -5,7 +5,7 @@ import AuthorBox from "@/components/AuthorBox";
 import { PLAN_FEES, yen, ruleCheckedOn } from "@/data/fees";
 
 // 各社の解約・休会に関する「公式サイトに書かれていた内容」。
-// 出所は各レビューページの実査記録、または本ページ作成時(2026年9月22日)・2026年10月21日・2026年11月13日・2026年11月14日・2026年11月18日・2026年11月19日の公式サイト実査。
+// 出所は各レビューページの実査記録、または本ページ作成時(2026年9月22日)・2026年10月21日・2026年11月13日・2026年11月14日・2026年11月18日・2026年11月19日・2026年11月30日（ムスベル）の公式サイト実査。
 // 確認できなかった社は空欄にせず「公式サイトで確認できず」と書く(推測で埋めない)。
 
 // マリッジプロの成婚料は data/fees.ts の PLAN_FEES から表示する（金額を直書きしない）。
@@ -179,7 +179,7 @@ const faqs = [
   },
   {
     q: "クーリング・オフは結婚相談所でも使えますか？",
-    a: `使えます。契約書面（法定書面）を受け取った日から数えて8日以内であれば、理由を問わず契約を解除でき、支払った金額は全額返金されます。当サイトが実査した24社のうち、8日間のクーリング・オフを公式サイトに明記していたのは${withCooling}社でした。なおムスベルは「プラスコース（ご家族へのサポート含む）」について14日以内と公表しており（2026年9月22日確認）、これは法定の8日を上回る自主的な設定です。`,
+    a: `使えます。契約書面（法定書面）を受け取った日から数えて8日以内であれば、理由を問わず契約を解除でき、支払った金額は全額返金されます。当サイトが実査した24社のうち、8日間のクーリング・オフを公式サイトに明記していたのは${withCooling}社でした。なおムスベルは「プラスコース（ご家族へのサポート含む）」について14日以内と公表しており（${ruleCheckedOn("musbell")}に公式サイトで確認）、これは法定の8日を上回る自主的な設定です。`,
   },
   {
     q: "公式サイトに「中途解約しても返金しません」と書かれていました。その記載に従う必要がありますか？",
@@ -210,7 +210,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-09-22",
-  dateModified: "2026-11-26",
+  dateModified: "2026-11-30",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/kaiyaku/",
 };
 
@@ -236,7 +236,7 @@ export default function KnowledgeKaiyaku() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           結婚相談所の解約・返金は法律で上限が決まっている｜24社の公表実態
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月26日</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月30日</p>
 
         <div className="rounded-2xl overflow-hidden mb-8">
           {/* eslint-disable-next-line @next/next/no-img-element */}

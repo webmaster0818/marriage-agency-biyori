@@ -180,6 +180,10 @@ for (const r of ["/knowledge/seikon-ritsu", "/review/partner-agent"]) UPDATED[r]
 for (const r of ["/knowledge/seikon-ritsu", "/review/partner-agent"]) UPDATED[r] = "2026-11-29";
 // 2026-11-28 12:00: ウェルスマ 有料オプション4種・営業時間/定休日FAQ・Trustindex 175件・IBJ 229件（公式/各媒体 11/28確認）
 UPDATED["/review/wellsma"] = "2026-11-28";
+// 2026-11-30: スマリッジは公式が引き続きメンテナンス表示（第一報のまま）→告知の確認日を 11/30 に。IBJメンバーズ・ムスベルの料金を公式で再照合し一致→FEE_CHECKED 11-30
+// （/compare/ibj-vs-musbell/ の 8/3・10/23 直書きを FEE_CHECKED 由来に。ムスベルの確認日を出す比較ページ・サンマリエのレビュー・/compare/cheap/ も追従）。
+// /knowledge/seikon-ritsu/ の P!っと・ベルロード（8/6）・IBJメンバーズ（1月）を公式で照合し一致→RATE_CHECKED 11-30。/knowledge/kaiyaku/ のムスベル 9/22 直書きを RULE_CHECKED 由来に（11-30 再照合）
+for (const r of ["/review/smartread", "/compare/ibj-vs-musbell", "/compare/cheap", "/compare/sunmarie-vs-musbell", "/compare/tulip-vs-musbell", "/compare/musbell-vs-ringbell", "/review/sunmarie", "/knowledge/seikon-ritsu", "/knowledge/kaiyaku"]) UPDATED[r] = "2026-11-30";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [

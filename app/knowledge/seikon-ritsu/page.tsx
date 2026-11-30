@@ -28,9 +28,9 @@ const rows: Row[] = [
   { slug: "en-konkatsu", name: "エン婚活エージェント", value: "30%・27%（旧ページの表記）", scope: "公式トップ・料金・よくある質問には成婚率の記載がありません。公式サイト内の旧ページに「6ヵ月以上活動を続けたお客様の成婚率は30%」（旧料金が載った検索対象外のページ）と「6ヵ月未満活動を続けたお客様の成婚率は27%」（料金比較が2022年1月現在のページ）の表記が残っています。算出式はいずれも「年間成婚退会者数÷毎月の平均活動会員数×100」で、分母は退会者ではなく活動中の会員です", surveyed: rateCheckedOn("en-konkatsu"), type: "条件つき", source: "https://en-konkatsu.com/difference_marriage-agency/" },
   // 2026-11-28 公式で再照合。9月の「27%（2022年10月〜2023年3月）」は現行の公式表示と一致しないため、最新期間の 21.7% に差し替え（詳細は data/fees.ts の RATE_CHECKED）
   { slug: "partner-agent", name: "パートナーエージェント", value: "21.7%", scope: "2023年4月〜2024年3月の年間成婚退会者 ÷ 年間平均在籍会員数 × 100（公式「成婚率へのこだわり」の注記）。別ページ「会員プロフィールと活動実績」には、2022年10月〜2023年3月のコンシェルジュコース・エグゼクティブコースにおける成婚退会者数 ÷ 総退会者数として49.8%の掲載があります", surveyed: rateCheckedOn("partner-agent"), type: "公表", source: "https://www.p-a.jp/visitor/method/" },
-  { slug: "ibj-members", name: "IBJメンバーズ", value: "成婚退会者の割合 1/2以上", scope: "％ではなく「割合」として公称", surveyed: "2026年1月", type: "条件つき" },
-  { slug: "bellroad", name: "ベルロード縁結びサポート", value: "非公表", scope: "％数値なし。「成婚期間平均7ヶ月」「99%がお見合い実施」を公称。成婚の定義は『互いに結婚する意思を持つこと(プロポーズの受諾)』とFAQに明記", surveyed: "2026年8月6日", type: "非公表" },
-  { slug: "pitto", name: "P!っと縁結び", value: "非公表", scope: "成婚の定義は「婚約またはそれと同等の状態」と明記", surveyed: "2026年8月6日", type: "非公表" },
+  { slug: "ibj-members", name: "IBJメンバーズ", value: "成婚退会者の割合 1/2以上", scope: "％ではなく「割合」として公称（2025年1月〜12月の主要コース実績・全退会者のうち成婚退会者の割合）", surveyed: rateCheckedOn("ibj-members"), type: "条件つき", source: "https://www.loungemembers.com/result" },
+  { slug: "bellroad", name: "ベルロード縁結びサポート", value: "非公表", scope: "％数値なし。「成婚期間平均7ヶ月」「99%がお見合い実施」を公称。成婚の定義は『互いに結婚する意思を持つこと(プロポーズの受諾)』とFAQに明記", surveyed: rateCheckedOn("bellroad"), type: "非公表", source: "https://online.bell-road.com/sitsu/" },
+  { slug: "pitto", name: "P!っと縁結び", value: "非公表", scope: "成婚の定義は「婚約」した状態、またはそれと同等の成果と明記", surveyed: rateCheckedOn("pitto"), type: "非公表", source: "https://pi-enmusubi.pipjapan.co.jp/faq" },
   { slug: "code-for-marriage", name: "Code For Marriage", value: "非公表", scope: "IBJの成婚定義に準拠", surveyed: "2026年8月17日", type: "非公表" },
   { slug: "hero-marriage", name: "ヒーローマリッジ", value: "非公表", scope: "公式サイトに数値の記載を確認できず", surveyed: "2026年7月", type: "非公表" },
   { slug: "onet", name: "オーネット", value: "非公表", scope: "公式サイトに数値の記載を確認できず（平成元年以降の成婚退会者163,031名は公表）", surveyed: "2026年10月23日", type: "非公表" },
@@ -89,7 +89,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-09-22",
-  dateModified: "2026-10-27",
+  dateModified: "2026-11-30",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/seikon-ritsu/",
 };
 
@@ -116,7 +116,7 @@ export default function KnowledgeSeikonRitsu() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           結婚相談所の成婚率は比較できない｜24社の公式表記を実査して分かったこと
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年10月27日</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月30日</p>
 
         <div className="rounded-2xl overflow-hidden mb-8">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -213,7 +213,7 @@ export default function KnowledgeSeikonRitsu() {
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">「成婚」が指す時点</h2>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            実査の中で、成婚の定義を公式に明記している相談所がありました。たとえばベルロード縁結びサポートはFAQで「<strong>互いに結婚する意思を持つこと（プロポーズの受諾）</strong>」、P!っと縁結びは「<strong>婚約またはそれと同等の状態</strong>」と定めています（いずれも2026年8月6日確認）。
+            実査の中で、成婚の定義を公式に明記している相談所がありました。たとえばベルロード縁結びサポートはFAQで「<strong>互いに結婚する意思を持つこと</strong>」（基本的には男性のプロポーズを女性が受け入れた時点）、P!っと縁結びは「<strong>『婚約』した状態</strong>」またはそれと同等の成果（結婚の口約束、同棲など）と定めています（いずれも{rateCheckedOn("bellroad")}に公式サイトで確認）。
           </p>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
             つまり<strong>入籍は成婚の条件に含まれていない</strong>のが一般的です。この点が「成婚率＝結婚できる確率」と誤解されやすい主な要因です。また、成婚後に破局した場合の扱いは数字に反映されません。
