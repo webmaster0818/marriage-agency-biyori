@@ -132,6 +132,7 @@ for (const r of ["/knowledge/kitakyushu", "/knowledge/kurashiki", "/knowledge/to
 for (const r of ["/knowledge/wakayama", "/knowledge/ichinomiya", "/knowledge/maebashi", "/knowledge/ono", "/knowledge/kitami", "/knowledge"]) UPDATED[r] = "2026-11-27";
 for (const r of ["/knowledge/kasai", "/knowledge/ogaki", "/knowledge/tomakomai", "/knowledge/jiyugaoka", "/knowledge/joetsu", "/knowledge"]) UPDATED[r] = "2026-11-28";
 for (const r of ["/knowledge/kariya", "/knowledge/mito", "/knowledge/sasebo", "/knowledge/shimonoseki", "/knowledge/ueno", "/knowledge"]) UPDATED[r] = "2026-11-29";
+for (const r of ["/knowledge/aomori", "/knowledge/shimane", "/knowledge/nakano", "/knowledge/tsubame", "/knowledge/ichinoseki", "/knowledge"]) UPDATED[r] = "2026-11-30";
 const AGENCY_UPDATED: Record<string, string> = {
   "とら婚-横浜オフィス-オタクに寄り添う結婚相談所-オタク婚活なら-a827": "2026-10-29",
   "仙台結婚相談所マリッジサンライズ-ddff": "2026-10-30",
@@ -216,6 +217,7 @@ const STATIC_ROUTES = [
   "/knowledge/wakayama", "/knowledge/ichinomiya", "/knowledge/maebashi", "/knowledge/ono", "/knowledge/kitami",
   "/knowledge/kasai", "/knowledge/ogaki", "/knowledge/tomakomai", "/knowledge/jiyugaoka", "/knowledge/joetsu",
   "/knowledge/kariya", "/knowledge/mito", "/knowledge/sasebo", "/knowledge/shimonoseki", "/knowledge/ueno",
+  "/knowledge/aomori", "/knowledge/shimane", "/knowledge/nakano", "/knowledge/tsubame", "/knowledge/ichinoseki",
   "/review/nagareyama-otakanomori", "/review/code-for-marriage", "/compare/cheap",
   "/review/niko-bridal", "/mens",
   "/area/tokyo", "/area/osaka", "/area/yokohama", "/area/nagoya", "/area/fukuoka",
