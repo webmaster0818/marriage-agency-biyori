@@ -8,7 +8,8 @@ import { rateCheckedOn } from "@/data/fees";
 type Row = { slug: string; name: string; value: string; scope: string; surveyed: string; type: "公表" | "条件つき" | "非公表"; source?: string };
 
 const rows: Row[] = [
-  { slug: "wellsma", name: "ウェルスマ", value: "86.1%", scope: "「1年以内成婚率」として公称", surveyed: "2026年7月31日", type: "公表" },
+  // 2026-12-01 公式トップの注記※1で再照合（詳細は data/fees.ts の RATE_CHECKED）
+  { slug: "wellsma", name: "ウェルスマ", value: "86.1%", scope: "「1年以内の成婚率」として公称。注記は「2025年1月〜12月の成婚退会者のうち1年以内に成婚した割合」で、分母は全退会者ではなく成婚退会者です", surveyed: rateCheckedOn("wellsma"), type: "公表", source: "https://www.wealsma.com/" },
   { slug: "excellence-aoyama", name: "エクセレンス青山", value: "85.7%", scope: "自社公称。2019年実績として掲載", surveyed: "2026年7月31日", type: "公表" },
   // 2026-10-27 公式トップ（https://prop-p.com/）の「2025年成婚率 80.4%*」と注記で確認
   { slug: "marriage-pro", name: "マリッジプロ", value: "80.4%", scope: "「2025年成婚率」として公称。注記は「2025年の成婚退会者数÷全退会者社数」（公式の表記のまま）", surveyed: "2026年10月27日", type: "公表", source: "https://prop-p.com/" },
@@ -17,13 +18,15 @@ const rows: Row[] = [
   { slug: "folli-partner", name: "東京フォリパートナー", value: "71.5%", scope: "直近1年(2025年10月〜2026年10月（2026年10月21日時点の公式表記）)の成婚退会者 ÷ 全退会者(相談所以外での成婚を除く)", surveyed: "2026年7月31日", type: "公表" },
   // 2026-10-27 公式「よくある質問」（https://n-otakanomori.com/faq/）の【2025年実績】【2026年実績（10月現在）】で確認
   { slug: "nagareyama-otakanomori", name: "流山おおたかの森の相談所", value: "68.4%", scope: "2025年の成婚退会者13名 ÷（成婚退会者13名＋成婚以外の退会者6名）。IBJの基準で算出と公式に記載。2026年（10月現在）は13 ÷ 18 = 72.2%と別掲", surveyed: "2026年10月27日", type: "公表", source: "https://n-otakanomori.com/faq/" },
-  { slug: "bridal-tulip", name: "ブライダルチューリップ", value: "60%以上", scope: "自社公称(算出の定義は公式ページに記載)", surveyed: "2026年7月", type: "公表" },
+  // 2026-12-01 公式トップで再照合。注記は「1年以内の成婚率70%以上」に付くもので、60%以上そのものに期間の注記はない（詳細は data/fees.ts の RATE_CHECKED）
+  { slug: "bridal-tulip", name: "ブライダルチューリップ", value: "60%以上", scope: "自社公称。公式トップの注記では成婚率を「成婚退会者数÷全退会者数」で算出しています（60%以上の数値には対象期間の記載がありません）。あわせて、成婚退会者のうち1年以内に成婚した方の割合として「1年以内の成婚率70%以上」（2010年〜2026年1月実績）を公称しています", surveyed: rateCheckedOn("bridal-tulip"), type: "公表", source: "https://bridal-tulip.info/" },
   { slug: "niko-bridal", name: "nikoブライダル", value: "56.3%", scope: "2025年1〜12月の成婚退会人数 ÷ 全退会人数", surveyed: "2026年10月27日", type: "公表" },
   // 2026-10-27 公式トップ（https://ringbell-marriage.com/）と「よくある質問」（/faq）の注記※1で確認
   { slug: "ringbell", name: "リングベル", value: "54.8%", scope: "担当コンシェルジュが付くIBJ系プランの入会者のうち、2026年8月時点までに退会した方（成婚退会＋通常退会。休会中の方を除く）に占める成婚退会者の割合（全期間累計・自社集計）", surveyed: "2026年10月27日", type: "公表", source: "https://ringbell-marriage.com/" },
   { slug: "fiore", name: "FIORE(フィオーレ)", value: "52.0%", scope: "2012〜2025年の全退会者16,692名のうち成婚退会8,684名の割合(公式注記)", surveyed: "2026年10月14日", type: "公表" },
   { slug: "smartread", name: "スマリッジ", value: "69%", scope: "「1年以内の成婚率」として公称（2026年10月時点）。注記は「直近1年以内に成婚した会員の方を対象に算出」のみで、分母の記載なし", surveyed: "2026年10月23日", type: "公表" },
-  { slug: "naco-do", name: "naco-do(ナコード)", value: "41.3%", scope: "自社発表", surveyed: "2026年7月5日", type: "公表" },
+  // 2026-12-01 公式で再照合。7/5 の「41.3%（自社発表）」は公式サイト内で確認できないため非公表に訂正（詳細は data/fees.ts の RATE_CHECKED）
+  { slug: "naco-do", name: "naco-do(ナコード)", value: "非公表", scope: "公式サイトに成婚率の数値の記載を確認できず（「婚約までの平均期間6.6ヶ月」「成婚相手に出会うまでのデート人数 平均6.4人」は公称）", surveyed: rateCheckedOn("naco-do"), type: "非公表", source: "https://naco-do.com/" },
   // 2026-11-27 公式で再照合。7/5 の「30%以上・率そのものは非公開」は誤り→旧ページ2件の表記（30%／27%）と算出式に訂正。照合日は data/fees.ts の RATE_CHECKED
   { slug: "en-konkatsu", name: "エン婚活エージェント", value: "30%・27%（旧ページの表記）", scope: "公式トップ・料金・よくある質問には成婚率の記載がありません。公式サイト内の旧ページに「6ヵ月以上活動を続けたお客様の成婚率は30%」（旧料金が載った検索対象外のページ）と「6ヵ月未満活動を続けたお客様の成婚率は27%」（料金比較が2022年1月現在のページ）の表記が残っています。算出式はいずれも「年間成婚退会者数÷毎月の平均活動会員数×100」で、分母は退会者ではなく活動中の会員です", surveyed: rateCheckedOn("en-konkatsu"), type: "条件つき", source: "https://en-konkatsu.com/difference_marriage-agency/" },
   // 2026-11-28 公式で再照合。9月の「27%（2022年10月〜2023年3月）」は現行の公式表示と一致しないため、最新期間の 21.7% に差し替え（詳細は data/fees.ts の RATE_CHECKED）
@@ -32,12 +35,12 @@ const rows: Row[] = [
   { slug: "bellroad", name: "ベルロード縁結びサポート", value: "非公表", scope: "％数値なし。「成婚期間平均7ヶ月」「99%がお見合い実施」を公称。成婚の定義は『互いに結婚する意思を持つこと(プロポーズの受諾)』とFAQに明記", surveyed: rateCheckedOn("bellroad"), type: "非公表", source: "https://online.bell-road.com/sitsu/" },
   { slug: "pitto", name: "P!っと縁結び", value: "非公表", scope: "成婚の定義は「婚約」した状態、またはそれと同等の成果と明記", surveyed: rateCheckedOn("pitto"), type: "非公表", source: "https://pi-enmusubi.pipjapan.co.jp/faq" },
   { slug: "code-for-marriage", name: "Code For Marriage", value: "非公表", scope: "IBJの成婚定義に準拠", surveyed: "2026年8月17日", type: "非公表" },
-  { slug: "hero-marriage", name: "ヒーローマリッジ", value: "非公表", scope: "公式サイトに数値の記載を確認できず", surveyed: "2026年7月", type: "非公表" },
+  { slug: "hero-marriage", name: "ヒーローマリッジ", value: "非公表", scope: "公式サイトに自社の成婚率の数値の記載を確認できず（成婚率の記載はIBJ成婚白書など外部データの引用のみ）", surveyed: rateCheckedOn("hero-marriage"), type: "非公表", source: "https://heromarriage.jp/" },
   { slug: "onet", name: "オーネット", value: "非公表", scope: "公式サイトに数値の記載を確認できず（平成元年以降の成婚退会者163,031名は公表）", surveyed: "2026年10月23日", type: "非公表" },
   { slug: "zwei", name: "ツヴァイ", value: "非公表", scope: "公式サイトに数値の記載を確認できず（2025年の成婚組数3,628組は公表）", surveyed: "2026年10月23日", type: "非公表" },
   { slug: "sunmarie", name: "サンマリエ", value: "非公表", scope: "公式サイトに数値の記載を確認できず", surveyed: "2026年9月6日", type: "非公表" },
   { slug: "musbell", name: "ムスベル", value: "非公表", scope: "公式サイトに数値の記載を確認できず", surveyed: "2026年10月23日", type: "非公表" },
-  { slug: "seven", name: "結婚相談所セブン", value: "非公表", scope: "公式サイトに数値の記載を確認できず", surveyed: "2026年5月", type: "非公表" },
+  { slug: "seven", name: "結婚相談所セブン", value: "非公表", scope: "公式サイトに数値の記載を確認できず", surveyed: rateCheckedOn("seven"), type: "非公表", source: "https://seven-007.net/" },
 ];
 
 const published = rows.filter((r) => r.type === "公表").length;
@@ -89,7 +92,7 @@ const articleJsonLd = {
   author: { "@type": "Organization", name: "ムスビバ編集部" },
   publisher: { "@type": "Organization", name: "ムスビバ" },
   datePublished: "2026-09-22",
-  dateModified: "2026-11-30",
+  dateModified: "2026-12-01",
   mainEntityOfPage: "https://mu-su-bi-ba.com/knowledge/seikon-ritsu/",
 };
 
@@ -116,7 +119,7 @@ export default function KnowledgeSeikonRitsu() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           結婚相談所の成婚率は比較できない｜24社の公式表記を実査して分かったこと
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月30日</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月1日</p>
 
         <div className="rounded-2xl overflow-hidden mb-8">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -200,7 +203,7 @@ export default function KnowledgeSeikonRitsu() {
             <div className="border border-[#E5DCCF] rounded-xl p-5">
               <h3 className="font-medium text-[#A08447] mb-2 tracking-wider">ウェルスマ 86.1%（1年以内成婚率）</h3>
               <p className="text-sm text-[#2C2C2C]/70 leading-relaxed">
-                こちらは「<strong>1年以内</strong>成婚率」という別の指標です。活動期間で区切った数字なので、退会者ベースの成婚率とは分母の考え方が異なります。
+                こちらは「<strong>1年以内</strong>成婚率」という別の指標です。公式トップの注記は「<strong>2025年1月〜12月の成婚退会者のうち1年以内に成婚した割合</strong>」で、分母は全退会者ではなく成婚退会者です（{rateCheckedOn("wellsma")}に公式サイトで確認）。退会者ベースの成婚率とは分母の考え方が異なります。
                 エン婚活エージェントの旧ページに残る「6ヵ月以上活動を続けたお客様の成婚率は30%」も<strong>活動期間を条件とした</strong>表現で、算出式は「年間成婚退会者数÷毎月の平均活動会員数×100」と<strong>分母が活動中の会員</strong>です。退会者ベースの数字と直接は比較できません（{rateCheckedOn("en-konkatsu")}に公式サイトで確認。現在の公式トップ・料金ページには成婚率の記載がありません）。
               </p>
             </div>

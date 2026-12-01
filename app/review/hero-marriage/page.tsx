@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ReviewVoices } from "@/components/ReviewFacts";
+import { rateCheckedOn } from "@/data/fees";
 import Breadcrumb from "@/components/Breadcrumb";
 import FeePosition from "@/components/FeePosition";
 import AuthorBox from "@/components/AuthorBox";
@@ -24,7 +25,7 @@ const overview = {
   monthlyFee: "14,300円〜27,500円（税込・3プラン）",
   omiaiFee: "0円",
   matchingFee: "220,000円（税込・当社主催イベントでIBJ会員以外の方と結婚が決まった場合は50%と公式記載）",
-  successRate: "非公開（公式サイトに成婚率の数値記載なし・2026年11月11日確認）",
+  successRate: `非公開（公式サイトに成婚率の数値記載なし・${rateCheckedOn("hero-marriage")}確認）`,
   award: "IBJの相談所ページの受賞歴：IBJ AWARD BEST ROOKIE（2023年下期・2024年上期／下期）、IBJ AWARD PREMIUM（2025年上期／下期・2026年上期）（2026年10月23日確認）",
 };
 

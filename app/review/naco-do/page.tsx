@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
-import { feeOf, yen, checkedByDate, feeCheckedOn } from "@/data/fees";
+import { feeOf, yen, checkedByDate, feeCheckedOn, rateCheckedOn } from "@/data/fees";
 import FeePosition from "@/components/FeePosition";
 import AuthorBox from "@/components/AuthorBox";
 import A8Banner from "@/components/A8Banner";
@@ -23,7 +23,7 @@ const overview = {
   monthlyFee: "16,800円（シンプルプラン）／17,600円（プレミアムプラン）",
   matchingFee: "0円",
   age: "公式に年齢層の公表なし",
-  successRate: "2026年10月14日の公式トップでは記載を確認できませんでした（7月5日確認時は41.3%・自社発表）／成婚までの平均活動期間6.6ヶ月",
+  successRate: `公式サイトに成婚率の数値の記載なし（${rateCheckedOn("naco-do")}確認）／婚約までの平均期間6.6ヶ月`,
 };
 
 const strengths = [
