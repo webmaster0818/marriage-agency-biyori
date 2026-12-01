@@ -191,6 +191,7 @@ for (const r of ["/review/smartread", "/compare/ibj-vs-musbell", "/compare/cheap
 for (const r of ["/knowledge/seikon-ritsu", "/review/naco-do", "/review/hero-marriage"]) UPDATED[r] = "2026-12-01";
 // 2026-12-01: 施主 mi26rock「aで」（kwexp の判断のお願い A）：リングベルの20代割 22,000→20,000円・男性の入会資格の上限 44→49歳（公式 FAQ・/price/20s で照合）、山梨の対象相談所一覧PDFのリンク切れ→令和8年11月12日時点版（18件・認証4件は同じ）
 for (const r of ["/review/ringbell", "/knowledge/40s", "/knowledge/50s", "/knowledge/senior", "/knowledge/tekireiki", "/compare/musbell-vs-ringbell", "/knowledge/yamanashi"]) UPDATED[r] = "2026-12-01";
+for (const r of ["/review/pitto"]) UPDATED[r] = "2026-12-02"; // 0:00受け皿強化 12/2: IBJ会員数7月末値・支払方法/成婚の定義FAQ
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [
