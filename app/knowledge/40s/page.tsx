@@ -76,7 +76,7 @@ const faqs = [
   },
   {
     q: "42歳で結婚相談所に入会できますか？年齢で料金は変わりますか？",
-    a: "多くの相談所で入会できますが、年齢で条件が変わる相談所があります。当サイトの実査では、リングベルの入会資格は男性20〜44歳・女性20〜39歳で、42歳の女性は対象外でした（2026年10月26日公式確認）。Bridalチューリップは42歳以上を別プランとしており、入会金は150,800円（42歳未満のプランは105,000円）でした（2026年10月21日公式確認）。入会前に公式サイトまたは無料相談でご確認ください。",
+    a: "多くの相談所で入会できますが、年齢で条件が変わる相談所があります。当サイトの実査では、リングベルの入会資格は男性20〜49歳・女性20〜39歳で、42歳の女性は対象外でした（2026年12月1日公式確認）。Bridalチューリップは42歳以上を別プランとしており、入会金は150,800円（42歳未満のプランは105,000円）でした（2026年10月21日公式確認）。入会前に公式サイトまたは無料相談でご確認ください。",
   },
   {
     q: "40代の成婚率は公表されていますか？",
@@ -245,7 +245,7 @@ export default function Knowledge40s() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>相談所</th><th className={th}>公表内容</th><th className={th}>確認日</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/review/bridal-tulip/" className="text-[#A08447] underline">Bridalチューリップ</Link></td><td className={td}>42歳以上は専用プラン（入会金150,800円・月会費11,250円・お見合い料8,800円／件）。42歳未満のプランは入会金105,000円。公式「お客様の声」205件のうち40代は65件（男性48件・女性17件、当サイト集計）</td><td className={td}>2026年10月21日・25日</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/review/ringbell/" className="text-[#A08447] underline">リングベル</Link></td><td className={td}>入会資格は男性20〜44歳・女性20〜39歳（男性は年収500万円以上）。42歳の場合、男性は対象、女性は対象外</td><td className={td}>2026年10月26日</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/review/ringbell/" className="text-[#A08447] underline">リングベル</Link></td><td className={td}>入会資格は男性20〜49歳・女性20〜39歳（男性は年収500万円以上）。42歳の場合、男性は対象、女性は対象外</td><td className={td}>2026年12月1日</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/review/fiore/" className="text-[#A08447] underline">フィオーレ</Link></td><td className={td}>年代別の成婚率として「40〜44歳50.6%／45〜49歳47.7%」（全体は52.0%）を掲載。年代別の数値は集計期間・分母の記載なし</td><td className={td}>2026年11月11日</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/review/nagareyama-otakanomori/" className="text-[#A08447] underline">流山おおたかの森結婚相談所</Link></td><td className={td}>公式掲載の成婚者の声37件のうち、40代は3件（当サイト集計）</td><td className={td}>2026年10月27日</td></tr>
                 </tbody>

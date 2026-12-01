@@ -19,7 +19,7 @@ const overview = {
   initialFee: "55,000〜242,000円（入会金・ベーシック55,000円／ハイブリッド88,000円／コミットメント242,000円・税込／2026年11月21日公式確認）",
   monthlyFee: "17,600円（全プラン共通・税込）",
   matchingFee: "109,800〜220,000円（ベーシック109,800円／ハイブリッド・コミットメント220,000円・成婚退会時・税込）",
-  age: "入会資格は男性20〜44歳・女性20〜39歳（男性は年収500万円以上）",
+  age: "入会資格は男性20〜49歳・女性20〜39歳（男性は年収500万円以上）",
   successRate: "54.8%（担当コンシェルジュが付くIBJ系プランの入会者のうち、2026年8月時点までの退会者に占める成婚退会者の割合・全期間累計・自社集計）",
 };
 
@@ -45,7 +45,7 @@ const pros = [
 ];
 
 const cons = [
-  "入会資格に年齢の上限（男性44歳・女性39歳）と、男性の年収条件（500万円以上）がある",
+  "入会資格に年齢の上限（男性49歳・女性39歳）と、男性の年収条件（500万円以上）がある",
   "月会費は全プランとも17,600円のため、毎月の費用を確かめたうえで申し込む必要がある",
   "成婚料はハイブリッド・コミットメントプランで22万円",
 ];
@@ -61,7 +61,7 @@ const faqs = [
   },
   {
     q: "リングベルの入会条件はありますか？",
-    a: "公式サイトでは、独身の方（独身証明書の提出が全員必須）、男性は満20歳以上44歳以下・女性は満20歳以上39歳以下、男性は年収500万円以上かつ安定した職業の方を入会資格としており、入会時に審査があります（公式サイト記載・2026年10月26日確認）。必要書類は身分証明書・独身証明書・住民票のほか、男性は収入証明書が必須です。",
+    a: "公式サイトでは、独身の方（独身証明書の提出が全員必須）、男性は満20歳以上49歳以下・女性は満20歳以上39歳以下、男性は年収500万円以上かつ安定した職業の方を入会資格としており、入会時に審査があります（公式サイト記載・2026年12月1日確認）。必要書類は身分証明書・独身証明書・住民票のほか、男性は収入証明書が必須です。",
   },
   {
     q: "リングベルの「オンライン結婚相談所」とはどのようなサービスですか？",
@@ -130,7 +130,7 @@ export default function RingbellReview() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>特徴</strong>：IBJ加盟のオンライン結婚相談所で、入会手続きからサポートまでオンラインで完結します。担当コンシェルジュへのLINE相談は全プラン無制限です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：入会金55,000円〜＋月会費17,600円＋成婚料109,800円〜です（プラン別・2026年11月21日公式確認）。ベーシックプランで1年で成婚した場合の総額目安は<strong>約376,000円</strong>です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>注意点</strong>：入会資格は男性20〜44歳・女性20〜39歳で、男性は年収500万円以上が条件です。月会費は全プラン17,600円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>注意点</strong>：入会資格は男性20〜49歳・女性20〜39歳で、男性は年収500万円以上が条件です。月会費は全プラン17,600円です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適している方</strong>：来店せずにオンラインで活動したい方、お住まいの地域を問わずIBJの会員から相手を探したい方、お見合い料をかけずに活動したい方です。</span></li>
           </ul>
           <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本ページの料金等は当サイトの調査・公表情報にもとづく目安です（2026年時点）。最新かつ正確な数値・契約条件は<strong>公式サイトおよび無料相談</strong>で必ずご確認ください。</p>
@@ -232,7 +232,7 @@ export default function RingbellReview() {
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">ベーシック</td><td className="px-4 py-3">入会金55,000円／月会費17,600円／成婚料109,800円</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">ハイブリッド</td><td className="px-4 py-3">入会金88,000円／月会費17,600円／成婚料220,000円</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">コミットメント</td><td className="px-4 py-3">入会金242,000円／月会費17,600円／成婚料220,000円</td></tr>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">共通</td><td className="px-4 py-3">お見合い料なし（公式記載）・20代割（入会時点で20〜29歳の方は入会金から22,000円割引）・休会中の月会費2,200円・契約期間1年（自動更新・更新料なし）</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">共通</td><td className="px-4 py-3">お見合い料なし（公式記載）・20代割（入会時点で20〜29歳の方は入会金から20,000円割引）・休会中の月会費2,200円・契約期間1年（自動更新・更新料なし）</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">1年活動の総額目安（成婚なし）</td><td className="px-4 py-3">ベーシック: 約266,200円（55,000＋17,600×12）／ハイブリッド: 約299,200円</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">1年で成婚した場合の総額目安</td><td className="px-4 py-3 font-medium">ベーシック: 約376,000円（上記＋成婚料109,800）／ハイブリッド: 約519,200円</td></tr>
               </tbody>

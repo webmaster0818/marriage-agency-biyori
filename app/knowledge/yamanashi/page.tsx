@@ -6,7 +6,7 @@ import AuthorBox from "@/components/AuthorBox";
 // 事実はすべて一次情報から転記（2026-11-20 確認）。
 // ・20代の初期費用支援（対象者・最大10万円・対象期間・利用の流れ）：婚活やまなし「【20代応援】婚活スタート！最大10万円サポート」、山梨県 報道発表（令和8年7月17日）
 // ・補助の仕組み（県に登録した民間相談所が初期費用を免除・割引し、県が10分の10・1人10万円まで補助）、相談所の登録要件（連盟加盟100社以上・専任担当者・成婚料と月会費の設定）：山梨県「縁結び応援事業費補助金について」・同交付要綱
-// ・対象結婚相談所の数18件・第三者認証の取得4件：山梨県「縁結び応援事業費補助金の対象となる結婚相談所（令和8年9月28日時点）」PDFの掲載を当サイトが数えた値
+// ・対象結婚相談所の数18件・第三者認証の取得4件：山梨県「縁結び応援事業費補助金の対象となる結婚相談所（令和8年11月12日時点）」PDFの掲載を当サイトが数えた値
 // ・やまなし縁結び応援センター（相談無料・所在地・電話・開所時間・予約制・運営受託）：婚活やまなし「やまなし縁結び応援ネットワーク」、同ページ掲載のセンターのチラシ（PDF）
 // ・ネットワークの構築（令和5年度）・センターの業務内容：山梨県「令和7年度やまなし縁結び応援ネットワーク運営業務委託仕様書」。受託者：同 選定結果一覧表。令和8年度の受託者：令和8年度やまなし結婚支援コーディネーターチラシ
 // ・結婚支援コーディネーターの役割と担当地区：令和8年度やまなし結婚支援コーディネーターチラシ（PDF）
@@ -20,7 +20,7 @@ import AuthorBox from "@/components/AuthorBox";
 const SUPPORT_URL = "https://www.pref.yamanashi.jp/kekkon-portal/jigyo/oshirase/oshirase097.html";
 const HOJYO_URL = "https://www.pref.yamanashi.jp/kosodate/enmusubihojyokin.html";
 const YOUKOU_URL = "https://www.pref.yamanashi.jp/documents/126441/kouhuyoukou.pdf";
-const LIST_URL = "https://www.pref.yamanashi.jp/documents/126743/kekkonsoudanjyoichiran260928.pdf";
+const LIST_URL = "https://www.pref.yamanashi.jp/documents/126743/kekkonsoudanjyoichiran261112.pdf";
 const RELEASE_URL = "https://www.pref.yamanashi.jp/release/kosodate/0807/enmusubihojyokin.html";
 const NETWORK_URL = "https://www.pref.yamanashi.jp/kekkon-portal/enmusubi-ouen-nw.html";
 const CENTER_PDF_URL = "https://www.pref.yamanashi.jp/documents/113220/r7enmusubicenter.pdf";
@@ -122,7 +122,7 @@ export default function KnowledgeYamanashi() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県内に在住または在勤する<strong>20歳以上29歳以下</strong>の未婚の方が、県に登録された民間結婚相談所に新規入会すると、入会料・登録料などの初期費用が<strong>最大10万円</strong>割り引かれます。対象は<strong>令和8年7月1日〜令和9年2月28日</strong>の入会です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>対象の結婚相談所は<strong>{agencyCount}件</strong>です（令和8年9月28日時点）。割り引かれるのは初期費用だけで、月会費と成婚料は各社の料金どおりかかります。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>対象の結婚相談所は<strong>{agencyCount}件</strong>です（令和8年11月12日時点）。割り引かれるのは初期費用だけで、月会費と成婚料は各社の料金どおりかかります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>県が設置していた会員登録制の「やまなし出会いサポートセンター」は事業を終了しています。現在は、県の委託で株式会社山梨中央銀行が運営する<strong>「やまなし縁結び応援センター」が無料で相談</strong>を受けています（予約制）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>都留市・南アルプス市・北杜市・上野原市・中央市・富士河口湖町の<strong>6市町に結婚相談窓口</strong>があります。民間の結婚相談所は、当サイトが料金を確認した22社の1年総額が125,400円〜709,500円です。</span></li>
           </ul>
@@ -162,14 +162,14 @@ export default function KnowledgeYamanashi() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>県の登録要件</td><td className={td}>「やまなし縁結び応援ネットワーク」事業に協力する県内事業者であること／法人登記を行っている加盟事業者数100社以上の結婚相談所連盟団体に加入していること／専任担当者による面接等の継続的サポート体制を有し、料金体系において成婚料及び月会費を設定していること</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>努力義務</td><td className={td}>経済産業省が定める運営基準に基づく第三者認証の取得と、「婚活カウンセラー資格」の取得に努めること</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>入会後のサポート</td><td className={td}>相談所は、入会した会員が退会するまで、専任担当者による面談等の継続的なサポートを行う（交付要綱 第7条）</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>対象の相談所数</td><td className={td}>{agencyCount}件（令和8年9月28日時点）。うち第三者認証の取得が記載されているのは{certifiedCount}件（当サイトが一覧の表示を数えた値）</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}>対象の相談所数</td><td className={td}>{agencyCount}件（令和8年11月12日時点）。うち第三者認証の取得が記載されているのは{certifiedCount}件（当サイトが一覧の表示を数えた値）</td></tr>
                 </tbody>
               </table>
             </div>
             <p>
               県の一覧には、相談所名・ホームページ・保有資格・第三者認証の取得状況が五十音順で掲載されています。県内の地域の相談所のほか、オーネット・ツヴァイ（甲府店）といった全国展開の相談所の店舗も含まれています。一覧は随時更新されるため、入会を検討する際は県の最新の一覧で対象かどうかをご確認ください。当サイトでは、各社の料金や活動の進め方が自分に合うかどうかを、無料相談の段階で確かめることをおすすめします。
             </p>
-            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={HOJYO_URL} {...ext}>山梨県「縁結び応援事業費補助金について」</a>・<a href={YOUKOU_URL} {...ext}>「縁結び応援事業費補助金交付要綱」（PDF）</a>・<a href={LIST_URL} {...ext}>「縁結び応援事業費補助金の対象となる結婚相談所（令和8年9月28日時点）」（PDF）</a>（いずれも2026年11月20日確認）。</p>
+            <p className="text-xs text-[#2C2C2C]/55">出典：<a href={HOJYO_URL} {...ext}>山梨県「縁結び応援事業費補助金について」</a>・<a href={YOUKOU_URL} {...ext}>「縁結び応援事業費補助金交付要綱」（PDF）</a>・<a href={LIST_URL} {...ext}>「縁結び応援事業費補助金の対象となる結婚相談所（令和8年11月12日時点）」（PDF）</a>（いずれも2026年12月1日確認）。</p>
           </div>
         </section>
 

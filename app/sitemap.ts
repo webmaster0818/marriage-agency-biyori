@@ -189,6 +189,8 @@ for (const r of ["/review/smartread", "/compare/ibj-vs-musbell", "/compare/cheap
 // 2026-12-01: /knowledge/seikon-ritsu/ の確認日が古い5社を公式で照合（RATE_CHECKED 12-01）。naco-do の 41.3%（7/5）は公式で確認できず非公表に訂正（/review/naco-do/ の旧値の併記も削除）。
 // ウェルスマ 86.1% の定義（2025年の成婚退会者のうち1年以内に成婚した割合）・ブライダルチューリップ 60%以上の注記の範囲を是正。ヒーローマリッジ・セブンは非公表で一致
 for (const r of ["/knowledge/seikon-ritsu", "/review/naco-do", "/review/hero-marriage"]) UPDATED[r] = "2026-12-01";
+// 2026-12-01: 施主 mi26rock「aで」（kwexp の判断のお願い A）：リングベルの20代割 22,000→20,000円・男性の入会資格の上限 44→49歳（公式 FAQ・/price/20s で照合）、山梨の対象相談所一覧PDFのリンク切れ→令和8年11月12日時点版（18件・認証4件は同じ）
+for (const r of ["/review/ringbell", "/knowledge/40s", "/knowledge/50s", "/knowledge/senior", "/knowledge/tekireiki", "/compare/musbell-vs-ringbell", "/knowledge/yamanashi"]) UPDATED[r] = "2026-12-01";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [

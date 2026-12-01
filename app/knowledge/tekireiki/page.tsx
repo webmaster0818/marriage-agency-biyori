@@ -61,7 +61,7 @@ const faqs = [
   },
   {
     q: "年齢によって結婚相談所の条件は変わりますか？",
-    a: "変わる相談所があります。当サイトの実査では、リングベルは入会資格を男性20〜44歳・女性20〜39歳としており（2026年10月26日公式確認）、Bridalチューリップは42歳以上を別プランとして入会金を150,800円（42歳未満は105,000円）に設定していました（2026年10月21日公式確認）。年齢の条件は相談所ごとに異なるため、入会前に公式サイトまたは無料相談でご確認ください。",
+    a: "変わる相談所があります。当サイトの実査では、リングベルは入会資格を男性20〜49歳・女性20〜39歳としており（2026年12月1日公式確認）、Bridalチューリップは42歳以上を別プランとして入会金を150,800円（42歳未満は105,000円）に設定していました（2026年10月21日公式確認）。年齢の条件は相談所ごとに異なるため、入会前に公式サイトまたは無料相談でご確認ください。",
   },
 ];
 
@@ -188,7 +188,7 @@ export default function KnowledgeTekireiki() {
               <table className="w-full min-w-[560px] text-sm border border-[#E5DCCF]">
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className={th}>相談所</th><th className={th}>年齢による条件</th><th className={th}>確認日</th></tr></thead>
                 <tbody>
-                  <tr className="border-t border-[#E5DCCF]"><td className={td}><Link href="/review/ringbell/" className="text-[#A08447] underline">リングベル</Link></td><td className={td}>入会資格は男性20〜44歳・女性20〜39歳（男性は年収500万円以上）</td><td className={td}>2026年10月26日</td></tr>
+                  <tr className="border-t border-[#E5DCCF]"><td className={td}><Link href="/review/ringbell/" className="text-[#A08447] underline">リングベル</Link></td><td className={td}>入会資格は男性20〜49歳・女性20〜39歳（男性は年収500万円以上）</td><td className={td}>2026年12月1日</td></tr>
                   <tr className="border-t border-[#E5DCCF]"><td className={td}><Link href="/review/bridal-tulip/" className="text-[#A08447] underline">Bridalチューリップ</Link></td><td className={td}>42歳以上は専用プランで、入会金150,800円（42歳未満のプランは105,000円）</td><td className={td}>2026年10月21日</td></tr>
                 </tbody>
               </table>

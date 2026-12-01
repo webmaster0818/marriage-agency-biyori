@@ -29,7 +29,7 @@ const rows: Row[] = [
   { item: "月会費", musbell: "16,500円〜（エクセレントコースは17,000円）", ringbell: `${yen(rB.monthly)}（全プラン共通）` },
   { item: "お見合い料", musbell: "カジュアルコースは11,000円/回（他コースは無料）", ringbell: "なし（公式記載）" },
   { item: "成婚料", musbell: `${yen(mC.success)}（成婚退会時・全コース共通）`, ringbell: `${yen(rB.success)}（ベーシック）／${yen(rH.success)}（ハイブリッド・コミットメント）` },
-  { item: "対象年代", musbell: "20〜60代（中心は30代〜40代）", ringbell: "入会資格は男性20〜44歳・女性20〜39歳（男性は年収500万円以上）" },
+  { item: "対象年代", musbell: "20〜60代（中心は30代〜40代）", ringbell: "入会資格は男性20〜49歳・女性20〜39歳（男性は年収500万円以上）" },
   { item: "成婚率", musbell: "非公開", ringbell: "54.8%（担当コンシェルジュが付くIBJ系プランの入会者のうち、2026年8月時点までの退会者に占める成婚退会者の割合・自社集計）" },
 ];
 
@@ -53,7 +53,7 @@ const faqs = [
   },
   {
     q: "最終的にどちらを選べばよいですか？",
-    a: "複数連盟の会員から探したい方、対面での仲人サポートを受けたい方、40代後半以降の方にはムスベルが適しています。リングベルの入会資格は男性20〜44歳・女性20〜39歳（男性は年収500万円以上）です。この条件に当てはまり、オンラインで活動したい方、総額を抑えたい方にはリングベルが適しています。どちらも無料相談で総額の見積もりと担当者との相性を確認したうえで決めることをおすすめします。",
+    a: "複数連盟の会員から探したい方、対面での仲人サポートを受けたい方、50代以上の男性・40代以上の女性にはムスベルが適しています。リングベルの入会資格は男性20〜49歳・女性20〜39歳（男性は年収500万円以上）です。この条件に当てはまり、オンラインで活動したい方、総額を抑えたい方にはリングベルが適しています。どちらも無料相談で総額の見積もりと担当者との相性を確認したうえで決めることをおすすめします。",
   },
 ];
 
@@ -149,7 +149,7 @@ export default function MusbellVsRingbellPage() {
             <h2 className="text-lg font-medium text-[#A08447] mb-3 tracking-wider">リングベルが向いている方</h2>
             <ul className="space-y-2 text-sm text-[#2C2C2C]/70">
               <li className="flex gap-2"><span className="text-green-500 shrink-0">+</span>来店せずにオンラインで活動したい</li>
-              <li className="flex gap-2"><span className="text-green-500 shrink-0">+</span>入会資格（男性20〜44歳・女性20〜39歳）に当てはまる</li>
+              <li className="flex gap-2"><span className="text-green-500 shrink-0">+</span>入会資格（男性20〜49歳・女性20〜39歳）に当てはまる</li>
               <li className="flex gap-2"><span className="text-green-500 shrink-0">+</span>成婚まで進んだ場合の総額を抑えたい</li>
             </ul>
             <p className="mt-4 text-sm"><Link href="/review/ringbell/" className="text-[#A08447] underline">リングベルの評判・料金を詳しく見る</Link></p>

@@ -40,7 +40,7 @@ const faqs = [
   },
   {
     q: "50代でも結婚相談所に入会できますか？",
-    a: "入会できる相談所は多くありますが、年齢の上限を設けている相談所もあります。当サイトの実査では、リングベルは入会資格を男性20〜44歳・女性20〜39歳としていました（2026年10月26日公式確認）。年齢条件は相談所ごとに異なるため、入会前に公式サイトまたは無料相談でご確認ください。",
+    a: "入会できる相談所は多くありますが、年齢の上限を設けている相談所もあります。当サイトの実査では、リングベルは入会資格を男性20〜49歳・女性20〜39歳としていました（2026年12月1日公式確認）。年齢条件は相談所ごとに異なるため、入会前に公式サイトまたは無料相談でご確認ください。",
   },
   {
     q: "50代の成婚率は公表されていますか？",
@@ -156,7 +156,7 @@ export default function Knowledge50s() {
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/review/fiore/" className="text-[#A08447] underline">フィオーレ</Link></td><td className={td}>年代別の成婚率として「50歳〜38.2%」（全体は52.0%）を掲載。年代別の数値は集計期間・分母の記載なし</td><td className={td}>2026年11月11日</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/review/bridal-tulip/" className="text-[#A08447] underline">Bridalチューリップ</Link></td><td className={td}>42歳以上は専用プラン（入会金150,800円・2026年10月21日確認）。公式「お客様の声」205件のうち、50代は6件・60代は1件（当サイト集計）</td><td className={td}>2026年10月25日</td></tr>
                   <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/review/nagareyama-otakanomori/" className="text-[#A08447] underline">流山おおたかの森結婚相談所</Link></td><td className={td}>公式掲載の成婚者の声37件のうち、50代は3件・60代以上は3件</td><td className={td}>2026年10月27日</td></tr>
-                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/review/ringbell/" className="text-[#A08447] underline">リングベル</Link></td><td className={td}>入会資格は男性20〜44歳・女性20〜39歳のため、50代は入会の対象外</td><td className={td}>2026年10月26日</td></tr>
+                  <tr className="border-t border-[#E5DCCF] align-top"><td className={td}><Link href="/review/ringbell/" className="text-[#A08447] underline">リングベル</Link></td><td className={td}>入会資格は男性20〜49歳・女性20〜39歳のため、50代は入会の対象外</td><td className={td}>2026年12月1日</td></tr>
                 </tbody>
               </table>
             </div>
