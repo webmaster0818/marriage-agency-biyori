@@ -134,6 +134,8 @@ for (const r of ["/knowledge/kasai", "/knowledge/ogaki", "/knowledge/tomakomai",
 for (const r of ["/knowledge/kariya", "/knowledge/mito", "/knowledge/sasebo", "/knowledge/shimonoseki", "/knowledge/ueno", "/knowledge"]) UPDATED[r] = "2026-11-29";
 for (const r of ["/knowledge/aomori", "/knowledge/shimane", "/knowledge/nakano", "/knowledge/tsubame", "/knowledge/ichinoseki", "/knowledge"]) UPDATED[r] = "2026-11-30";
 for (const r of ["/knowledge/tahara", "/knowledge/20s", "/knowledge/kofu", "/knowledge/yokkaichi", "/knowledge/marugame", "/knowledge"]) UPDATED[r] = "2026-12-01";
+// 2026-12-02 12:00 成長ルーチン: ベルロード 競合差分（総額表・FAQ4問）を公式で確認して反映
+UPDATED["/review/bellroad"] = "2026-12-02";
 const AGENCY_UPDATED: Record<string, string> = {
   "とら婚-横浜オフィス-オタクに寄り添う結婚相談所-オタク婚活なら-a827": "2026-10-29",
   "仙台結婚相談所マリッジサンライズ-ddff": "2026-10-30",

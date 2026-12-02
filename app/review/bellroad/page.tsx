@@ -9,9 +9,9 @@ import ReviewExtra from "@/components/ReviewExtra";
 import { WELLSMA_MEMBERS as WM, WELLSMA_IBJ_LABEL } from "@/data/wellsma";
 
 export const metadata = {
-  title: "ベルロード縁結びサポートの口コミ・評判｜口コミの掲載状況と成婚者の声6件を集計・月9,800円のサブスク婚活【2026年11月】",
+  title: "ベルロード縁結びサポートの口コミ・評判｜口コミの掲載状況と成婚者の声6件を集計・プラン別の成婚時総額・月9,800円のサブスク婚活【2026年12月】",
   description:
-    "ベルロード縁結びサポート（IBJ加盟のオンライン結婚相談所）の口コミ・評判を、口コミの掲載媒体と公式掲載の成婚者の声6件の集計で整理しています。月会費9,800円（2026年11月21日公式確認）、成婚料8万円、解約・休会規定も掲載しています。",
+    "ベルロード縁結びサポート（IBJ加盟のオンライン結婚相談所）の口コミ・評判を、口コミの掲載媒体と公式掲載の成婚者の声6件の集計で整理しています。月会費9,800円（2026年11月21日公式確認）、成婚料8万円に加え、プランと活動期間（6・7・12か月）別の成婚時総額、プラン変更・解約・休会の規定も掲載しています。",
 };
 
 const overview = {
@@ -72,7 +72,7 @@ const faqs = [
   },
   {
     q: "ベルロード縁結びサポートは店舗に行かずに活動できますか？",
-    a: "はい。検索・申し込み・仲人への相談まで全てスマートフォンで行えるオンライン完結型です。運営は滋賀県彦根市の株式会社IDMで、彦根本店と銀座営業所（いずれも予約制）もあります。支払い方法はクレジット決済のみです。",
+    a: "はい。検索・申し込み・仲人への相談まで全てスマートフォンで行えるオンライン完結型です。運営は滋賀県彦根市の株式会社IDMで、彦根本店と銀座営業所（いずれも予約制）もあります。支払い方法はクレジット決済のみで、公式「クレジット決済について」に掲載されているカードは VISA・MasterCard・JCB です（2026年12月2日確認）。",
   },
   {
     q: "解約・休会はできますか？返金はありますか？",
@@ -105,6 +105,22 @@ const faqs = [
   {
     q: "ほかの結婚相談所から乗り換えできますか？",
     a: "公式トップ（2026年11月11日確認）では乗り換えは可能としています。ただし、現在IBJ加盟の相談所に在籍している場合はアカウントが重複するため、今の相談所を退会してから入会する形になります。IBJに加盟していない相談所で活動中の方は、退会せずに入会できると記載されています。なお、IBJ加盟店であれば、どの相談所に入会しても検索できる会員とIBJアプリ・マイページの機能は同じとも説明しています。",
+  },
+  {
+    q: "途中でプランを変更できますか？",
+    a: "公式FAQ（2026年12月2日確認）では、契約期間中のプラン変更はできず、次回更新時からのプランは変更できるとしています。変更を希望する場合は、契約中のプランの満了日の7日前までに連絡が必要です。更新しない（退会する）場合の連絡期限は満了日の1日前までです。",
+  },
+  {
+    q: "担当の仲人は決まっていますか？",
+    a: "公式FAQ（2026年12月2日確認）に「担当仲人を専任でつけるものではございませんので、専任担当仲人はございません」と記載されています。相談は専用チャットまたはメールで受け付け、紹介は毎月3名（AIによる選出2名・認定仲人から1名）です。担当者との継続的な面談を重視する方は、専任担当制の仲人型相談所と比較してください。",
+  },
+  {
+    q: "プロフィール写真は必要ですか？",
+    a: "公式FAQ（2026年12月2日確認）では必須ではないとしたうえで、会員の96％以上が掲載しており、写真の有無でお相手の反応が10倍以上違うとして掲載を強くすすめています。公式「プロフィール写真について」では、全身1枚と腰から上1枚の計2枚が一般的で、会員の95％以上がスタジオなどプロが撮影した写真を用意していると案内しています。撮影同行はサービスに含まれないため、撮影費用は別途見込んでおく必要があります。",
+  },
+  {
+    q: "再婚希望・子どもがいる会員はどのくらいいますか？",
+    a: "公式「再婚希望の方へオススメできる理由」（2026年12月2日確認）に、在籍会員のうち婚歴のある女性の割合は全年代で約12％（子あり約6％・子なし約6％、40歳以下は約5％）、婚歴のある男性の割合は全年代で約14.6％（子あり約7.6％・子なし約7％、40歳以下は約4.9％）と掲載されています。集計時点と分母は明記されていないため、目安としてご覧ください。",
   },
 ];
 
@@ -143,7 +159,8 @@ const REVIEW_EXTRA = {
   ],
   "facts": [
     "料金は公式「プランと料金」ページの料金表（画像）で2026年11月21日に再確認: 1ヶ月プラン9,800円・3ヶ月プラン27,600円・6ヶ月プラン49,800円、入会金30,000円（入会時のみ）、成婚料80,000円（成婚退会時のみ）、いずれも税込。プランによるサービスの違いはありません。",
-    "公式サイトに「女性会員のデータ」「男性会員のデータ」「再婚希望の方へ」のページがあります。"
+    "公式サイトに「女性会員のデータ」「男性会員のデータ」「再婚希望の方へ」のページがあります。",
+    "公式FAQ（2026年12月2日確認）: 専任担当仲人はつかない／契約期間中のプラン変更は不可・次回更新分は満了日の7日前までに連絡／会員の96％以上がプロフィール写真を掲載。"
   ],
   "factsTitle": "ベルロード縁結びサポートの料金の再確認と公式掲載情報"
 };
@@ -161,7 +178,7 @@ export default function BellroadReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           ベルロード縁結びサポートの口コミ・評判｜月会費9,800円のサブスク婚活を公式情報で検証
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月21日（料金を2026年11月21日に公式「プランと料金」ページの料金表で再確認・変更なし。2026年11月11日に公式トップの「無料相談のよくある相談内容」から、料金が安い理由と含まれないサポート・入会までの期間・乗り換え条件をFAQに追加。料金は2026年10月24日に公式「プランと料金」ページの料金表で再確認。口コミの掲載状況と公式掲載の成婚者の声6件の集計を追加）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月2日（公式「よくある質問」「クレジット決済について」「再婚希望の方へ」「プロフィール写真について」を2026年12月2日に確認し、プラン別・活動期間別の総額表、プラン変更の期限、専任仲人の有無、写真掲載率、婚歴のある会員の割合、対応カードを追加。料金を2026年11月21日に公式「プランと料金」ページの料金表で再確認・変更なし。2026年11月11日に公式トップの「無料相談のよくある相談内容」から、料金が安い理由と含まれないサポート・入会までの期間・乗り換え条件をFAQに追加。料金は2026年10月24日に公式「プランと料金」ページの料金表で再確認。口コミの掲載状況と公式掲載の成婚者の声6件の集計を追加）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-6">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -252,6 +269,28 @@ export default function BellroadReview() {
             <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">
               ※当サイトの<Link href="/compare/cheap/" className="text-[#A08447] underline">安い結婚相談所の総額比較</Link>と同じ計算方式（初期費用＋月会費×12＋成婚料）です。お見合い料0円のため活動量が増えても総額は変わりません。
             </p>
+          </div>
+          <div className="bg-[#FAFAF8] rounded-xl border border-gray-100 p-6 mt-6">
+            <h3 className="font-medium text-[#A08447] mb-3 tracking-wider">プラン別・活動期間別の総額（成婚退会した場合／成婚せず退会した場合）</h3>
+            <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-3">公式の平均成婚期間（7ヶ月・自社公称）の前後で、6・7・12か月活動した場合の総額を当サイトで計算しました。前払いプランは途中で退会しても返金がないため、3ヶ月プランで7か月活動すると9か月分（3回分）の支払いになります。</p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
+                <thead>
+                  <tr className="bg-[#F5F0EB]">
+                    <th className="px-3 py-2 text-left font-medium text-[#2C2C2C]">活動期間</th>
+                    <th className="px-3 py-2 text-center font-medium text-[#A08447]">1ヶ月プラン</th>
+                    <th className="px-3 py-2 text-center font-medium text-[#A08447]">3ヶ月プラン</th>
+                    <th className="px-3 py-2 text-center font-medium text-[#A08447]">6ヶ月プラン</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr className="border-t border-gray-50"><td className="px-3 py-2 font-medium text-[#2C2C2C]/70">6か月</td><td className="px-3 py-2 text-center">168,800円<br /><span className="text-xs text-[#2C2C2C]/50">（成婚なし 88,800円）</span></td><td className="px-3 py-2 text-center">165,200円<br /><span className="text-xs text-[#2C2C2C]/50">（成婚なし 85,200円）</span></td><td className="px-3 py-2 text-center"><strong>159,800円</strong><br /><span className="text-xs text-[#2C2C2C]/50">（成婚なし 79,800円）</span></td></tr>
+                  <tr className="border-t border-gray-50"><td className="px-3 py-2 font-medium text-[#2C2C2C]/70">7か月</td><td className="px-3 py-2 text-center"><strong>178,600円</strong><br /><span className="text-xs text-[#2C2C2C]/50">（成婚なし 98,600円）</span></td><td className="px-3 py-2 text-center">192,800円<br /><span className="text-xs text-[#2C2C2C]/50">（成婚なし 112,800円）</span></td><td className="px-3 py-2 text-center">209,600円<br /><span className="text-xs text-[#2C2C2C]/50">（成婚なし 129,600円）</span></td></tr>
+                  <tr className="border-t border-gray-50"><td className="px-3 py-2 font-medium text-[#2C2C2C]/70">12か月</td><td className="px-3 py-2 text-center">227,600円<br /><span className="text-xs text-[#2C2C2C]/50">（成婚なし 147,600円）</span></td><td className="px-3 py-2 text-center">220,400円<br /><span className="text-xs text-[#2C2C2C]/50">（成婚なし 140,400円）</span></td><td className="px-3 py-2 text-center"><strong>209,600円</strong><br /><span className="text-xs text-[#2C2C2C]/50">（成婚なし 129,600円）</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs text-[#2C2C2C]/50 mt-3 leading-relaxed">※入会金30,000円＋プラン費（1ヶ月9,800円・3ヶ月27,600円・6ヶ月49,800円）×必要回数＋成婚料80,000円（成婚退会時のみ）の単純計算です（税込・2026年12月2日に公式「よくある質問」の入会時費用 39,800円／57,600円／79,800円と整合することを確認）。太字は各期間で最も安いプランです。7か月で成婚する見込みなら1ヶ月プラン、6か月または12か月なら6ヶ月プランが安くなります。プラン変更は次回更新時から（満了日の7日前までに連絡）で、契約期間中の変更はできません。</p>
           </div>
         </section>
 
