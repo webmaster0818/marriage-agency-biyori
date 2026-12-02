@@ -198,6 +198,8 @@ for (const r of ["/review/pitto"]) UPDATED[r] = "2026-12-02"; // 0:00受け皿�
 // フォリの成婚率の算出期間表記を2025年12月〜2026年12月に、エクセレンスの男性ラグジュアリーのお見合い料（5名以降8,800円）、CfMの成婚者インタビュー3件、サンマリエ22店舗・seikon-ritsu の 1年以内成婚率86.3%（非公表は誤り）、
 // フィオーレ16店舗・12月のキャンペーン。ブライダルチューリップの期間の注記の範囲を /review/・/compare/tulip-vs-musbell/・/mens/ でも是正（saburo-2 の判断）
 for (const r of ["/review/folli-partner", "/compare/folli-vs-musbell", "/review/excellence-aoyama", "/review/code-for-marriage", "/review/sunmarie", "/compare/sunmarie-vs-musbell", "/compare/cheap", "/review/musbell", "/review/fiore", "/concierge", "/knowledge/seikon-ritsu", "/review/bridal-tulip", "/compare/tulip-vs-musbell", "/mens", ""]) UPDATED[r] = "2026-12-02";
+// 2026-12-02: 提携済み・未設置だったASPリンクの設置（PR枠・支給コードそのまま）。tomomi-2 分（norikae・marriage-pro・en-konkatsu・single-mother/father・40s・how-to-choose）と saburo-2 分（cheap・online・20s・kochi）
+for (const r of ["/knowledge/norikae", "/review/marriage-pro", "/review/en-konkatsu", "/knowledge/single-mother", "/knowledge/single-father", "/knowledge/40s", "/knowledge/how-to-choose", "/compare/cheap", "/compare/online", "/knowledge/20s", "/knowledge/kochi"]) UPDATED[r] = "2026-12-02";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [

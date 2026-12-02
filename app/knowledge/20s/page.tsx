@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import A8Banner from "@/components/A8Banner";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
 
@@ -320,6 +321,8 @@ export default function Knowledge20s() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">3.</span><span><strong>20代の女性会員の成婚までの期間と、月のお見合い件数の目安はどのくらいですか</strong>：在籍期間の長さは活動のペースで変わるため、具体的な件数と期間を聞くと、費用の総額も見積もりやすくなります。</span></li>
           </ol>
         </section>
+
+        <A8Banner ad="purekon" />
 
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">関連ページ</h2>

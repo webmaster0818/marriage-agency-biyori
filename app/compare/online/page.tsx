@@ -219,6 +219,8 @@ export default function OnlineComparePage() {
           </p>
         </section>
 
+        <A8Banner ad="smaread" />
+
         <section className="mb-10">
           <h2 className="text-xl font-light mb-4 border-l-4 border-[#A08447] pl-4 tracking-widest">各社の特徴と適している方</h2>
           <div className="space-y-4">

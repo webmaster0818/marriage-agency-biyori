@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import A8Banner from "@/components/A8Banner";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
 
@@ -264,6 +265,9 @@ export default function KnowledgeKochi() {
             <p className="text-xs text-[#2C2C2C]/55">出典：<a href={EVENT_URL} {...ext}>「高知で恋しよ!!イベント」</a>・<a href={EVENT_NEWS_URL} {...ext}>お知らせ「【11月・12月】イベント情報♪（R7マッチング率33％）」</a>・<a href={KONSAPO_URL} {...ext}>「婚活サポーター」</a>・<a href={KOTSUHI_URL} {...ext}>「令和８年度 高知県婚活交通費等助成制度」</a>・<a href={IJU_URL} {...ext}>「移住婚サポート (交通費助成あり)」</a>（いずれも2026年11月22日確認）。</p>
           </div>
         </section>
+
+        {/* 2026-12-02 移住婚サポートの項に関連（田舎婚・A8） */}
+        <A8Banner ad="inakakon" />
 
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">登録料を補助している市町村（{joseiTowns.length}市町村）</h2>

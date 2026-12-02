@@ -102,6 +102,23 @@ const ADS: Record<string, { label: string; html: string }> = {
     label: "結婚相談所比較ネット",
     html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGP+G5P3MY+1PJA+2BFWFM" rel="nofollow">簡単3STEP！お取り寄せ登録完了までたった2分</a> <img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4B8DGP+G5P3MY+1PJA+2BFWFM" alt="">`,
   },
+  // 2026-12-02 追加 saburo-2（提携済み・未設置分。支給コードそのまま・改変禁止）
+  mirayu: {
+    label: "みらいゆ結婚相談所",
+    html: `<a href="https://t.felmat.net/fmcl?ak=R12190C.1.L168562M.Z1361712" target="_blank" rel="nofollow noopener">月額5,000円から始めるタイパ・コスパ重視の婚活【みらいゆ結婚相談所】</a><img src="https://t.felmat.net/fmimp/R12190C.L168562M.Z1361712" width="1" height="1" alt="" style="border:none;" />`,
+  },
+  smaread: {
+    label: "スマリード",
+    html: `<a href="https://t.felmat.net/fmcl?ak=J112188.1.2154485Q.Z1361712" target="_blank" rel="nofollow noopener">面談参加率70%！成約率驚異の50%越えのオンライン婚活サービス【スマリード】</a><img src="https://t.felmat.net/fmimp/J112188.2154485Q.Z1361712" width="1" height="1" alt="" style="border:none;" />`,
+  },
+  inakakon: {
+    label: "田舎婚",
+    html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGQ+6KD9M+3LOM+1NJRXE" rel="nofollow">【田舎婚】</a> <img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4B8DGQ+6KD9M+3LOM+1NJRXE" alt="">`,
+  },
+  purekon: {
+    label: "ピュア婚",
+    html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGP+GF81BE+3LOM+1BMW42" rel="nofollow">恋愛経験が少ない男女専門の結婚相談所・お見合い・婚活サービスは【ピュア婚】</a> <img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4B8DGP+GF81BE+3LOM+1BMW42" alt="">`,
+  },
 };
 
 export default function A8Banner({ ad }: { ad: keyof typeof ADS | string }) {
