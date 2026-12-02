@@ -8,14 +8,18 @@ import { rateCheckedOn } from "@/data/fees";
 type Row = { slug: string; name: string; value: string; scope: string; surveyed: string; type: "公表" | "条件つき" | "非公表"; source?: string };
 
 const rows: Row[] = [
+  // 2026-12-02 公式トップ・料金ページの「1年以内の成婚率86.3%」と注記※1で照合。9/6 の「非公表」は誤りのため訂正（詳細は data/fees.ts の RATE_CHECKED）
+  { slug: "sunmarie", name: "サンマリエ", value: "86.3%", scope: "「1年以内の成婚率」として公称。注記は「2023年1月〜2024年12月の成婚退会者実績」のみで、分母（全退会者か成婚退会者か）の記載はありません", surveyed: rateCheckedOn("sunmarie"), type: "公表", source: "https://www.sunmarie.co.jp/price/" },
   // 2026-12-01 公式トップの注記※1で再照合（詳細は data/fees.ts の RATE_CHECKED）
   { slug: "wellsma", name: "ウェルスマ", value: "86.1%", scope: "「1年以内の成婚率」として公称。注記は「2025年1月〜12月の成婚退会者のうち1年以内に成婚した割合」で、分母は全退会者ではなく成婚退会者です", surveyed: rateCheckedOn("wellsma"), type: "公表", source: "https://www.wealsma.com/" },
-  { slug: "excellence-aoyama", name: "エクセレンス青山", value: "85.7%", scope: "自社公称。2019年実績として掲載", surveyed: "2026年7月31日", type: "公表" },
+  // 2026-12-02 公式「エクセレンス青山について」の注記で再照合（詳細は data/fees.ts の RATE_CHECKED）
+  { slug: "excellence-aoyama", name: "エクセレンス青山", value: "85.7%", scope: "自社公称。2019年1〜12月の実績で、男性会員を対象に「成婚退会者数÷総退会者数（成婚退会＋通常退会）」で算出（公式の注記）", surveyed: rateCheckedOn("excellence-aoyama"), type: "公表", source: "https://www.excellence-aoyama.jp/aboutus.html" },
   // 2026-10-27 公式トップ（https://prop-p.com/）の「2025年成婚率 80.4%*」と注記で確認
   { slug: "marriage-pro", name: "マリッジプロ", value: "80.4%", scope: "「2025年成婚率」として公称。注記は「2025年の成婚退会者数÷全退会者社数」（公式の表記のまま）", surveyed: "2026年10月27日", type: "公表", source: "https://prop-p.com/" },
   // 2026-11-14 公式トップ（https://marzcafe.com/）の「成婚率72.5%」と注記「※2…成婚退会者÷全退会者(2025年1月～12月)」で確認（5月の「非公表」は誤り）
   { slug: "mars-cafe", name: "マーズカフェ", value: "72.5%", scope: "2025年1〜12月の成婚退会者 ÷ 全退会者（公式トップの注記）", surveyed: "2026年11月14日", type: "公表", source: "https://marzcafe.com/" },
-  { slug: "folli-partner", name: "東京フォリパートナー", value: "71.5%", scope: "直近1年(2025年10月〜2026年10月（2026年10月21日時点の公式表記）)の成婚退会者 ÷ 全退会者(相談所以外での成婚を除く)", surveyed: "2026年7月31日", type: "公表" },
+  // 2026-12-02 公式「フォリパートナーについて」の算出期間・算出方法で再照合（詳細は data/fees.ts の RATE_CHECKED）
+  { slug: "folli-partner", name: "東京フォリパートナー", value: "71.5%", scope: "直近1年(2025年12月〜2026年12月（2026年12月2日時点の公式表記）)の成婚退会者 ÷ 全退会者(相談所以外での成婚を除く)", surveyed: rateCheckedOn("folli-partner"), type: "公表", source: "https://folli.jp/about/" },
   // 2026-10-27 公式「よくある質問」（https://n-otakanomori.com/faq/）の【2025年実績】【2026年実績（10月現在）】で確認
   { slug: "nagareyama-otakanomori", name: "流山おおたかの森の相談所", value: "68.4%", scope: "2025年の成婚退会者13名 ÷（成婚退会者13名＋成婚以外の退会者6名）。IBJの基準で算出と公式に記載。2026年（10月現在）は13 ÷ 18 = 72.2%と別掲", surveyed: "2026年10月27日", type: "公表", source: "https://n-otakanomori.com/faq/" },
   // 2026-12-01 公式トップで再照合。注記は「1年以内の成婚率70%以上」に付くもので、60%以上そのものに期間の注記はない（詳細は data/fees.ts の RATE_CHECKED）
@@ -23,7 +27,7 @@ const rows: Row[] = [
   { slug: "niko-bridal", name: "nikoブライダル", value: "56.3%", scope: "2025年1〜12月の成婚退会人数 ÷ 全退会人数", surveyed: "2026年10月27日", type: "公表" },
   // 2026-10-27 公式トップ（https://ringbell-marriage.com/）と「よくある質問」（/faq）の注記※1で確認
   { slug: "ringbell", name: "リングベル", value: "54.8%", scope: "担当コンシェルジュが付くIBJ系プランの入会者のうち、2026年8月時点までに退会した方（成婚退会＋通常退会。休会中の方を除く）に占める成婚退会者の割合（全期間累計・自社集計）", surveyed: "2026年10月27日", type: "公表", source: "https://ringbell-marriage.com/" },
-  { slug: "fiore", name: "FIORE(フィオーレ)", value: "52.0%", scope: "2012〜2025年の全退会者16,692名のうち成婚退会8,684名の割合(公式注記)", surveyed: "2026年10月14日", type: "公表" },
+  { slug: "fiore", name: "FIORE(フィオーレ)", value: "52.0%", scope: "2012〜2025年の全退会者16,692名のうち成婚退会8,684名の割合(公式注記)", surveyed: rateCheckedOn("fiore"), type: "公表", source: "https://www.total-marriage.com/" },
   { slug: "smartread", name: "スマリッジ", value: "69%", scope: "「1年以内の成婚率」として公称（2026年10月時点）。注記は「直近1年以内に成婚した会員の方を対象に算出」のみで、分母の記載なし", surveyed: "2026年10月23日", type: "公表" },
   // 2026-12-01 公式で再照合。7/5 の「41.3%（自社発表）」は公式サイト内で確認できないため非公表に訂正（詳細は data/fees.ts の RATE_CHECKED）
   { slug: "naco-do", name: "naco-do(ナコード)", value: "非公表", scope: "公式サイトに成婚率の数値の記載を確認できず（「婚約までの平均期間6.6ヶ月」「成婚相手に出会うまでのデート人数 平均6.4人」は公称）", surveyed: rateCheckedOn("naco-do"), type: "非公表", source: "https://naco-do.com/" },
@@ -34,11 +38,10 @@ const rows: Row[] = [
   { slug: "ibj-members", name: "IBJメンバーズ", value: "成婚退会者の割合 1/2以上", scope: "％ではなく「割合」として公称（2025年1月〜12月の主要コース実績・全退会者のうち成婚退会者の割合）", surveyed: rateCheckedOn("ibj-members"), type: "条件つき", source: "https://www.loungemembers.com/result" },
   { slug: "bellroad", name: "ベルロード縁結びサポート", value: "非公表", scope: "％数値なし。「成婚期間平均7ヶ月」「99%がお見合い実施」を公称。成婚の定義は『互いに結婚する意思を持つこと(プロポーズの受諾)』とFAQに明記", surveyed: rateCheckedOn("bellroad"), type: "非公表", source: "https://online.bell-road.com/sitsu/" },
   { slug: "pitto", name: "P!っと縁結び", value: "非公表", scope: "成婚の定義は「婚約」した状態、またはそれと同等の成果と明記", surveyed: rateCheckedOn("pitto"), type: "非公表", source: "https://pi-enmusubi.pipjapan.co.jp/faq" },
-  { slug: "code-for-marriage", name: "Code For Marriage", value: "非公表", scope: "IBJの成婚定義に準拠", surveyed: "2026年8月17日", type: "非公表" },
+  { slug: "code-for-marriage", name: "Code For Marriage", value: "非公表", scope: "公式サイトに自社の成婚率の数値の記載を確認できず（IBJ正規加盟店）", surveyed: rateCheckedOn("code-for-marriage"), type: "非公表", source: "https://cf-m.jp/" },
   { slug: "hero-marriage", name: "ヒーローマリッジ", value: "非公表", scope: "公式サイトに自社の成婚率の数値の記載を確認できず（成婚率の記載はIBJ成婚白書など外部データの引用のみ）", surveyed: rateCheckedOn("hero-marriage"), type: "非公表", source: "https://heromarriage.jp/" },
   { slug: "onet", name: "オーネット", value: "非公表", scope: "公式サイトに数値の記載を確認できず（平成元年以降の成婚退会者163,031名は公表）", surveyed: "2026年10月23日", type: "非公表" },
   { slug: "zwei", name: "ツヴァイ", value: "非公表", scope: "公式サイトに数値の記載を確認できず（2025年の成婚組数3,628組は公表）", surveyed: "2026年10月23日", type: "非公表" },
-  { slug: "sunmarie", name: "サンマリエ", value: "非公表", scope: "公式サイトに数値の記載を確認できず", surveyed: "2026年9月6日", type: "非公表" },
   { slug: "musbell", name: "ムスベル", value: "非公表", scope: "公式サイトに数値の記載を確認できず", surveyed: "2026年10月23日", type: "非公表" },
   { slug: "seven", name: "結婚相談所セブン", value: "非公表", scope: "公式サイトに数値の記載を確認できず", surveyed: rateCheckedOn("seven"), type: "非公表", source: "https://seven-007.net/" },
 ];
@@ -50,14 +53,14 @@ const undisclosed = rows.filter((r) => r.type === "非公表").length;
 export const metadata: Metadata = {
   title: "結婚相談所の成婚率は比較できない｜24社の公式表記を実査して分かったこと",
   description:
-    `当サイトが実査した結婚相談所24社のうち、成婚率の数値を公表しているのは${published}社でした。公表値は21.7%〜86.1%と幅があり、分母も「総退会者数」「全会員数」「上位コース限定」など各社で異なります。各社の公式表記と算出定義を確認日とともに一覧にし、成婚率の読み方と入会前の確認手順をまとめています。`,
+    `当サイトが実査した結婚相談所24社のうち、成婚率の数値を公表しているのは${published}社でした。公表値は21.7%〜86.3%と幅があり、分母も「総退会者数」「全会員数」「上位コース限定」など各社で異なります。各社の公式表記と算出定義を確認日とともに一覧にし、成婚率の読み方と入会前の確認手順をまとめています。`,
   alternates: { canonical: "/knowledge/seikon-ritsu/" },
 };
 
 const faqs = [
   {
     q: "結婚相談所の成婚率はどれくらいが普通ですか？",
-    a: `「普通」と言える基準はありません。当サイトが実査した24社では、数値を公表していたのは${published}社で、21.7%〜86.1%と3倍以上の開きがありました。ただしこの数字は横並びで比べられるものではなく、分母(総退会者数か、全会員数か、特定コースの退会者数か)と対象期間が各社で異なります。数字の大小ではなく、算出の定義まで確認したうえで判断することをおすすめします。`,
+    a: `「普通」と言える基準はありません。当サイトが実査した24社では、数値を公表していたのは${published}社で、21.7%〜86.3%と3倍以上の開きがありました。ただしこの数字は横並びで比べられるものではなく、分母(総退会者数か、全会員数か、特定コースの退会者数か)と対象期間が各社で異なります。数字の大小ではなく、算出の定義まで確認したうえで判断することをおすすめします。`,
   },
   {
     q: "成婚率の「からくり」とは何ですか？",
@@ -65,7 +68,7 @@ const faqs = [
   },
   {
     q: "成婚率を公表していない相談所は避けたほうがよいですか？",
-    a: `いいえ、そうとは限りません。当サイトの実査では、オーネット・ツヴァイ・サンマリエといった大手を含む${undisclosed}社が数値を公表していませんでした。定義が統一されていない指標を公表しないことには、合理的な理由があるとも考えられます。また、成婚の定義(婚約なのか入籍なのか)をFAQで明示している相談所は、公表の有無にかかわらず情報開示の姿勢が確認できます。`,
+    a: `いいえ、そうとは限りません。当サイトの実査では、オーネット・ツヴァイといった大手を含む${undisclosed}社が数値を公表していませんでした。定義が統一されていない指標を公表しないことには、合理的な理由があるとも考えられます。また、成婚の定義(婚約なのか入籍なのか)をFAQで明示している相談所は、公表の有無にかかわらず情報開示の姿勢が確認できます。`,
   },
   {
     q: "入会前に成婚率について何を確認すればよいですか？",
@@ -119,7 +122,7 @@ export default function KnowledgeSeikonRitsu() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           結婚相談所の成婚率は比較できない｜24社の公式表記を実査して分かったこと
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月1日</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月2日</p>
 
         <div className="rounded-2xl overflow-hidden mb-8">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -132,7 +135,7 @@ export default function KnowledgeSeikonRitsu() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>当サイトがレビューした<strong>24社のうち、成婚率の数値を公表していたのは{published}社</strong>で、{conditional}社は条件付きの表現、残り<strong>{undisclosed}社は非公表</strong>でした。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公表値は<strong>21.7%〜86.1%と3倍以上の開き</strong>があります。ただし<strong>分母や対象期間が各社で異なる</strong>ため、そのまま比較できる数字ではありません。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>公表値は<strong>21.7%〜86.3%と3倍以上の開き</strong>があります。ただし<strong>分母や対象期間が各社で異なる</strong>ため、そのまま比較できる数字ではありません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>多くの相談所で「成婚」は<strong>入籍ではなく婚約して退会すること</strong>を指します。成婚率は「結婚できた人の割合」ではなく「婚約して退会した人の割合」です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>数字そのものよりも<strong>注記</strong>が重要です。①定義 ②分母 ③対象期間 ④自分のコースが対象か、の4点を無料相談で確認することをおすすめします。</span></li>
           </ul>
@@ -197,7 +200,7 @@ export default function KnowledgeSeikonRitsu() {
             <div className="border border-[#E5DCCF] rounded-xl p-5">
               <h3 className="font-medium text-[#A08447] mb-2 tracking-wider">東京フォリパートナー 71.5%</h3>
               <p className="text-sm text-[#2C2C2C]/70 leading-relaxed">
-                「直近1年（2025年10月〜2026年10月（2026年10月21日時点の公式表記））の<strong>成婚退会者 ÷ 全退会者</strong>、ただし<strong>相談所以外での成婚を除く</strong>」と定義が明示されています。分母の考え方はパートナーエージェントの「会員プロフィールと活動実績」ページの数値（49.8%）と近い一方、対象期間が新しく、コース限定もありません。
+                「直近1年（2025年12月〜2026年12月（2026年12月2日時点の公式表記））の<strong>成婚退会者 ÷ 全退会者</strong>、ただし<strong>相談所以外での成婚を除く</strong>」と定義が明示されています。分母の考え方はパートナーエージェントの「会員プロフィールと活動実績」ページの数値（49.8%）と近い一方、対象期間が新しく、コース限定もありません。
               </p>
             </div>
             <div className="border border-[#E5DCCF] rounded-xl p-5">

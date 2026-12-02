@@ -198,7 +198,7 @@ export default function MusbellReview() {
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">初期費用</td><td className="px-4 py-3 text-center">181,500円〜（初期費用＋入会金）</td><td className="px-4 py-3 text-center">118,800円〜</td><td className="px-4 py-3 text-center">165,000円（入会金＋初期活動費）</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">会員数</td><td className="px-4 py-3 text-center">94,763人（4連盟・2024年10月時点の掲載値）</td><td className="px-4 py-3 text-center">11.7万人（IBJ会員を含む）</td><td className="px-4 py-3 text-center">101,240名（IBJ）</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">タイプ</td><td className="px-4 py-3 text-center">ハイブリッド型</td><td className="px-4 py-3 text-center">ハイブリッド型</td><td className="px-4 py-3 text-center">仲人型</td></tr>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">特徴</td><td className="px-4 py-3 text-center">4連盟を利用可能</td><td className="px-4 py-3 text-center">全国54店舗</td><td className="px-4 py-3 text-center">1981年創業・23店舗</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">特徴</td><td className="px-4 py-3 text-center">4連盟を利用可能</td><td className="px-4 py-3 text-center">全国54店舗</td><td className="px-4 py-3 text-center">1981年創業・22店舗</td></tr>
               </tbody>
             </table>
           </div>

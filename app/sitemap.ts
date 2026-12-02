@@ -192,6 +192,10 @@ for (const r of ["/knowledge/seikon-ritsu", "/review/naco-do", "/review/hero-mar
 // 2026-12-01: 施主 mi26rock「aで」（kwexp の判断のお願い A）：リングベルの20代割 22,000→20,000円・男性の入会資格の上限 44→49歳（公式 FAQ・/price/20s で照合）、山梨の対象相談所一覧PDFのリンク切れ→令和8年11月12日時点版（18件・認証4件は同じ）
 for (const r of ["/review/ringbell", "/knowledge/40s", "/knowledge/50s", "/knowledge/senior", "/knowledge/tekireiki", "/compare/musbell-vs-ringbell", "/knowledge/yamanashi"]) UPDATED[r] = "2026-12-01";
 for (const r of ["/review/pitto"]) UPDATED[r] = "2026-12-02"; // 0:00受け皿強化 12/2: IBJ会員数7月末値・支払方法/成婚の定義FAQ
+// 2026-12-02: 5社（フォリパートナー・エクセレンス青山・Code For Marriage・サンマリエ・フィオーレ）の料金・成婚率・会員数・店舗数を公式で照合（FEE_CHECKED/RATE_CHECKED 12-02）。
+// フォリの成婚率の算出期間表記を2025年12月〜2026年12月に、エクセレンスの男性ラグジュアリーのお見合い料（5名以降8,800円）、CfMの成婚者インタビュー3件、サンマリエ22店舗・seikon-ritsu の 1年以内成婚率86.3%（非公表は誤り）、
+// フィオーレ16店舗・12月のキャンペーン。ブライダルチューリップの期間の注記の範囲を /review/・/compare/tulip-vs-musbell/・/mens/ でも是正（saburo-2 の判断）
+for (const r of ["/review/folli-partner", "/compare/folli-vs-musbell", "/review/excellence-aoyama", "/review/code-for-marriage", "/review/sunmarie", "/compare/sunmarie-vs-musbell", "/compare/cheap", "/review/musbell", "/review/fiore", "/concierge", "/knowledge/seikon-ritsu", "/review/bridal-tulip", "/compare/tulip-vs-musbell", "/mens", ""]) UPDATED[r] = "2026-12-02";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [

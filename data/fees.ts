@@ -45,6 +45,10 @@
  *   お見合い料 カジュアル11,000円・成婚料330,000円）を公式で再照合し、FEES・PLAN_FEES の値はすべて一致（金額の変更なし）。
  *   /compare/ibj-vs-musbell/ の確認日の直書き（8/3・10/23）を FEE_CHECKED 由来にするため、両社の FEE_CHECKED を 2026-11-30 に更新した。
  *   スマリッジは公式サイトが引き続きメンテナンス表示（11/19 第一報のまま・運営会社ニュースにも続報なし）で料金ページを確認できないため、FEE_CHECKED は 11-15 のまま。
+ * 2026-12-02: 東京フォリパートナー（https://folli.jp/price/ ）・エクセレンス青山（https://www.excellence-aoyama.jp/price.html ）・Code For Marriage（https://cf-m.jp/price ）・
+ *   サンマリエ（https://www.sunmarie.co.jp/price/ ）・フィオーレ（https://www.total-marriage.com/pricing/ ）の料金を公式で再照合し、FEES の値はすべて一致（金額の変更なし）。
+ *   5社の FEE_CHECKED を 2026-12-02 に更新。エクセレンス青山は男性ラグジュアリーコースの5名以降のお見合い料が8,800円（女性は5,500円）で、レビューの料金表を男女別に修正。
+ *   フィオーレは 12/1〜12/28 のキャンペーンでフィオーレコースの入会登録費が0円（基準の金額は変更なし）。
  *
  * ここを作った理由: このサイトが競合に対して持っている唯一の資産は
  * 「24社の料金を同じ基準で並べたデータ」であるため、各レビューページから
@@ -106,14 +110,14 @@ export const FEE_CHECKED: Record<string, FeeChecked> = {
   "naco-do": { date: "2026-11-21" },
   seven: { date: "2026-11-21" },
   "bridal-tulip": { date: "2026-11-21" },
-  "excellence-aoyama": { date: "2026-11-21" },
+  "excellence-aoyama": { date: "2026-12-02" },
   // 2026-11-22: スマリッジは /compare/online/ で 2026-11-15 に公式料金を再照合済み（一致）。11/19 からサービス一時停止中で、
   // 11/22 時点は公式サイトがメンテナンス表示のため料金ページを確認できない。最後に確認できた 11-15 を記録する。
   smartread: { date: "2026-11-15" },
   bellroad: { date: "2026-11-21" },
   "nagareyama-otakanomori": { date: "2026-11-21" },
   "mars-cafe": { date: "2026-11-14" },
-  "code-for-marriage": { date: "2026-11-21" },
+  "code-for-marriage": { date: "2026-12-02" },
   pitto: { date: "2026-11-21" },
   wellsma: { date: "2026-11-16" },
   "niko-bridal": { date: "2026-11-21" },
@@ -122,11 +126,11 @@ export const FEE_CHECKED: Record<string, FeeChecked> = {
   musbell: { date: "2026-11-30" },
   zwei: { date: "2026-11-21" },
   onet: { date: "2026-11-21" },
-  sunmarie: { date: "2026-11-21" },
-  "folli-partner": { date: "2026-11-21" },
+  sunmarie: { date: "2026-12-02" },
+  "folli-partner": { date: "2026-12-02" },
   "ibj-members": { date: "2026-11-30" },
   "partner-agent": { date: "2026-11-21" },
-  fiore: { date: "2026-11-21" },
+  fiore: { date: "2026-12-02" },
   "marriage-pro": { date: "2026-11-21" },
   ringbell: { date: "2026-11-21" },
 };
@@ -203,12 +207,28 @@ export const RATE_CHECKED: Record<string, string> = {
   wellsma: "2026-12-01",
   // 2026-12-01: 公式トップ（https://bridal-tulip.info/ ）に「成婚率60％以上」「1年以内の成婚率70%以上」。注記は後者に付く
   //  「当相談所の『成婚退会者数/全退会者数』で算出された成婚率の内、1年以内にご成婚された方の割合（2010年～2026年1月実績）」。60%以上そのものに期間の注記はない。
-  "bridal-tulip": "2026-12-01",
+  // 2026-12-02: 公式トップを再確認し同じ記載（/review/bridal-tulip/・/compare/tulip-vs-musbell/・/mens/ に残っていた期間の注記の範囲のずれを是正）。
+  "bridal-tulip": "2026-12-02",
   // 2026-12-01: 公式サイト（https://heromarriage.jp/ ）sitemap.xml 掲載の242ページを検索。自社の成婚率の％数値なし
   //  （成婚率の記載は IBJ 成婚白書など外部データの引用のみ。トップは成婚者個人のお見合い成立率・仮交際進展率の事例）。
   "hero-marriage": "2026-12-01",
   // 2026-12-01: 公式サイト（https://seven-007.net/ ）トップ・/price/・/support/・/qa/・/greeting/ ほか wp-sitemap の固定ページに成婚率の記載なし。
   seven: "2026-12-01",
+  // 2026-12-02: 公式「フォリパートナーについて」（https://folli.jp/about/ ）・/first/・/another/ で「成婚率71.5%」「算出期間：直近1年間2025年12月～2026年12月」
+  //  「算出方法：成婚退会者÷全退会者数（相談所以外での成婚者数は除く）」。率は同じで、算出期間の表記が 10/21 時点の 2025年10月〜2026年10月から更新。
+  //  /faq/ の「成婚率はどのくらいですか？」は「2025年9月～2026年9月実績」の表記のまま。
+  "folli-partner": "2026-12-02",
+  // 2026-12-02: 公式「エクセレンス青山について」（https://www.excellence-aoyama.jp/aboutus.html ）・/reason.html に「成婚率85.7％」
+  //  「※2019年1月～12月実績 ※男性会員を対象に算出 ※算出方法：成婚退会者数 ÷ 総退会者数（成婚退会＋通常退会）」で一致。
+  "excellence-aoyama": "2026-12-02",
+  // 2026-12-02: 公式トップ（https://www.total-marriage.com/ ）「成婚率 2012年～2025年 52.0%」
+  //  「※2012年～2025年の全退会者（16,692名）のうち、当社サービスを利用して成婚退会された方（8,684名）の割合」で一致。
+  fiore: "2026-12-02",
+  // 2026-12-02: 公式トップ・/price/（https://www.sunmarie.co.jp/price/ ）に「1年以内の成婚率86.3%」と注記※1「2023年1月〜2024年12月の成婚退会者実績」。
+  //  分母の記載なし。/knowledge/seikon-ritsu/ の 9/6 の「非公表」は誤りのため訂正。
+  sunmarie: "2026-12-02",
+  // 2026-12-02: 公式サイト（https://cf-m.jp/ ）トップ・/reason・/price・/faq・/company に自社の成婚率の％数値なし（/reason の数値はIBJ全体のデータ）。
+  "code-for-marriage": "2026-12-02",
 };
 
 /** 成婚率の表記の確認日（"2026年11月27日" 形式）。記録がない社はビルドを止める */

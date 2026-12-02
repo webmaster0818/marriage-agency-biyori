@@ -132,7 +132,7 @@ const agencies: Agency[] = [
     area: ['関西', '中国', '四国', '九州'],
     ageRange: ['20代', '30代前半', '30代後半', '40代'],
     budgetCategory: 'budget',
-    features: ['全国17店舗', 'IBJ連携', '低価格', 'カウンセラー付き'],
+    features: ['全国16店舗', 'TMS連盟・コネクトシップ連携', '低価格', 'カウンセラー付き'],
     priority: ['カウンセラーのサポート', '会員数の多さ'],
     style: ['自分のペースでゆっくり', '積極的に活動'],
     screenshotSlug: 'fiore',

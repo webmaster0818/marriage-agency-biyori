@@ -100,7 +100,7 @@ export const PARTNERS: Partner[] = [
     nationwide: false,
     // 2026-10-15: 当サイトのGoogleマップ実測DBにサロンがある県だけに絞った（北海道はサロン未確認のため外した）
     prefs: ["tokyo", "osaka", "kanagawa", "aichi", "fukuoka", "hyogo", "saitama", "chiba", "kyoto", "miyagi", "hiroshima", "shizuoka"],
-    area: "全国23店舗＋オンライン相談",
+    area: "全国22店舗＋オンライン相談",
     fee: "入会金33,000円＋初期活動費132,000円／月会費18,700円／成婚料220,000円（税込）",
     point: "お見合いのセッティングを代行する、仲人型の老舗相談所です。",
   },
@@ -170,7 +170,7 @@ export const PARTNERS: Partner[] = [
     clickUrl: "https://t.felmat.net/fmcl?ak=T8680S.1.X1309788.Z1361712",
     nationwide: false,
     prefs: ["hokkaido", "miyagi", "tokyo", "chiba", "aichi", "osaka", "hyogo", "kyoto", "fukuoka"],
-    area: "全国17店舗（札幌〜大分）。無料相談は店舗またはオンライン",
+    area: "全国16店舗（札幌〜大分）。無料相談は店舗またはオンライン",
     // 2026-10-21: 公式料金表の改定を反映（フレキシブル→スマートコース 入会時126,500円・月17,600円）。
     fee: "入会時33,000〜126,500円（成婚料0円のフィオーレコースは320,100円〜）／月会費5,830〜17,600円／成婚料0〜220,000円（税込）",
     point: "AI紹介（リミテッド）・会員検索（スマート）・成婚料0円（フィオーレコース）の3タイプからコースを選べます。登録会員は75,048名（2026年7月時点）です。",

@@ -7,7 +7,7 @@ import FlowGuide from "@/components/FlowGuide";
 export const metadata = {
   title: "Code For Marriage（コードフォーマリッジ）の評判・口コミ・料金【2026年】ITエンジニア専門の結婚相談所",
   description:
-    "Code For Marriage（コードフォーマリッジ）は2022年開始のITエンジニア専門の結婚相談所です。IBJの口コミ評価4.8（13件）と、スタンダード入会費77,000円・月会費11,000円・成婚費220,000円（税込・2026年11月21日公式確認）、運営会社を掲載しています。",
+    "Code For Marriage（コードフォーマリッジ）は2022年開始のITエンジニア専門の結婚相談所です。IBJの口コミ評価4.8（13件）と、スタンダード入会費77,000円・月会費11,000円・成婚費220,000円（税込・2026年12月2日公式確認）、運営会社を掲載しています。",
   alternates: { canonical: "/review/code-for-marriage/" },
 };
 
@@ -21,8 +21,8 @@ const overview = {
   monthlyFee: "スタンダード: 11,000円（税込）／U-30: 7,700円",
   matchingFee: "220,000円（成婚退会時・税込）",
   age: "ITエンジニアの婚活に特化（公式FAQでは年齢・職業の制限なし。U-30プランは30歳以下）",
-  successRate: "非公開（IBJの成婚定義に準拠）",
-  ibjReview: "IBJの相談所ページで4.8点・13件（★5が85%・★4が15%／2026年10月28日確認）",
+  successRate: "非公表（公式サイトに自社の成婚率の数値の記載なし・2026年12月2日確認）",
+  ibjReview: "IBJの相談所ページで4.8点・13件（★5が85%・★4が15%／2026年10月28日確認・12月2日の再確認でも同じ値）",
 };
 
 const strengths = [
@@ -54,16 +54,16 @@ const pros = [
 ];
 
 const cons = [
-  "2022年開始と新しく、IBJの口コミは13件・公式の成婚者インタビューは2件と、判断材料の量はまだ多くない",
+  "2022年開始と新しく、IBJの口コミは13件・公式の成婚者インタビューは3件と、判断材料の量はまだ多くない",
   "成婚料220,000円が成婚退会時に発生する",
   "エンジニア専門のため、他業種の相談ノウハウを求める人には不向き",
-  "中途解約時は、システム利用開始後でも2万円または契約残額の20%のいずれか低い額が差し引かれる（公式FAQ）",
+  "中途解約時は、システム利用開始後は提供済みサービスの対価に相当する額と、2万円または契約残額の20%のいずれか低い額が差し引かれる（公式FAQ）",
 ];
 
 const faqs = [
   {
     q: "Code For Marriageの料金は総額いくらかかりますか？",
-    a: "公式公表の料金（税込・2026年11月21日確認）は、スタンダードプランで入会費77,000円＋月会費11,000円＋成婚費220,000円です。1年活動して成婚した場合の総額目安は約429,000円（77,000＋11,000×12＋220,000）です。30歳未満はU-30プラン（入会33,000円・月7,700円）でさらに抑えられます。最新の料金は公式サイトでご確認ください。",
+    a: "公式公表の料金（税込・2026年12月2日確認）は、スタンダードプランで入会費77,000円＋月会費11,000円＋成婚費220,000円です。1年活動して成婚した場合の総額目安は約429,000円（77,000＋11,000×12＋220,000）です。30歳以下の方はライトU-30プラン（入会33,000円・月7,700円・毎月1名限定）でさらに抑えられます。最新の料金は公式サイトでご確認ください。",
   },
   {
     q: "エンジニア以外でも入会できますか？",
@@ -75,11 +75,11 @@ const faqs = [
   },
   {
     q: "Code For Marriageの口コミ・評判はどこで確認できますか？",
-    a: "IBJの相談所ページに利用者の口コミが掲載されており、2026年10月28日時点で評価4.8点・13件（★5が85%・★4が15%）です。公式サイトの「MARRIAGE INTERVIEW」には成婚者インタビューが2件（2023年5月1日・2025年9月28日）掲載されています。件数はまだ多くないため、無料相談での相性確認とあわせてご判断ください。当サイトでは口コミの創作・転載は行っていません。",
+    a: "IBJの相談所ページに利用者の口コミが掲載されており、2026年10月28日時点で評価4.8点・13件（★5が85%・★4が15%）です。公式サイトの「MARRIAGE INTERVIEW」には成婚者インタビューが3件（2023年5月1日・2025年9月28日・2026年11月23日）掲載されています（2026年12月2日確認）。件数はまだ多くないため、無料相談での相性確認とあわせてご判断ください。当サイトでは口コミの創作・転載は行っていません。",
   },
   {
     q: "休会や中途解約はできますか？",
-    a: "公式FAQによると、休会は1回に限り連続最長3か月まで取得でき、休会期間中の月会費はかかりません（休止開始希望日の10日前までに連絡が必要）。中途解約は、システム利用開始前であれば違約金3万円を除いた支払済み料金、利用開始後は2万円または契約残額の20%のいずれか低い額を除いた額が返金されます。クーリング・オフは契約書面の受領日を含む8営業日以内です。",
+    a: "公式FAQによると、休会は1回に限り連続最長3か月まで取得でき、休会期間中の月会費はかかりません（休止開始希望日の10日前までに連絡が必要）。中途解約は、システム利用開始前であれば違約金3万円を除いた支払済み料金の全額、利用開始後は提供されたサービスの対価に相当する額と、2万円または契約残額の20%のいずれか低い額を除いた額が返金されます（2026年12月2日確認）。クーリング・オフは契約書面の受領日を含む8営業日以内です。",
   },
   {
     q: "IBJ加盟とはどういう意味ですか？",
@@ -119,7 +119,7 @@ export default function CodeForMarriageReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           Code For Marriage（コードフォーマリッジ）の評判・口コミ・料金｜ITエンジニア専門の結婚相談所
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月21日（料金は2026年11月21日、会社概要・FAQは2026年10月28日に公式サイトで、所在地・口コミ件数はIBJの相談所ページで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月2日（料金・会社概要・FAQ・成婚者インタビューの件数は2026年12月2日に公式サイトで、所在地・口コミ件数はIBJの相談所ページで確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -132,7 +132,7 @@ export default function CodeForMarriageReview() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適している方</strong>：仕事や技術の話を詳しく説明しなくても理解してくれる担当者を求めるエンジニアの方、オンライン面談を中心に活動したい方に適しています。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>注意点</strong>：口コミは13件と多くないため、無料相談での相性確認もあわせて判断材料にすることをおすすめします。</span></li>
           </ul>
-          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本ページの料金等は公式サイトの公表情報（2026年10月28日確認・税込）にもとづきます。最新かつ正確な数値・契約条件は<strong>公式サイトおよび無料相談</strong>で必ずご確認ください。</p>
+          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本ページの料金等は公式サイトの公表情報（2026年12月2日確認・税込）にもとづきます。最新かつ正確な数値・契約条件は<strong>公式サイトおよび無料相談</strong>で必ずご確認ください。</p>
         </div>
 
         <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden mb-12">
@@ -179,7 +179,7 @@ export default function CodeForMarriageReview() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">料金プランと総額の目安（税込・2026年11月21日公式確認）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">料金プランと総額の目安（税込・2026年12月2日公式確認）</h2>
           <div className="overflow-x-auto mb-4">
             <table className="w-full text-sm border border-gray-100 rounded-lg overflow-hidden">
               <tbody>
@@ -194,7 +194,7 @@ export default function CodeForMarriageReview() {
             </table>
           </div>
           <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">
-            ※料金は2026年11月21日に公式サイトの料金ページで確認しました（10月22日・10月28日の確認時から変更はありません）。公式の料金ページでは、ライトU-30・スタンダードはお見合い料無料・お申込みは月100名まで、いずれのプランもクーリング・オフと休会制度ありと記載されています。休会・中途解約の条件は下のよくある質問で公式FAQの記載をご紹介しています。仲人型の相場（<Link href="/knowledge/cost/" className="underline text-[#A08447]">料金相場の解説</Link>）と比べ、初期費用が抑えめの構成です。
+            ※料金は2026年12月2日に公式サイトの料金ページで確認しました（10月22日・10月28日・11月21日の確認時から変更はありません）。公式の料金ページでは、ライトU-30・スタンダードはお見合い料無料・お申込みは月100名まで、いずれのプランもクーリング・オフと休会制度ありと記載されています。休会・中途解約の条件は下のよくある質問で公式FAQの記載をご紹介しています。仲人型の相場（<Link href="/knowledge/cost/" className="underline text-[#A08447]">料金相場の解説</Link>）と比べ、初期費用が抑えめの構成です。
           </p>
         </section>
 
@@ -205,12 +205,12 @@ export default function CodeForMarriageReview() {
               <thead><tr className="bg-[#FAF7F2]"><th className="px-4 py-3 text-left font-medium text-[#2C2C2C]/70">掲載先</th><th className="px-4 py-3 text-left font-medium text-[#2C2C2C]/70">件数・内容（2026年10月28日確認）</th></tr></thead>
               <tbody>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3"><a href="https://www.ibjapan.com/area/tokyo/57058/review/" target="_blank" rel="nofollow noopener noreferrer" className="underline">IBJの相談所ページ（クチコミ）</a></td><td className="px-4 py-3">評価4.8点・13件。★5が85%、★4が15%</td></tr>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3">公式サイト「MARRIAGE INTERVIEW」</td><td className="px-4 py-3">成婚者インタビュー2件（2023年5月1日・2025年9月28日）</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">公式サイト「MARRIAGE INTERVIEW」</td><td className="px-4 py-3">成婚者インタビュー3件（2023年5月1日・2025年9月28日・2026年11月23日。2026年12月2日確認）</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3">IBJの相談所ページ（ブログ）</td><td className="px-4 py-3">カウンセラーブログ163件</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-[#2C2C2C]/60 leading-relaxed mb-4">※出典：<a href="https://www.ibjapan.com/area/tokyo/57058/review/" target="_blank" rel="nofollow noopener noreferrer" className="underline">IBJ公式サイト Code For Marriageのクチコミ一覧</a>（2026年10月28日に確認し、11月4日に再確認して同じ値でした）。評価点と★の割合は、IBJのクチコミ投稿者が付けた5段階評価の平均と内訳を転記したもので、当サイトによる評価ではありません。</p>
+          <p className="text-xs text-[#2C2C2C]/60 leading-relaxed mb-4">※出典：<a href="https://www.ibjapan.com/area/tokyo/57058/review/" target="_blank" rel="nofollow noopener noreferrer" className="underline">IBJ公式サイト Code For Marriageのクチコミ一覧</a>（2026年10月28日に確認し、11月4日・12月2日に再確認して同じ値でした）。評価点と★の割合は、IBJのクチコミ投稿者が付けた5段階評価の平均と内訳を転記したもので、当サイトによる評価ではありません。</p>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
             IBJの口コミには、エンジニアが結婚相手として評価される点への納得、カウンセラーの話し方や信頼感、オンライン面談を重ねて成婚に至った経緯などが書かれています（当サイトによる要約です。本文はIBJの相談所ページでご確認ください）。件数はまだ多くないため、当サイトでは以下の点もあわせて確認することをおすすめしています。
           </p>
