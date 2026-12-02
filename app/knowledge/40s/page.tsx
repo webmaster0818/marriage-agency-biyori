@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import A8Banner from "@/components/A8Banner";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
@@ -264,6 +265,8 @@ export default function Knowledge40s() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">3.</span><span><strong>40代で成婚した会員の実績はありますか</strong>：件数と時期、初婚・再婚の内訳を聞くと、その相談所の得意な層が分かります。</span></li>
           </ol>
         </section>
+
+        <A8Banner ad="rkon" />
 
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">関連ページ</h2>

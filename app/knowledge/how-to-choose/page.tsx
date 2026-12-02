@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import A8Banner from "@/components/A8Banner";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
@@ -182,6 +183,8 @@ export default function KnowledgeHowToChoose() {
             ))}
           </div>
         </section>
+
+        <A8Banner ad="hikakunet" />
 
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">関連ページ</h2>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import A8Banner from "@/components/A8Banner";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import PartnerPicks from "@/components/PartnerPicks";
@@ -180,6 +181,8 @@ export default async function AgencyPage({ params }: { params: Promise<{ slug: s
       {/* 公式情報(2026-10-30)。data/agency-official.ts に登録した店舗だけに出す(未登録の店舗は何も出力しない)。
           出典URLは文字で示し、リンクにはしない(未提携社の外部リンクはGoogleマップに限定する方針のため)。 */}
       {official && <OfficialInfo name={a.name} o={official} />}
+      {/* 2026-12-02 提携済みブランドの店舗のみ（ハッピーカムカム・A8） */}
+      {a.name.includes("ハッピーカムカム") && <A8Banner ad="happycomecome" />}
 
       <section className="mb-8">
         <h2 className="text-xl font-light mb-4 border-l-4 border-[#A08447] pl-4 tracking-widest">データで見る{a.name}</h2>

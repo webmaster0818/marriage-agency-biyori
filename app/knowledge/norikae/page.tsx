@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import A8Banner from "@/components/A8Banner";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
@@ -183,6 +184,9 @@ export default function KnowledgeNorikae() {
             中途解約の違約金の上限や、各社の解約・休会の条件は<Link href="/knowledge/kaiyaku/" className="text-[#A08447] underline">結婚相談所の解約・返金のルール</Link>、連盟ごとの違いは<Link href="/knowledge/renmei/" className="text-[#A08447] underline">連盟の違い</Link>で整理しています。
           </p>
         </section>
+
+        <A8Banner ad="minaoshi" />
+        <A8Banner ad="hajimete" />
 
         <section className="mb-12">
           <h2 className={H2}>関連ページ</h2>

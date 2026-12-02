@@ -1,4 +1,5 @@
 import Link from "next/link";
+import A8Banner from "@/components/A8Banner";
 import Breadcrumb from "@/components/Breadcrumb";
 import { feeOf, yen, checkedByDate } from "@/data/fees";
 import FeePosition from "@/components/FeePosition";
@@ -332,6 +333,8 @@ export default function MarriageProReview() {
         </section>
 
         
+
+        <A8Banner ad="marriagepro" />
 
         <section className="bg-[#333333] rounded-2xl p-10 text-white text-center mb-12">
           <h2 className="text-xl font-light mb-4 tracking-widest">マリッジプロの無料相談を予約する</h2>

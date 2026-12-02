@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import A8Banner from "@/components/A8Banner";
 import Link from "next/link";
 import Breadcrumb from "@/components/Breadcrumb";
 import AuthorBox from "@/components/AuthorBox";
@@ -198,6 +199,8 @@ export default function KnowledgeSingleFather() {
             <p className="text-xs text-[#2C2C2C]/55">※記載のない相談所が子連れの方を受け入れていないことを示すものではありません。料金・条件は変わることがあるため、各社の公式サイトと無料相談でご確認ください。</p>
           </div>
         </section>
+
+        <A8Banner ad="komochikon" />
 
         <section className="mb-12">
           <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">関連ページ</h2>

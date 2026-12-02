@@ -69,6 +69,39 @@ const ADS: Record<string, { label: string; html: string }> = {
 <img border="0" width="300" height="250" alt="" src="https://www22.a8.net/svt/bgt?aid=260731177980&wid=001&eno=01&mid=s00000021605001014000&mc=1"></a>
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B8DGP+G7GTMA+4MPE+61C2P" alt="">`,
   },
+  // 2026-12-02 追加（提携済み・未設置分。支給コードそのまま・改変禁止）
+  minaoshi: {
+    label: "結婚相談所見直しの窓口",
+    html: `<a href="https://t.felmat.net/fmcl?ak=P122171.1.71689615.Z1361712" target="_blank" rel="nofollow noopener">【60分無料相談】全国200社以上の取材実績【結婚相談所見直しの窓口】</a><img src="https://t.felmat.net/fmimp/P122171.71689615.Z1361712" width="1" height="1" alt="" style="border:none;" />`,
+  },
+  hajimete: {
+    label: "結婚相談所はじめての窓口",
+    html: `<a href="https://t.felmat.net/fmcl?ak=T12218O.1.K168963D.Z1361712" target="_blank" rel="nofollow noopener">【相談料0円】全国200社以上を取材した専門家が相談所選びをサポート【結婚相談所はじめての窓口】</a><img src="https://t.felmat.net/fmimp/T12218O.K168963D.Z1361712" width="1" height="1" alt="" style="border:none;" />`,
+  },
+  marriagepro: {
+    label: "マリッジプロ",
+    html: `<a href="https://t.felmat.net/fmcl?ak=F70598.1.31135212.Z1361712" target="_blank" rel="nofollow noopener">直問い合わせフォーム</a><img src="https://t.felmat.net/fmimp/F70598.31135212.Z1361712" width="1" height="1" alt="" style="border:none;" />`,
+  },
+  enkonkatsu: {
+    label: "エン婚活エージェント",
+    html: `<a href="https://t.felmat.net/fmcl?ak=J3044N.1.V59485Q.Z1361712" target="_blank" rel="nofollow noopener">結婚相談所をもっと始めやすく、もっと便利に。結婚相談所ならエン婚活エージェント</a><img src="https://t.felmat.net/fmimp/J3044N.V59485Q.Z1361712" width="1" height="1" alt="" style="border:none;" />`,
+  },
+  happycomecome: {
+    label: "ハッピーカムカム",
+    html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGP+GBNFOQ+40G0+5YJRM" rel="nofollow">【ハッピーカムカム】</a> <img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4B8DGP+GBNFOQ+40G0+5YJRM" alt="">`,
+  },
+  komochikon: {
+    label: "子持ち婚",
+    html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGP+GFTGX6+3LOM+1HL85U" rel="nofollow">子連れ・子持ち・シングルマザー・シングルファザー・離婚歴有り・バツイチ男女専門の結婚相談所・お見合い・婚活サービスは【子持ち婚】</a> <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4B8DGP+GFTGX6+3LOM+1HL85U" alt="">`,
+  },
+  rkon: {
+    label: "R婚",
+    html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGQ+46MUI+3LOM+NTRMQ" rel="nofollow">【R婚】</a> <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B8DGQ+46MUI+3LOM+NTRMQ" alt="">`,
+  },
+  hikakunet: {
+    label: "結婚相談所比較ネット",
+    html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGP+G5P3MY+1PJA+2BFWFM" rel="nofollow">簡単3STEP！お取り寄せ登録完了までたった2分</a> <img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4B8DGP+G5P3MY+1PJA+2BFWFM" alt="">`,
+  },
 };
 
 export default function A8Banner({ ad }: { ad: keyof typeof ADS | string }) {
