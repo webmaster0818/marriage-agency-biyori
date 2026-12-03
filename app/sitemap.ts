@@ -155,6 +155,8 @@ const AGENCY_UPDATED: Record<string, string> = {
 };
 // 2026-11-17: 提携先カード（IBJメンバーズ）の IBJ 会員数を更新した店舗ページ（data/lastmod-agency-2026-11-17.json）
 for (const s of AGENCY_IBJ_20261117 as string[]) AGENCY_UPDATED[s] = "2026-11-17";
+// 2026-12-03: ハッピーカムカム2店（ブランドレビュー /review/happy-comecome/ への導線・恵比寿の公式情報追加・銀座の公式再確認）
+for (const s of ["結婚相談所ハッピーカムカム恵比寿サロン-7874", "結婚相談所ハッピーカムカム銀座サロン-becd"]) AGENCY_UPDATED[s] = "2026-12-03";
 // 11/20: スマリッジ 11/19 不正アクセス・サービス一時停止の告知を反映
 UPDATED["/review/smartread"] = "2026-11-20";
 // 2026-11-22: /compare/ FAQ の確認日（旧 10/14 固定）と各レビューの3社比較表の注記を FEE_CHECKED から出す形に変更。
@@ -202,6 +204,11 @@ for (const r of ["/review/pitto"]) UPDATED[r] = "2026-12-02"; // 0:00受け皿�
 for (const r of ["/review/folli-partner", "/compare/folli-vs-musbell", "/review/excellence-aoyama", "/review/code-for-marriage", "/review/sunmarie", "/compare/sunmarie-vs-musbell", "/compare/cheap", "/review/musbell", "/review/fiore", "/concierge", "/knowledge/seikon-ritsu", "/review/bridal-tulip", "/compare/tulip-vs-musbell", "/mens", ""]) UPDATED[r] = "2026-12-02";
 // 2026-12-02: 提携済み・未設置だったASPリンクの設置（PR枠・支給コードそのまま）。tomomi-2 分（norikae・marriage-pro・en-konkatsu・single-mother/father・40s・how-to-choose）と saburo-2 分（cheap・online・20s・kochi）
 for (const r of ["/knowledge/norikae", "/review/marriage-pro", "/review/en-konkatsu", "/knowledge/single-mother", "/knowledge/single-father", "/knowledge/40s", "/knowledge/how-to-choose", "/compare/cheap", "/compare/online", "/knowledge/20s", "/knowledge/kochi"]) UPDATED[r] = "2026-12-02";
+// 2026-12-03: 子持ち婚・R婚・田舎婚・ピュア婚（シュタインズ株式会社・A8提携）のレビューを新設。料金・利用規約・特商法表記・会社情報を4公式サイトで確認。
+// バナー設置済みの single-mother・single-father・40s・20s・kochi と 50s から各レビューへの導線を追加
+for (const r of ["/review/komochikon", "/review/rkon", "/review/inakakon", "/review/purekon", "/knowledge/single-mother", "/knowledge/single-father", "/knowledge/40s", "/knowledge/50s", "/knowledge/20s", "/knowledge/kochi"]) UPDATED[r] = "2026-12-03";
+// 2026-12-03: ASP提携5社の受け皿新設（見直しの窓口・はじめての窓口は同一運営のため1ページ）と、導線を足したページ
+for (const r of ["/review/minaoshi-madoguchi", "/review/kekkon-hikaku-net", "/review/mirayu", "/review/happy-comecome", "/knowledge/norikae", "/knowledge/how-to-choose", "/knowledge/kaiyaku", "/knowledge/hyogo-deai", "/compare/cheap"]) UPDATED[r] = "2026-12-03";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [
@@ -214,6 +221,8 @@ const STATIC_ROUTES = [
   "/review/zwei", "/review/wellsma", "/review/hero-marriage", "/review/bridal-tulip",
   "/review/folli-partner", "/review/excellence-aoyama", "/review/ibj-members",
   "/review/pitto", "/review/bellroad", "/compare/online", "/compare/30s",
+  "/review/minaoshi-madoguchi", "/review/kekkon-hikaku-net", "/review/mirayu", "/review/happy-comecome",
+  "/review/komochikon", "/review/rkon", "/review/inakakon", "/review/purekon",
   "/about", "/editorial-policy", "/knowledge", "/knowledge/cost",
   "/knowledge/how-to-choose", "/knowledge/flow", "/knowledge/seikon-ritsu",
   "/knowledge/kaiyaku",

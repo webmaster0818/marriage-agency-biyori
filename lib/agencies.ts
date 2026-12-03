@@ -135,6 +135,8 @@ export const BRAND_REVIEWS: { match: RegExp; href: string; label: string }[] = [
   { match: /ウェルスマ/, href: "/review/wellsma/", label: "ウェルスマの詳細レビュー" },
   { match: /エクセレンス青山/, href: "/review/excellence-aoyama/", label: "エクセレンス青山の詳細レビュー" },
   { match: /フォリパートナー/, href: "/review/folli-partner/", label: "フォリパートナーの詳細レビュー" },
+  // 2026-12-03 追加: ハッピーカムカム（恵比寿・銀座の2サロン）のブランドレビュー
+  { match: /ハッピーカムカム/, href: "/review/happy-comecome/", label: "ハッピーカムカムの詳細レビュー" },
 ];
 
 export function loadAgencyDb(pref: string): AgencyDb | null {

@@ -200,7 +200,7 @@ export default function KnowledgeHyogoDeai() {
               </table>
             </div>
             <p>
-              公的センターは費用が低い一方、AI紹介・申込みの数に月ごとの上限があります。兵庫県内の民間の結婚相談所は、当サイトの<Link href="/area/kobe/" className="text-[#A08447] underline">神戸・兵庫の結婚相談所一覧</Link>で探すことができます。
+              公的センターは費用が低い一方、AI紹介・申込みの数に月ごとの上限があります。兵庫県内の民間の結婚相談所は、当サイトの<Link href="/area/kobe/" className="text-[#A08447] underline">神戸・兵庫の結婚相談所一覧</Link>で探すことができます。姫路市のIBJ加盟の相談所では、<Link href="/review/mirayu/" className="text-[#A08447] underline">みらいゆ結婚相談所の料金と口コミの掲載状況</Link>を公式サイトとIBJの相談所ページで確認しています。
             </p>
             <p className="text-xs text-[#2C2C2C]/55">※民間相談所の1年総額は、当サイトが公式サイトで初期費用・月会費・成婚料を確認した22社の計算値です（<Link href="/knowledge/cost/" className="underline">結婚相談所の料金</Link>）。</p>
           </div>

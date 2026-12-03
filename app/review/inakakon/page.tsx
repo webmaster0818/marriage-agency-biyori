@@ -1,0 +1,200 @@
+import Link from "next/link";
+import A8Banner from "@/components/A8Banner";
+import Breadcrumb from "@/components/Breadcrumb";
+import AuthorBox from "@/components/AuthorBox";
+import SteinsKonCommon from "@/components/SteinsKonCommon";
+import { KON_BRANDS, KON_CHECKED, konUrl } from "@/data/steins-kon";
+
+// 2026-12-03 新設（受け皿・A8提携：田舎婚）。料金・規約・会社情報は4ブランド共通のため components/SteinsKonCommon.tsx に置き、
+// このページには田舎婚に固有の対象（地方在住の男性と移住希望の女性）・入会資格・口コミの調査結果・自治体の移住婚支援との違いを書く。
+// 自治体の制度の値は当サイトの /knowledge/kochi/・/knowledge/tokushima/ の掲載値（各ページの確認日つき）を参照し、ここでは金額を直書きしない。
+const B = KON_BRANDS.inakakon;
+const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
+const extNofollow = { target: "_blank", rel: "nofollow noopener noreferrer" } as const;
+
+export const metadata = {
+  title: "田舎婚の評判・口コミ・料金｜地方在住の男性と移住希望の女性の婚活サービスを公式で確認【2026年12月】",
+  description:
+    "田舎婚（シュタインズ株式会社）の評判・口コミと料金を解説しています。月額21,780円〜・入会金と成婚料0円、入会資格、自治体の移住婚支援との違い、解約条件を2026年12月3日に公式サイトで確認しました。",
+};
+
+const overview = {
+  サービス名: "田舎婚（いなかこん）",
+  タイプ: "仲人型のオンライン婚活サービス（担当の婚活アドバイザーがお相手を提案）",
+  対象: B.target,
+  加盟連盟: "公式サイトに連盟加盟の記載なし（自社会員の中から紹介）",
+  会員数: "田舎婚単独の会員数は非公表（トップの「活動会員数118,792人」は姉妹ブランド4サイトで同じ値）",
+  初期費用: "0円（入会金・登録料なし）",
+  月会費: "1ヶ月21,780円／3ヶ月54,780円／6ヶ月98,780円（税込・自動更新）",
+  お見合い料: "0円（お茶代は男性負担）",
+  成婚料: "0円",
+  対応エリア: "オンライン（地域の限定の記載なし。「地方」「田舎」の範囲の定義は公式サイトに記載なし）",
+};
+
+const faqs = [
+  {
+    q: "田舎婚の評判・口コミはどうですか？",
+    a: `当サイトが${KON_CHECKED}に確認した範囲では、投稿元のURLや投稿日がわかる利用者の口コミは見つかりませんでした。口コミを掲載している比較記事はありますが、個々の口コミの投稿元は示されていません。比較記事では「移住が前提なので話が進めやすい」という点と、「都会の婚活サービスより選べる相手が少ない」という点が挙げられています。`,
+  },
+  {
+    q: "田舎婚は、地方在住の男性と移住を希望する女性しか利用できませんか？",
+    a: `公式トップでは「地方（田舎）に住む男性と都市部（都会）から地方（田舎）に移住したい女性を繋ぐ専門婚活サービス」と説明しています。一方、よくあるご質問の入会資格は「${B.eligibility}」で、性別による区別はありません（${KON_CHECKED}確認）。地方在住の女性や移住を希望する男性が利用できるかは、無料登録の際にご確認ください。`,
+  },
+  {
+    q: "田舎婚の料金は総額いくらですか？",
+    a: "公式サイトの料金（税込）は、1ヶ月プラン21,780円・3ヶ月プラン54,780円・6ヶ月プラン98,780円で、入会金・お見合い料・成婚料はかかりません。6ヶ月プランを2回契約して1年で成婚した場合の総額は197,560円です（当サイト算出）。遠方のお相手と対面で会う場合の交通費は、料金とは別に自己負担となります。",
+  },
+  {
+    q: "遠方のお相手とはどのように会いますか？",
+    a: "公式サイトでは、2020年4月からオンラインでのお見合い・交際の制度を導入していると案内しています。お見合いの成立後に担当仲人へオンラインを希望する旨を伝える形式です。対面のお見合いは、婚活アドバイザーが選んだホテルラウンジやカフェなどで行います。",
+  },
+  {
+    q: "田舎婚の解約方法を教えてください",
+    a: "氏名・登録電話番号・登録メールアドレス・現在の会員プランを記載して、サポート窓口のメールアドレス（support@inakakon.jp）に連絡します。会費は自動更新のため、次回更新日の7日前までに連絡する必要があります。中途退会の場合は、契約残額からその20%（2万円以下）を差し引いて精算すると利用規約に定められています。",
+  },
+];
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+};
+
+export default function InakakonReview() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+      <Breadcrumb items={[{ name: "口コミ・評判", href: "/" }, { name: "田舎婚" }]} />
+
+      <article className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
+        <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
+          田舎婚の評判・口コミ｜地方在住の男性と移住を希望する女性の婚活サービスの料金と注意点
+        </h1>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: {KON_CHECKED}（料金・入会資格・利用規約・会社情報は{KON_CHECKED}に<a href={B.site} {...ext} className="underline">公式サイト</a>で確認）</p>
+
+        <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
+          <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
+            <span className="inline-block w-1.5 h-5 bg-[#A08447] rounded-full" />田舎婚の特徴と適している方
+          </h2>
+          <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>どんなサービスか</strong>：地方に住む男性と、都市部から地方への移住を希望する女性をつなぐ仲人型のオンライン婚活サービスです。運営はシュタインズ株式会社（東京都渋谷区）で、子持ち婚・R婚・ピュア婚と同じ会社が運営しています。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：入会金・お見合い料・成婚料は0円で、<strong>月額21,780円（1ヶ月プラン）〜</strong>の月額制です。6ヶ月プラン98,780円を2回契約した場合の1年総額は<strong>197,560円</strong>です（{KON_CHECKED}公式確認・当サイト算出）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>評判・口コミ</strong>：投稿元を確認できる利用者の口コミは見つかりませんでした。比較記事では「移住が前提なので話が進めやすい」点と「選べる相手が少ない」点が挙げられています（<a href="#reviews" className="underline text-[#A08447]">調査結果</a>）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>自治体の支援との違い</strong>：県や市町村の結婚支援センターには、2年1万円程度で登録できる窓口や、移住希望者の来県交通費を助成する制度があります。田舎婚は地域を限定しない民間の月額制サービスです（<a href="#public" className="underline text-[#A08447]">比較</a>）。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適している方</strong>：移住先の地域をまだ決めていない方、地方暮らしを前提にしたお相手を全国から探したい方に適しています。</span></li>
+          </ul>
+          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本ページの料金・条件は公式サイトの記載にもとづきます（{KON_CHECKED}確認）。ご利用前に、公式サイトにて最新の料金・契約条件をご確認ください。</p>
+        </div>
+
+        <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden mb-12">
+          <div className="bg-[#A08447] text-white px-6 py-3.5 font-normal tracking-widest">基本情報</div>
+          <div className="divide-y divide-gray-50">
+            {Object.entries(overview).map(([k, v]) => (
+              <div key={k} className="flex px-6 py-3.5 text-sm">
+                <span className="w-28 shrink-0 font-medium text-[#2C2C2C]/50 tracking-wider">{k}</span>
+                <span className="text-[#2C2C2C]">{v}</span>
+              </div>
+            ))}
+            <div className="flex px-6 py-3.5 text-sm">
+              <span className="w-28 shrink-0 font-medium text-[#2C2C2C]/50 tracking-wider">公式サイト</span>
+              <span className="text-[#2C2C2C]"><a href={B.site} {...ext} className="text-[#A08447] underline">田舎婚（inakakon.jp）</a></span>
+            </div>
+          </div>
+        </div>
+
+        <section className="mb-12">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">田舎婚の対象と入会資格</h2>
+          <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
+            <p>公式トップでは、田舎婚を「地方（田舎）に住む男性と都市部（都会）から地方（田舎）に移住したい女性を繋ぐ専門婚活サービス」と説明し、住んでいる地域で異性と出会う機会が少ない男性や、農業・漁業などの第一次産業に従事している男性と、地方での暮らしを希望する女性を対象に挙げています。遠距離での交際になることを、あらかじめ理解している方が登録しているとも記載しています。</p>
+            <p>よくあるご質問の入会資格は次のとおりです。</p>
+            <blockquote className="border-l-4 border-[#E5DCCF] bg-[#FAFAF8] px-4 py-3 text-[#2C2C2C]/70">「{B.eligibility}」</blockquote>
+            <p>入会資格の記載には性別による区別がなく、トップページの「男性」「女性」の説明と表現が異なります。また、「地方」「田舎」に当たる地域の範囲は定義されていません。ご自身の居住地や移住希望先が対象になるかは、無料登録の際に確認されることをおすすめします。</p>
+            <p className="text-xs text-[#2C2C2C]/50">出典：<a href={konUrl("inakakon", "")} {...ext} className="underline">公式トップ</a>・<a href={konUrl("inakakon", "question")} {...ext} className="underline">よくあるご質問</a>（{KON_CHECKED}確認）。</p>
+          </div>
+        </section>
+
+        <SteinsKonCommon current="inakakon" />
+
+        <section className="mb-12" id="public">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">自治体の移住婚支援・結婚支援センターとの違い</h2>
+          <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
+            <p>移住を前提とした婚活では、県や市町村が運営する結婚支援センターも選択肢になります。当サイトで制度を確認している県の例と、田舎婚の違いは次のとおりです。</p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm border border-gray-100 rounded-lg overflow-hidden">
+                <thead><tr className="bg-[#FAF7F2] text-left"><th className="px-4 py-3">項目</th><th className="px-4 py-3">田舎婚</th><th className="px-4 py-3">県の結婚支援センター（高知県・徳島県の例）</th></tr></thead>
+                <tbody>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">費用</td><td className="px-4 py-3">月額21,780円〜（成婚料0円）</td><td className="px-4 py-3">2年1万円程度の登録料（年代による割引や市町村の補助がある県もあります）</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">お相手の範囲</td><td className="px-4 py-3">地域を限定しない（自社会員）</td><td className="px-4 py-3">主にその県の登録者</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">移住の支援</td><td className="px-4 py-3">公式サイトに移住そのものの支援の記載なし</td><td className="px-4 py-3">高知県では、U・Iターンを検討している独身者が婚活で来県する際の交通費・宿泊費の助成制度や、移住の情報提供と一体になった「移住婚サポート」があります</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs text-[#2C2C2C]/50">※県の制度の金額・条件は、当サイトの<Link href="/knowledge/kochi/" className="underline">高知県の結婚相談所・結婚支援のページ</Link>と<Link href="/knowledge/tokushima/" className="underline">徳島県のページ</Link>に、確認日と出典を付けて掲載しています。制度は年度ごとに変わるため、各自治体の公式サイトでご確認ください。</p>
+            <p>移住先の地域がすでに決まっている場合は、その地域の結婚支援センターや交通費の助成制度もあわせて確認されることをおすすめします。移住先が決まっていない場合や、地域を限定せずにお相手を探したい場合は、田舎婚のように地域を限定しないサービスが選択肢になります。</p>
+          </div>
+        </section>
+
+        <section className="mb-12" id="reviews">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">田舎婚の評判・口コミの調査結果</h2>
+          <div className="space-y-4 text-sm text-[#2C2C2C]/80 leading-relaxed">
+            <p>当サイトは利用者の口コミを独自に集めていないため、{KON_CHECKED}に「田舎婚 口コミ」「田舎婚 評判」で検索して上位に表示された記事と公式サイトを確認しました。結果は次のとおりです。</p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm border border-gray-100 rounded-lg overflow-hidden">
+                <thead><tr className="bg-[#FAF7F2] text-left"><th className="px-4 py-3">確認した情報源</th><th className="px-4 py-3">内容</th></tr></thead>
+                <tbody>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">公式サイト</td><td className="px-4 py-3">利用者の感想文の掲載はありません。トップの「カップルになられた方」は、年齢・職業・年収・交際成立までの期間のみの掲載です。</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70"><a href="https://kachigumilady.com/marriage-agency/online-marriage-agency/inakakon/" {...extNofollow} className="underline">勝組婚！（2026年7月8日公開・PR表記あり）</a></td><td className="px-4 py-3">口コミ8件（良い4件・悪い4件）を掲載。良い口コミは「都会の婚活では移住の話をすると引かれることが多かった」「同じ価値観の人と出会えた」など、悪い口コミは「選べる相手が少ない」「条件によってはマッチングしづらい」のほか、移住後の近所付き合いや交通の不便さに触れた内容です。各口コミの投稿元・投稿日・年齢の記載はありません。</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>投稿元を確認できる口コミが見つからなかったため、当サイトでは口コミの本文を評価の根拠としては扱っていません。比較記事の悪い口コミのうち、移住後の近所付き合いや交通の不便さは、サービスではなく地方での暮らしに関する内容です。移住先の生活環境は、自治体の移住相談窓口などで事前に確認されることをおすすめします。</p>
+            <p>なお、比較記事の中には月あたりの料金を19,800円・16,600円・14,980円と記載しているものがあります。公式の税込支払額（21,780円・54,780円・98,780円）を月数で割ると21,780円・18,260円・約16,463円となるため、比較記事の金額は税抜の値とみられます。料金は公式サイトの税込表記でご確認ください。</p>
+            <p className="text-xs text-[#2C2C2C]/50">※みん評などの口コミサイトは今回確認できていません。口コミが見つかった場合は、投稿元と取得日を付けて追記します。</p>
+          </div>
+        </section>
+
+        <section className="mb-12 grid md:grid-cols-2 gap-6">
+          <div className="bg-green-50/50 rounded-xl p-6">
+            <h3 className="font-medium text-green-800 mb-4 tracking-wider">メリット</h3>
+            <ul className="space-y-2">
+              {["地方暮らし・移住を前提にしたお相手を探せる", "入会金・お見合い料・成婚料が0円の月額制", "お見合いを申し込むまでは無料で紹介を受けられる", "オンラインでのお見合い・交際に対応している"].map((p) => (<li key={p} className="text-sm text-[#2C2C2C]/70 flex gap-2"><span className="text-green-500 shrink-0">+</span>{p}</li>))}
+            </ul>
+          </div>
+          <div className="bg-red-50/50 rounded-xl p-6">
+            <h3 className="font-medium text-red-800 mb-4 tracking-wider">注意点</h3>
+            <ul className="space-y-2">
+              {["田舎婚単独の会員数が公表されていない", "「地方」「田舎」の範囲の定義がない", "遠方のお相手と会う交通費は自己負担", "会費は自動更新で、解約は更新日の7日前までに連絡が必要"].map((c) => (<li key={c} className="text-sm text-[#2C2C2C]/70 flex gap-2"><span className="text-red-400 shrink-0">-</span>{c}</li>))}
+            </ul>
+          </div>
+        </section>
+
+        <section className="mb-12">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">よくある質問</h2>
+          <div className="space-y-3">
+            {faqs.map((faq, i) => (
+              <details key={i} className="group bg-[#FAFAF8] rounded-xl border border-gray-100">
+                <summary className="cursor-pointer px-6 py-4 font-normal text-[#2C2C2C] flex items-center justify-between tracking-wider">
+                  <span className="pr-4">{faq.q}</span>
+                  <span className="text-[#A08447] text-xl group-open:rotate-45 transition-transform shrink-0">+</span>
+                </summary>
+                <div className="px-6 pb-4 text-sm text-[#2C2C2C]/60 leading-relaxed">{faq.a}</div>
+              </details>
+            ))}
+          </div>
+        </section>
+
+        <A8Banner ad="inakakon" />
+
+        <section className="mb-12">
+          <h2 className="text-lg font-light mb-4 tracking-widest">あわせて確認したいページ</h2>
+          <ul className="space-y-2 text-sm">
+            <li><Link href="/knowledge/kochi/" className="text-[#A08447] underline">高知県の結婚支援（こうち出会いサポートセンター・移住婚サポート）</Link></li>
+            <li><Link href="/compare/online/" className="text-[#A08447] underline">オンライン結婚相談所の比較</Link></li>
+            <li><Link href="/knowledge/kaiyaku/" className="text-[#A08447] underline">結婚相談所の解約・中途退会のルール</Link></li>
+          </ul>
+        </section>
+        <AuthorBox />
+      </article>
+    </>
+  );
+}

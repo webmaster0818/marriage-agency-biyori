@@ -498,6 +498,7 @@ export default function CheapComparePage() {
           </div>
         </section>
 
+        <p className="text-sm text-[#2C2C2C]/70 leading-relaxed mb-2">月会費5,000円のIBJ加盟相談所「みらいゆ結婚相談所」（兵庫県姫路市・全国オンライン対応）の料金と口コミの掲載状況は、<Link href="/review/mirayu/" className="text-[#A08447] underline">みらいゆ結婚相談所の口コミ・評判と料金</Link>で確認しています（2026年12月3日確認）。</p>
         <A8Banner ad="mirayu" />
 
         <section className="mb-10">

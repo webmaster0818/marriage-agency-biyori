@@ -70,6 +70,8 @@ const relatedLinks = [
   { href: "/review/marriage-pro/", label: "マリッジプロの評判・料金を見る（20代・30代専門・新宿）" },
   { href: "/knowledge/cost/", label: "結婚相談所の料金相場・総額の目安を見る" },
   { href: "/knowledge/flow/", label: "入会から成婚までの流れ・活動期間の目安を見る" },
+  { href: "/review/kekkon-hikaku-net/", label: "結婚相談所比較ネット（資料一括請求）の口コミ・評判と仕組みを見る" },
+  { href: "/review/minaoshi-madoguchi/", label: "結婚相談所はじめての窓口（相談所選びの無料相談）の口コミ・評判を見る" },
 ];
 
 export default function KnowledgeHowToChoose() {
