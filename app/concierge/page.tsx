@@ -111,7 +111,7 @@ const agencies: Agency[] = [
     name: 'リングベル',
     slug: 'ringbell',
     type: 'オンライン対応型',
-    monthlyFee: '月会費17,600円',
+    monthlyFee: '月会費17,600円〜',
     initialFee: '入会金55,000円〜',
     members: 'IBJ会員111,160名（2026年9月末・公式記載）',
     area: ['北海道', '東北', '関東', '中部', '関西', '中国', '四国', '九州'],
