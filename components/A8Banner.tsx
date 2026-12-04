@@ -119,6 +119,11 @@ const ADS: Record<string, { label: string; html: string }> = {
     label: "ピュア婚",
     html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGP+GF81BE+3LOM+1BMW42" rel="nofollow">恋愛経験が少ない男女専門の結婚相談所・お見合い・婚活サービスは【ピュア婚】</a> <img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4B8DGP+GF81BE+3LOM+1BMW42" alt="">`,
   },
+  // 2026-12-04 追加 saburo-2（A8 s00000002032021・12/2発行コード。支給コードそのまま・改変禁止）
+  ibjmatching: {
+    label: "IBJ Matching（PARTY☆PARTY）",
+    html: `<a href="https://px.a8.net/svt/ejp?a8mat=4B8DGQ+D44X6+FOG+3H5BCY" rel="nofollow">結婚活動を真剣に考えるあなたへ素敵な出会いを贈ります！</a> <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4B8DGQ+D44X6+FOG+3H5BCY" alt="">`,
+  },
 };
 
 export default function A8Banner({ ad }: { ad: keyof typeof ADS | string }) {
