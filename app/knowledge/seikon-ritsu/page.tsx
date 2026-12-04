@@ -17,11 +17,11 @@ const rows: Row[] = [
   // 2026-10-27 公式トップ（https://prop-p.com/）の「2025年成婚率 80.4%*」と注記で確認
   { slug: "marriage-pro", name: "マリッジプロ", value: "80.4%", scope: "「2025年成婚率」として公称。注記は「2025年の成婚退会者数÷全退会者社数」（公式の表記のまま）", surveyed: "2026年10月27日", type: "公表", source: "https://prop-p.com/" },
   // 2026-11-14 公式トップ（https://marzcafe.com/）の「成婚率72.5%」と注記「※2…成婚退会者÷全退会者(2025年1月～12月)」で確認（5月の「非公表」は誤り）
-  { slug: "mars-cafe", name: "マーズカフェ", value: "72.5%", scope: "2025年1〜12月の成婚退会者 ÷ 全退会者（公式トップの注記）", surveyed: "2026年11月14日", type: "公表", source: "https://marzcafe.com/" },
+  { slug: "mars-cafe", name: "マーズカフェ", value: "72.5%", scope: "2025年1〜12月の成婚退会者 ÷ 全退会者（公式トップの注記）", surveyed: "2026年12月4日", type: "公表", source: "https://marzcafe.com/" },
   // 2026-12-02 公式「フォリパートナーについて」の算出期間・算出方法で再照合（詳細は data/fees.ts の RATE_CHECKED）
   { slug: "folli-partner", name: "東京フォリパートナー", value: "71.5%", scope: "直近1年(2025年12月〜2026年12月（2026年12月2日時点の公式表記）)の成婚退会者 ÷ 全退会者(相談所以外での成婚を除く)", surveyed: rateCheckedOn("folli-partner"), type: "公表", source: "https://folli.jp/about/" },
   // 2026-10-27 公式「よくある質問」（https://n-otakanomori.com/faq/）の【2025年実績】【2026年実績（10月現在）】で確認
-  { slug: "nagareyama-otakanomori", name: "流山おおたかの森の相談所", value: "68.4%", scope: "2025年の成婚退会者13名 ÷（成婚退会者13名＋成婚以外の退会者6名）。IBJの基準で算出と公式に記載。2026年（10月現在）は13 ÷ 18 = 72.2%と別掲", surveyed: "2026年10月27日", type: "公表", source: "https://n-otakanomori.com/faq/" },
+  { slug: "nagareyama-otakanomori", name: "流山おおたかの森の相談所", value: "68.4%", scope: "2025年の成婚率。退会者に占める成婚退会者の割合で、IBJの基準で算出と公式に記載（2026年10月27日確認時点の内訳は成婚退会者13名 ÷〈成婚退会者13名＋成婚以外の退会者6名〉）。2026年（11月現在）は70.1%と別掲", surveyed: "2026年12月4日", type: "公表", source: "https://n-otakanomori.com/faq/" },
   // 2026-12-01 公式トップで再照合。注記は「1年以内の成婚率70%以上」に付くもので、60%以上そのものに期間の注記はない（詳細は data/fees.ts の RATE_CHECKED）
   { slug: "bridal-tulip", name: "ブライダルチューリップ", value: "60%以上", scope: "自社公称。公式トップの注記では成婚率を「成婚退会者数÷全退会者数」で算出しています（60%以上の数値には対象期間の記載がありません）。あわせて、成婚退会者のうち1年以内に成婚した方の割合として「1年以内の成婚率70%以上」（2010年〜2026年1月実績）を公称しています", surveyed: rateCheckedOn("bridal-tulip"), type: "公表", source: "https://bridal-tulip.info/" },
   { slug: "niko-bridal", name: "nikoブライダル", value: "56.3%", scope: "2025年1〜12月の成婚退会人数 ÷ 全退会人数", surveyed: "2026年10月27日", type: "公表" },

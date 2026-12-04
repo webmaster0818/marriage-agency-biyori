@@ -211,6 +211,8 @@ for (const r of ["/knowledge/norikae", "/review/marriage-pro", "/review/en-konka
 for (const r of ["/review/komochikon", "/review/rkon", "/review/inakakon", "/review/purekon", "/knowledge/single-mother", "/knowledge/single-father", "/knowledge/40s", "/knowledge/50s", "/knowledge/20s", "/knowledge/kochi"]) UPDATED[r] = "2026-12-03";
 // 2026-12-03: ASP提携5社の受け皿新設（見直しの窓口・はじめての窓口は同一運営のため1ページ）と、導線を足したページ
 for (const r of ["/review/minaoshi-madoguchi", "/review/kekkon-hikaku-net", "/review/mirayu", "/review/happy-comecome", "/knowledge/norikae", "/knowledge/how-to-choose", "/knowledge/kaiyaku", "/knowledge/hyogo-deai", "/compare/cheap"]) UPDATED[r] = "2026-12-03";
+// 2026-12-04: 確認日の古い3社を公式と照合。マーズカフェ（料金一致・成婚STORY 124件目）・ウェルスマ（料金一致・プラン変更は「原則不可」に変わったため FAQ を訂正）・流山おおたかの森（料金一致・2026年の成婚率 72.2%→70.1%〈11月現在〉）
+for (const r of ["/review/mars-cafe", "/review/wellsma", "/review/nagareyama-otakanomori", "/knowledge/seikon-ritsu"]) UPDATED[r] = "2026-12-04";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [
