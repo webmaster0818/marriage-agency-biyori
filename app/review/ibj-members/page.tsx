@@ -22,7 +22,7 @@ const overview = {
   initialFee: "252,450円（登録料33,000円＋活動サポート費219,450円）",
   monthlyFee: "17,050円",
   matchingFee: "220,000円",
-  age: "男性25〜49歳・女性20〜39歳（入会条件）",
+  age: "男性25〜44歳・女性20〜39歳（入会条件）",
   successRate: "成婚退会者の割合1/2以上※",
 };
 
@@ -74,7 +74,7 @@ const faqs = [
   },
   {
     q: "IBJメンバーズの入会条件はありますか？",
-    a: "結婚の意思がある独身で定職をお持ちの方が対象です。公式FAQでは男性25〜49歳、女性20〜39歳とされ、男性には前年1年間の収入による年収基準があります。東京・有楽町・銀座・新宿西口・横浜の各店では20代400万円以上・30代500万円以上・40代600万円以上、名古屋・大阪・神戸・福岡の各店では20代300万円以上・30代400万円以上・40代500万円以上です（2026年10月24日確認）。必要書類は身分証・住民票・独身証明書・収入証明書・学歴証明書（短大卒以上）・職業証明書（該当者）です。条件の詳細は無料相談で確認できます。",
+    a: "結婚の意思がある独身の方が対象です。公式FAQでは男性25〜44歳、女性20〜39歳・年収250万円以上とされ、男性には昨年度1年間の収入による年収基準があります。新宿・銀座・有楽町・東京・横浜の各店では25〜29歳450万円以上・30〜34歳500万円以上・35〜39歳550万円以上・40〜44歳650万円以上、名古屋・大阪・神戸・福岡の各店では400万円・450万円・500万円・600万円以上（福岡店の40〜44歳は550万円以上）です。基準に満たない場合でも資産3,000万円以上の方は対象で、男性のパート・アルバイトは対象外です（2026年12月4日確認）。必要書類は身分証・住民票・独身証明書・収入証明書・学歴証明書（短大卒以上）・職業証明書（該当者）です。条件の詳細は無料相談で確認できます。",
   },
   {
     q: "IBJメンバーズとIBJ加盟店の違いは何ですか？",
@@ -150,7 +150,7 @@ const REVIEW_EXTRA = {
   ],
   "fitNo": [
     "初期費用252,450円・成婚料220,000円を負担したくない人",
-    "男性は25〜49歳、女性は20〜39歳の入会条件に当てはまらない人",
+    "男性は25〜44歳、女性は20〜39歳（年収250万円以上）の入会条件に当てはまらない人",
     "オンライン完結の低価格サービスで十分な人"
   ],
   "outdated": [
@@ -182,7 +182,7 @@ export default function IbjMembersReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           IBJメンバーズの口コミ・評判｜料金・成婚の定義・加盟店との違いを公式情報で確認
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月21日（料金を2026年11月21日に公式サイトで再確認・変更なし。会員数・のりかえ割・お見合い後の流れ・婚約実績を2026年11月20日に公式サイトで確認。入会条件は2026年10月24日に公式サイトで再確認。オリコンの利用者コメント21件のテーマ別集計を追加）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月4日（料金を2026年11月21日に公式サイトで再確認・変更なし。会員数・のりかえ割・お見合い後の流れ・婚約実績を2026年11月20日に公式サイトで確認。入会条件は2026年12月4日の公式サイトのリニューアルに合わせて更新。オリコンの利用者コメント21件のテーマ別集計を追加）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -191,11 +191,11 @@ export default function IbjMembersReview() {
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>運営・形態</strong>：結婚相談所の連盟「IBJ」を運営する株式会社IBJ（東証プライム上場）の<strong>直営の結婚相談所</strong>です。全国9店舗で、IBJの登録会員111,572名（2026年10月時点）からお相手を探せます。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：登録料33,000円＋活動サポート費219,450円＋月会費17,050円＋成婚料220,000円（税込）。<strong>1年で婚約・成婚退会した場合の総額目安は約67.7万円</strong>です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>入会条件</strong>：男性25〜49歳・女性20〜39歳。男性は店舗のエリアと年代に応じた年収基準（300万〜600万円以上）があります。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>入会条件</strong>：男性25〜44歳・女性20〜39歳（年収250万円以上）。男性は店舗のエリアと年代に応じた年収基準（400万〜650万円以上）があります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>口コミの傾向</strong>：オリコンの利用者コメント21件では、担当者の助言・対応を評価する内容が5件と最も多い一方、「気になる点」6件はサポートが受け身だったという内容3件、お見合いが成立しにくかったという内容3件に分かれます（<a href="#review-themes" className="underline text-[#A08447]">テーマ別の集計</a>）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>実績の表記</strong>：成婚の定義は「婚約」で、成婚退会者の割合は1/2以上（2025年1〜12月の主要コース実績）です。公式サイトの「成婚率No.1」は、日本マーケティングリサーチ機構による2024年8月の主要8社を対象とした調査（公開情報と関係者へのヒアリングにもとづく比較）が根拠として注記されています。</span></li>
           </ul>
-          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※料金・会員数・入会条件は公式サイト（料金・会員データ・実績・よくあるご質問の各ページ）で2026年10月24日に確認した掲載値です。最新の条件は公式サイトおよび無料カウンセリングでご確認ください。</p>
+          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※料金・会員数は公式サイト（料金・会員データ・実績の各ページ）で2026年10月24日に、入会条件は公式「よくあるご質問」で2026年12月4日に確認した掲載値です。最新の条件は公式サイトおよび無料カウンセリングでご確認ください。</p>
         </div>
 
         <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden mb-6">
@@ -272,27 +272,28 @@ export default function IbjMembersReview() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">IBJメンバーズの入会条件と男性の年収基準（2026年10月24日公式確認）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">IBJメンバーズの入会条件と男性の年収基準（2026年12月4日公式確認）</h2>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
-            入会できるのは、結婚の意思がある独身で定職をお持ちの方です。年齢は男性25〜49歳・女性20〜39歳で、男性には前年1年間の収入による年収基準が店舗のエリア別に設けられています。
+            入会できるのは、結婚の意思がある独身の方です。年齢は男性25〜44歳・女性20〜39歳で、女性は年収250万円以上、男性には昨年度1年間の収入による年収基準が店舗のエリアと年齢別に設けられています。公式サイトは2026年12月4日にリニューアルされ、この条件に変わりました（以前は男性25〜49歳・20代400万円以上〜40代600万円以上など）。
           </p>
           <div className="overflow-x-auto mb-3">
             <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
               <thead>
                 <tr className="bg-[#F5F0EB]">
                   <th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">エリア（店舗）</th>
-                  <th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">20代</th>
-                  <th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">30代</th>
-                  <th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">40代</th>
+                  <th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">25〜29歳</th>
+                  <th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">30〜34歳</th>
+                  <th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">35〜39歳</th>
+                  <th className="px-4 py-3 text-center font-medium text-[#2C2C2C]">40〜44歳</th>
                 </tr>
               </thead>
               <tbody>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3">東京・有楽町・銀座・新宿西口・横浜</td><td className="px-4 py-3 text-center">400万円以上</td><td className="px-4 py-3 text-center">500万円以上</td><td className="px-4 py-3 text-center">600万円以上</td></tr>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3">名古屋・大阪・神戸・福岡</td><td className="px-4 py-3 text-center">300万円以上</td><td className="px-4 py-3 text-center">400万円以上</td><td className="px-4 py-3 text-center">500万円以上</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">新宿・銀座・有楽町・東京・横浜</td><td className="px-4 py-3 text-center">450万円以上</td><td className="px-4 py-3 text-center">500万円以上</td><td className="px-4 py-3 text-center">550万円以上</td><td className="px-4 py-3 text-center">650万円以上</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3">名古屋・大阪・神戸・福岡</td><td className="px-4 py-3 text-center">400万円以上</td><td className="px-4 py-3 text-center">450万円以上</td><td className="px-4 py-3 text-center">500万円以上</td><td className="px-4 py-3 text-center">600万円以上<br />（福岡店は550万円以上）</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">※出典：IBJメンバーズ公式「よくあるご質問」（2026年10月24日確認）。必要書類は身分証明書・独身証明書・収入証明書・最終学歴証明書などです。公式の会員データ（2026年1月1日時点）では、男性の90.2%が年収500万円以上、70.8%が600万円以上、大学卒以上は男性88.6%・女性82.4%と公表されています。オリコンの「気になる点」には、年収などの条件面で会える人が少なかったという男性の声もあるため、基準ぎりぎりの方は無料カウンセリングで活動見込みを確認されることをおすすめします。</p>
+          <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">※出典：IBJメンバーズ公式「よくあるご質問」（2026年12月4日確認）。年収は昨年度1年間の収入が対象です。基準に満たない場合でも資産3,000万円以上の方は対象となり、男性のパート・アルバイトは対象外です。入会資格を満たさない場合は無料カウンセリングにも案内できないとされています。必要書類は身分証明書・独身証明書・収入証明書・最終学歴証明書などです。公式の会員データ（2026年1月1日時点）では、男性の90.2%が年収500万円以上、70.8%が600万円以上、大学卒以上は男性88.6%・女性82.4%と公表されています。オリコンの「気になる点」には、年収などの条件面で会える人が少なかったという男性の声もあるため、基準ぎりぎりの方は無料カウンセリングで活動見込みを確認されることをおすすめします。</p>
         </section>
 
         <section className="mb-12">
