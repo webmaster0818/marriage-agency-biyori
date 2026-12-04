@@ -118,7 +118,7 @@ const agencies: Agency[] = [
     ageRange: ['20代', '30代前半', '30代後半', '40代'],
     budgetCategory: 'mid',
     features: ['IBJ加盟', 'オンライン完結', 'LINE相談無制限', '条件付き全額返金保証'],
-    priority: ['カウンセラーのサポート', 'オンライン対応'],
+    priority: ['カウンセラーのサポート', 'オンライン対応', '返金保証'],
     style: ['プロにお任せ', 'オンライン中心'],
     screenshotSlug: 'ringbell-official',
   },
@@ -194,7 +194,7 @@ const agencies: Agency[] = [
     ageRange: ['20代', '30代前半', '30代後半', '40代'],
     budgetCategory: 'budget',
     features: ['オンライン完結', '成婚料0円', '検索会員数19.1万人', '3つの連盟連携'],
-    priority: ['会員数の多さ', 'オンライン対応'],
+    priority: ['会員数の多さ', 'オンライン対応', '返金保証'],
     style: ['自分のペースでゆっくり', 'オンライン中心'],
     affiliateUrl: NACO_DO_AFF,
     screenshotSlug: 'naco-do',
@@ -227,7 +227,7 @@ const agencies: Agency[] = [
     ageRange: ['20代', '30代前半', '30代後半', '40代'],
     budgetCategory: 'mid',
     features: ['エン・ジャパングループ', '全額返金保証', 'オンライン完結', 'IBJ Online利用可'],
-    priority: ['オンライン対応', 'データマッチング'],
+    priority: ['オンライン対応', 'データマッチング', '返金保証'],
     style: ['自分のペースでゆっくり', 'オンライン中心'],
     screenshotSlug: 'en-konkatsu',
   },
@@ -267,7 +267,9 @@ const regionPrefectures: Record<string, string[]> = {
 
 const ageOpts = ['20代', '30代前半', '30代後半', '40代', '50代以上'];
 const budgetOpts = ['月1万円以下', '月1〜3万円', '月3〜5万円', '月5万円以上', '初期費用重視', '成果報酬型希望'];
-const priorityOpts = ['会員数の多さ', '成婚率の高さ', 'カウンセラーのサポート', 'オンライン対応', 'データマッチング', 'お見合い保証'];
+const priorityOpts = ['会員数の多さ', '成婚率の高さ', 'カウンセラーのサポート', 'オンライン対応', 'データマッチング', '返金保証'];
+// 2026-12-04: 「お見合い保証」は該当する掲載社が0社になったため「返金保証」に改名（施主 mi26rock 12/4「改名で」）。
+// 対象は公式に条件付きの全額返金保証の記載があるリングベル・naco-do・エン婚活エージェント（12/3 に公式で照合）。
 const styleOpts = ['自分のペースでゆっくり', '積極的に活動', 'プロにお任せ', 'オンライン中心'];
 
 /* ==========================================================================
@@ -351,7 +353,7 @@ function buildReason(a: Agency & { score: number }, ans: Answers): string {
     else if (ans.priority === 'カウンセラーのサポート') parts.push(`カウンセラーのサポートを受けながら活動できます`);
     else if (ans.priority === 'オンライン対応') parts.push(`オンラインで効率よく婚活を進められます`);
     else if (ans.priority === 'データマッチング') parts.push(`データマッチングで条件に合うお相手を探せます`);
-    else if (ans.priority === 'お見合い保証') parts.push(`お見合い保証を利用しながら活動できます`);
+    else if (ans.priority === '返金保証') parts.push(`条件付きの全額返金保証があります（適用条件は公式サイトでご確認ください）`);
   }
 
   if (ans.style === 'プロにお任せ' && a.style.includes('プロにお任せ')) {

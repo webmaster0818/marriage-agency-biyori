@@ -8,7 +8,7 @@ import BrandStores from "@/components/BrandStores";
 export const metadata = {
   title: "リングベル（結婚相談所）の口コミ・評判｜料金・成婚料を中立的に解説【2026年】",
   description:
-    "リングベル（結婚相談所）の口コミ・評判を中立的な立場で整理しています。月会費17,600円・入会金55,000〜242,000円・成婚料109,800〜220,000円（プラン別・2026年11月21日公式確認）の総額目安、評判の傾向、入会条件やオンライン対応について解説しています。",
+    "リングベル（結婚相談所）の口コミ・評判を中立的な立場で整理しています。月会費17,600〜22,000円・入会金55,000〜242,000円・成婚料109,800〜220,000円（プラン別・2026年12月4日公式確認）の総額目安、評判の傾向、入会条件やオンライン対応について解説しています。",
 };
 
 const overview = {
@@ -16,8 +16,8 @@ const overview = {
   type: "IBJ加盟のオンライン結婚相談所（担当コンシェルジュ制）",
   members: "自社の会員数の公表なし（IBJの会員111,160名〔2026年9月末時点〕と出会えると公式サイトに記載）",
   area: "全国（入会手続きからサポートまでオンラインで完結／本社 大阪市中央区・東京オフィス 港区浜松町）",
-  initialFee: "55,000〜242,000円（入会金・ベーシック55,000円／ハイブリッド88,000円／コミットメント242,000円・税込／2026年11月21日公式確認）",
-  monthlyFee: "17,600円（全プラン共通・税込）",
+  initialFee: "55,000〜242,000円（入会金・ベーシック55,000円／ハイブリッド119,800円／コミットメント242,000円・税込／2026年12月4日公式確認）",
+  monthlyFee: "17,600〜22,000円（ベーシック17,600円／ハイブリッド18,700円／コミットメント22,000円・税込）",
   matchingFee: "109,800〜220,000円（ベーシック109,800円／ハイブリッド・コミットメント220,000円・成婚退会時・税込）",
   age: "入会資格は男性20〜49歳・女性20〜39歳（男性は年収500万円以上）",
   successRate: "54.8%（担当コンシェルジュが付くIBJ系プランの入会者のうち、2026年8月時点までの退会者に占める成婚退会者の割合・全期間累計・自社集計）",
@@ -34,7 +34,7 @@ const strengths = [
   },
   {
     title: "担当コンシェルジュへのLINE相談は全プラン無制限",
-    desc: "活動中の相談は、担当コンシェルジュにLINEで回数の制限なく行えます。面談の頻度はベーシックが2〜3ヶ月に1回程度、ハイブリッドとコミットメントが月1回で、ハイブリッド以上は成婚に向けた婚活プラン設計が含まれます（公式サイト記載・2026年10月26日確認）。",
+    desc: "活動中の相談は、担当コンシェルジュにLINEで回数の制限なく行えます。面談はベーシックが初月と真剣交際時の2回、ハイブリッドとコミットメントが月1回で、ハイブリッド以上は婚活プラン設計と成婚PDCAプログラムが含まれます（公式サイト記載・2026年12月4日確認）。",
   },
 ];
 
@@ -46,7 +46,7 @@ const pros = [
 
 const cons = [
   "入会資格に年齢の上限（男性49歳・女性39歳）と、男性の年収条件（500万円以上）がある",
-  "月会費は全プランとも17,600円のため、毎月の費用を確かめたうえで申し込む必要がある",
+  "月会費はプランにより17,600〜22,000円（2026年12月1日に改定）のため、毎月の費用を確かめたうえで申し込む必要がある",
   "成婚料はハイブリッド・コミットメントプランで22万円",
 ];
 
@@ -57,7 +57,7 @@ const faqs = [
   },
   {
     q: "リングベルの料金は総額いくらかかりますか？",
-    a: "公式サイトの料金（税込・2026年11月21日確認）は、入会金がベーシック55,000円・ハイブリッド88,000円・コミットメント242,000円、月会費は全プラン共通で17,600円、成婚料はベーシック109,800円・ハイブリッドとコミットメント220,000円です。お見合い料は公式サイトで「お見合いのたびに弊社へお支払いいただく費用はありません」と案内されています。1年で成婚した場合の総額目安は、ベーシックで約376,000円、ハイブリッドで約519,200円です。お見合い時の飲食代・交通費、プロフィール写真の撮影費用は別途実費となります。ご利用前に、公式サイトにて最新の料金をご確認ください。",
+    a: "公式サイトの料金（税込・2026年12月4日確認・12月1日改定後）は、入会金がベーシック55,000円・ハイブリッド119,800円・コミットメント242,000円、月会費がベーシック17,600円・ハイブリッド18,700円・コミットメント22,000円、成婚料はベーシック109,800円・ハイブリッドとコミットメント220,000円です。お見合い料は公式サイトで「お見合いのたびに弊社へお支払いいただく費用はありません」と案内されています。1年で成婚した場合の総額目安は、ベーシックで約376,000円、ハイブリッドで約564,200円、コミットメントで約726,000円です。お見合い時の飲食代・交通費、プロフィール写真の撮影費用は別途実費となります。ご利用前に、公式サイトにて最新の料金をご確認ください。",
   },
   {
     q: "リングベルの入会条件はありますか？",
@@ -116,7 +116,7 @@ export default function RingbellReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           リングベルの口コミ・評判｜料金・特徴・サポートを解説
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月21日（料金は2026年11月21日に公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月4日（料金は2026年12月4日に公式サイトで確認）</p>
 
         <div className="rounded-xl overflow-hidden border border-gray-200 shadow-sm mb-8">
           <img src="/ss-ringbell-fv-20261126.jpg" alt="リングベル「結婚は運じゃない、設計できる。」最大手IBJ加盟（提供素材）" width={1867} height={766} className="w-full h-auto" />
@@ -129,8 +129,8 @@ export default function RingbellReview() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>特徴</strong>：IBJ加盟のオンライン結婚相談所で、入会手続きからサポートまでオンラインで完結します。担当コンシェルジュへのLINE相談は全プラン無制限です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：入会金55,000円〜＋月会費17,600円＋成婚料109,800円〜です（プラン別・2026年11月21日公式確認）。ベーシックプランで1年で成婚した場合の総額目安は<strong>約376,000円</strong>です。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>注意点</strong>：入会資格は男性20〜49歳・女性20〜39歳で、男性は年収500万円以上が条件です。月会費は全プラン17,600円です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：入会金55,000円〜＋月会費17,600円〜＋成婚料109,800円〜です（プラン別・2026年12月4日公式確認）。ベーシックプランで1年で成婚した場合の総額目安は<strong>約376,000円</strong>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>注意点</strong>：入会資格は男性20〜49歳・女性20〜39歳で、男性は年収500万円以上が条件です。月会費はプランにより17,600〜22,000円です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適している方</strong>：来店せずにオンラインで活動したい方、お住まいの地域を問わずIBJの会員から相手を探したい方、お見合い料をかけずに活動したい方です。</span></li>
           </ul>
           <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本ページの料金等は当サイトの調査・公表情報にもとづく目安です（2026年時点）。最新かつ正確な数値・契約条件は<strong>公式サイトおよび無料相談</strong>で必ずご確認ください。</p>
@@ -211,7 +211,7 @@ export default function RingbellReview() {
                 </tr>
               </thead>
               <tbody>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">月会費</td><td className="px-4 py-3 text-center">17,600円</td><td className="px-4 py-3 text-center">{`${yen(feeOf("sunmarie").monthly!)}`}</td><td className="px-4 py-3 text-center">{`${yen(feeOf("partner-agent").monthly!)}〜`}</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">月会費</td><td className="px-4 py-3 text-center">17,600円〜</td><td className="px-4 py-3 text-center">{`${yen(feeOf("sunmarie").monthly!)}`}</td><td className="px-4 py-3 text-center">{`${yen(feeOf("partner-agent").monthly!)}〜`}</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">初期費用</td><td className="px-4 py-3 text-center">55,000円〜</td><td className="px-4 py-3 text-center">165,000円（入会金＋初期活動費）</td><td className="px-4 py-3 text-center">{`${yen(feeOf("partner-agent").initial!)}〜（登録料込み）`}</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">会員数</td><td className="px-4 py-3 text-center">111,160名（IBJ・2026年9月末）</td><td className="px-4 py-3 text-center">101,240名（IBJ）</td><td className="px-4 py-3 text-center">192,000人（3連盟の合計）</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">タイプ</td><td className="px-4 py-3 text-center">オンライン型（IBJ加盟）</td><td className="px-4 py-3 text-center">仲人型</td><td className="px-4 py-3 text-center">仲人型</td></tr>
@@ -230,15 +230,15 @@ export default function RingbellReview() {
             <table className="w-full text-sm border border-gray-100 rounded-lg overflow-hidden">
               <tbody>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">ベーシック</td><td className="px-4 py-3">入会金55,000円／月会費17,600円／成婚料109,800円</td></tr>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">ハイブリッド</td><td className="px-4 py-3">入会金88,000円／月会費17,600円／成婚料220,000円</td></tr>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">コミットメント</td><td className="px-4 py-3">入会金242,000円／月会費17,600円／成婚料220,000円</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">ハイブリッド</td><td className="px-4 py-3">入会金119,800円／月会費18,700円／成婚料220,000円</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">コミットメント</td><td className="px-4 py-3">入会金242,000円／月会費22,000円／成婚料220,000円</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">共通</td><td className="px-4 py-3">お見合い料なし（公式記載）・20代割（入会時点で20〜29歳の方は入会金から20,000円割引）・休会中の月会費2,200円・契約期間1年（自動更新・更新料なし）</td></tr>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">1年活動の総額目安（成婚なし）</td><td className="px-4 py-3">ベーシック: 約266,200円（55,000＋17,600×12）／ハイブリッド: 約299,200円</td></tr>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">1年で成婚した場合の総額目安</td><td className="px-4 py-3 font-medium">ベーシック: 約376,000円（上記＋成婚料109,800）／ハイブリッド: 約519,200円</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">1年活動の総額目安（成婚なし）</td><td className="px-4 py-3">ベーシック: 約266,200円（55,000＋17,600×12）／ハイブリッド: 約344,200円（119,800＋18,700×12）／コミットメント: 約506,000円（242,000＋22,000×12）</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2]">1年で成婚した場合の総額目安</td><td className="px-4 py-3 font-medium">ベーシック: 約376,000円（上記＋成婚料109,800）／ハイブリッド: 約564,200円／コミットメント: 約726,000円</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">※すべて税込で、リングベル公式サイトの<a href="https://ringbell-marriage.com/price" target="_blank" rel="noopener noreferrer" className="underline">料金プランページ</a>にて2026年11月21日に確認した料金です。お見合い時の飲食代・交通費、プロフィール写真の撮影費用は別途実費となります。正確な総額は無料相談での見積もりをご確認ください。</p>
+          <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">※すべて税込で、リングベル公式サイトの<a href="https://ringbell-marriage.com/price" target="_blank" rel="noopener noreferrer" className="underline">料金プランページ</a>にて2026年12月4日に確認した料金です（2026年12月1日改定後）。お見合い時の飲食代・交通費、プロフィール写真の撮影費用は別途実費となります。正確な総額は無料相談での見積もりをご確認ください。</p>
         </section>
 
         <section className="mb-12">

@@ -95,7 +95,7 @@ export const FEES: Fee[] = [
   { slug: "partner-agent", name: "パートナーエージェント", monthly: 14300, initial: 99000, success: 220000, monthlyText: "月会費14,300円〜26,400円", initialText: "登録料33,000円＋初期費用66,000円〜／成婚料220,000円", type: "成婚重視・コンシェルジュ" },
   { slug: "fiore", name: "FIORE（フィオーレ）", monthly: 5830, initial: 33000, success: null, monthlyText: "月会費5,830円〜17,600円", initialText: "入会登録費33,000円／成婚料0円〜220,000円（コース別）", type: "仲人型＋AI・会員検索" },
   { slug: "marriage-pro", name: "マリッジプロ", monthly: 9000, initial: 80000, success: 180000, monthlyText: "月会費9,000円〜13,000円", initialText: "入会金＋登録料80,000円〜110,000円／成婚料180,000円〜220,000円（プラン別）", type: "IBJ加盟・20代30代専門" },
-  { slug: "ringbell", name: "リングベル", monthly: 17600, initial: 55000, success: 109800, monthlyText: "月会費17,600円", initialText: "入会金55,000円〜242,000円／成婚料109,800円〜220,000円（プラン別）", type: "IBJ加盟・オンライン型" },
+  { slug: "ringbell", name: "リングベル", monthly: 17600, initial: 55000, success: 109800, monthlyText: "月会費17,600円〜22,000円", initialText: "入会金55,000円〜242,000円／成婚料109,800円〜220,000円（プラン別）", type: "IBJ加盟・オンライン型" },
 ];
 
 /**
@@ -132,7 +132,7 @@ export const FEE_CHECKED: Record<string, FeeChecked> = {
   "partner-agent": { date: "2026-11-21" },
   fiore: { date: "2026-12-02" },
   "marriage-pro": { date: "2026-11-21" },
-  ringbell: { date: "2026-11-21" },
+  ringbell: { date: "2026-12-04" },
 };
 
 /** "2026-10-14" → "2026年10月14日"、"2026-06" → "2026年6月" */
@@ -333,10 +333,10 @@ export const PLAN_FEES: PlanFee[] = [
   { slug: "marriage-pro", plan: "乗換え男性プラン", initial: 80000, monthly: 11000, perOmiai: 0, perKosai: null, success: 220000, eligibility: "1年以内にIBJ日本結婚相談所連盟に所属していた方" },
   { slug: "marriage-pro", plan: "乗換え女性プラン", initial: 70000, monthly: 9800, perOmiai: 0, perKosai: null, success: 200000, eligibility: "1年以内にIBJ日本結婚相談所連盟に所属していた方" },
   { slug: "marriage-pro", plan: "パパママキッズ婚活", initial: 30000, monthly: 0, perOmiai: 3000, perKosai: null, success: 200000, eligibility: "18歳以下のお子様と同居のシングルマザー・シングルファーザーの方" },
-  // ringbell: 公式「料金プラン」ページ（2026-10-26確認・税込）。お見合い料なし（公式FAQ）。
+  // ringbell: 公式「料金プラン」ページ（2026-10-26確認・税込）。2026-12-04: 12/1 改定（ハイブリッド入会金119,800円・月会費18,700円／コミットメント月会費22,000円）を公式で確認して反映（施主 mi26rock 12/4「新料金に直して」）。お見合い料なし（公式FAQ）。
   { slug: "ringbell", plan: "ベーシック", initial: 55000, monthly: 17600, perOmiai: 0, perKosai: null, success: 109800 },
-  { slug: "ringbell", plan: "ハイブリッド", initial: 88000, monthly: 17600, perOmiai: 0, perKosai: null, success: 220000 },
-  { slug: "ringbell", plan: "コミットメント", initial: 242000, monthly: 17600, perOmiai: 0, perKosai: null, success: 220000 },
+  { slug: "ringbell", plan: "ハイブリッド", initial: 119800, monthly: 18700, perOmiai: 0, perKosai: null, success: 220000 },
+  { slug: "ringbell", plan: "コミットメント", initial: 242000, monthly: 22000, perOmiai: 0, perKosai: null, success: 220000 },
   // wellsma: 公式「プラン内容」ページ（https://www.wealsma.com/plan-2/ ・2026-11-16確認・税込）。お見合い料0円（同ページの比較表）。
   { slug: "wellsma", plan: "マイペースプラン", initial: 19800, monthly: 9800, perOmiai: 0, perKosai: null, success: 109800 },
   { slug: "wellsma", plan: "サポートプラン", initial: 49800, monthly: 15800, perOmiai: 0, perKosai: null, success: 149800 },

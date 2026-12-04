@@ -215,7 +215,7 @@ const rowsRaw: Row[] = [
     seikon: fmtYen(rbB.success),
     total1y: fmtYen(y1(rbB)),
     totalSeikon: fmtYen(y1(rbB) + rbB.success),
-    note: `ベーシックプランを基準としています。月会費は全プラン共通で、ハイブリッドは入会金${fmtYen(rbH.initial)}・成婚料${fmtYen(rbH.success)}（1年で成婚した場合${fmtYen(y1(rbH) + rbH.success)}）、コミットメントは入会金${fmtYen(rbC.initial)}・成婚料${fmtYen(rbC.success)}（同${fmtYen(y1(rbC) + rbC.success)}）です。お見合いのたびに支払う費用はないと公式サイトに記載されています。手続きからサポートまでオンラインで完結するIBJ加盟の相談所です。`,
+    note: `ベーシックプランを基準としています。ハイブリッドは入会金${fmtYen(rbH.initial)}・月会費${fmtYen(rbH.monthly)}・成婚料${fmtYen(rbH.success)}（1年で成婚した場合${fmtYen(y1(rbH) + rbH.success)}）、コミットメントは入会金${fmtYen(rbC.initial)}・月会費${fmtYen(rbC.monthly)}・成婚料${fmtYen(rbC.success)}（同${fmtYen(y1(rbC) + rbC.success)}）です。お見合いのたびに支払う費用はないと公式サイトに記載されています。手続きからサポートまでオンラインで完結するIBJ加盟の相談所です。`,
   },
   {
     slug: "naco-do",
