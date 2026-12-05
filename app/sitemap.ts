@@ -217,6 +217,8 @@ for (const r of ["/review/komochikon", "/review/rkon", "/review/inakakon", "/rev
 for (const r of ["/review/minaoshi-madoguchi", "/review/kekkon-hikaku-net", "/review/mirayu", "/review/happy-comecome", "/knowledge/norikae", "/knowledge/how-to-choose", "/knowledge/kaiyaku", "/knowledge/hyogo-deai", "/compare/cheap"]) UPDATED[r] = "2026-12-03";
 // 2026-12-04: 確認日の古い3社を公式と照合。マーズカフェ（料金一致・成婚STORY 124件目）・ウェルスマ（料金一致・プラン変更は「原則不可」に変わったため FAQ を訂正）・流山おおたかの森（料金一致・2026年の成婚率 72.2%→70.1%〈11月現在〉）
 for (const r of ["/review/mars-cafe", "/review/wellsma", "/review/nagareyama-otakanomori", "/knowledge/seikon-ritsu"]) UPDATED[r] = "2026-12-04";
+// 2026-12-05: nikoブライダル・ツヴァイ・オーネット・マリッジプロの料金と実績を公式で照合（値は一致・確認日更新）。オーネットはプレステージの成婚料（超親切コーディネート利用時）と交際休止中の月会費の説明を公式どおりに補足。スマリッジは停止告知の継続を確認
+for (const r of ["/review/niko-bridal", "/review/zwei", "/review/onet", "/review/marriage-pro", "/review/smartread"]) UPDATED[r] = "2026-12-05";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [

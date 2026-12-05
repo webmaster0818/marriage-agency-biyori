@@ -49,6 +49,11 @@
  *   サンマリエ（https://www.sunmarie.co.jp/price/ ）・フィオーレ（https://www.total-marriage.com/pricing/ ）の料金を公式で再照合し、FEES の値はすべて一致（金額の変更なし）。
  *   5社の FEE_CHECKED を 2026-12-02 に更新。エクセレンス青山は男性ラグジュアリーコースの5名以降のお見合い料が8,800円（女性は5,500円）で、レビューの料金表を男女別に修正。
  *   フィオーレは 12/1〜12/28 のキャンペーンでフィオーレコースの入会登録費が0円（基準の金額は変更なし）。
+ * 2026-12-05: 12/4 に各公式（マーズカフェ https://marzcafe.com/price/ ・ウェルスマ https://www.wealsma.com/plan-2/ ・流山おおたかの森 https://n-otakanomori.com/price/ ）で
+ *   照合済みの3社（FEES の値はすべて一致）の FEE_CHECKED を 2026-12-04 に更新。あわせて nikoブライダル（https://www.niko-bridal.jp/plan ）・
+ *   ツヴァイ（https://www.zwei.com/price/ ）・オーネット（https://onet.co.jp/service/entry/ ・ /service/entry/prestige/ ）・
+ *   マリッジプロ（https://prop-p.com/price/ ）の料金を公式で照合し、FEES・各レビューの料金表の値はすべて一致（金額の変更なし）。4社の FEE_CHECKED を 2026-12-05 に更新。
+ *   スマリッジは公式サイトが引き続きメンテナンス表示（11/19 第一報のまま・運営会社ニュースにも続報なし）で料金ページを確認できないため、FEE_CHECKED は 11-15 のまま。
  *
  * ここを作った理由: このサイトが競合に対して持っている唯一の資産は
  * 「24社の料金を同じ基準で並べたデータ」であるため、各レビューページから
@@ -115,23 +120,23 @@ export const FEE_CHECKED: Record<string, FeeChecked> = {
   // 11/22 時点は公式サイトがメンテナンス表示のため料金ページを確認できない。最後に確認できた 11-15 を記録する。
   smartread: { date: "2026-11-15" },
   bellroad: { date: "2026-11-21" },
-  "nagareyama-otakanomori": { date: "2026-11-21" },
-  "mars-cafe": { date: "2026-11-14" },
+  "nagareyama-otakanomori": { date: "2026-12-04" },
+  "mars-cafe": { date: "2026-12-04" },
   "code-for-marriage": { date: "2026-12-02" },
   pitto: { date: "2026-11-21" },
-  wellsma: { date: "2026-11-16" },
-  "niko-bridal": { date: "2026-11-21" },
+  wellsma: { date: "2026-12-04" },
+  "niko-bridal": { date: "2026-12-05" },
   "en-konkatsu": { date: "2026-11-27" },
   "hero-marriage": { date: "2026-11-21" },
   musbell: { date: "2026-11-30" },
-  zwei: { date: "2026-11-21" },
-  onet: { date: "2026-11-21" },
+  zwei: { date: "2026-12-05" },
+  onet: { date: "2026-12-05" },
   sunmarie: { date: "2026-12-02" },
   "folli-partner": { date: "2026-12-02" },
   "ibj-members": { date: "2026-11-30" },
   "partner-agent": { date: "2026-11-21" },
   fiore: { date: "2026-12-02" },
-  "marriage-pro": { date: "2026-11-21" },
+  "marriage-pro": { date: "2026-12-05" },
   ringbell: { date: "2026-12-04" },
 };
 
