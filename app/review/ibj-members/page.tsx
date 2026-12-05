@@ -387,6 +387,7 @@ export default function IbjMembersReview() {
             <li><Link href="/review/musbell/" className="text-[#A08447] underline">ムスベルの評判・料金を見る</Link></li>
             <li><Link href="/review/folli-partner/" className="text-[#A08447] underline">東京フォリパートナーの評判・料金を見る</Link></li>
             <li><Link href="/review/sunmarie/" className="text-[#A08447] underline">サンマリエの評判・料金を見る</Link></li>
+            <li><Link href="/review/ibj-matching/" className="text-[#A08447] underline">同じIBJが運営する婚活パーティー「IBJ Matching（旧PARTY☆PARTY）」の口コミ・評判を見る</Link></li>
           </ul>
         </section>
 

@@ -137,6 +137,8 @@ export const BRAND_REVIEWS: { match: RegExp; href: string; label: string }[] = [
   { match: /フォリパートナー/, href: "/review/folli-partner/", label: "フォリパートナーの詳細レビュー" },
   // 2026-12-03 追加: ハッピーカムカム（恵比寿・銀座の2サロン）のブランドレビュー
   { match: /ハッピーカムカム/, href: "/review/happy-comecome/", label: "ハッピーカムカムの詳細レビュー" },
+  // 2026-12-05 追加: IBJ Matching（旧PARTY☆PARTY）の会場ページ8件からブランドレビューへ
+  { match: /IBJ ?Matching|PARTY☆PARTY/i, href: "/review/ibj-matching/", label: "IBJ Matching（旧PARTY☆PARTY）の詳細レビュー" },
 ];
 
 export function loadAgencyDb(pref: string): AgencyDb | null {

@@ -219,6 +219,8 @@ for (const r of ["/review/minaoshi-madoguchi", "/review/kekkon-hikaku-net", "/re
 for (const r of ["/review/mars-cafe", "/review/wellsma", "/review/nagareyama-otakanomori", "/knowledge/seikon-ritsu"]) UPDATED[r] = "2026-12-04";
 // 2026-12-05: nikoブライダル・ツヴァイ・オーネット・マリッジプロの料金と実績を公式で照合（値は一致・確認日更新）。オーネットはプレステージの成婚料（超親切コーディネート利用時）と交際休止中の月会費の説明を公式どおりに補足。スマリッジは停止告知の継続を確認
 for (const r of ["/review/niko-bridal", "/review/zwei", "/review/onet", "/review/marriage-pro", "/review/smartread"]) UPDATED[r] = "2026-12-05";
+// 2026-12-05: IBJ Matching（旧PARTY☆PARTY・A8提携 12/4 設置）の受け皿を新設＋IBJメンバーズから導線
+for (const r of ["/review/ibj-matching", "/review/ibj-members"]) UPDATED[r] = "2026-12-05";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [
@@ -233,6 +235,7 @@ const STATIC_ROUTES = [
   "/review/pitto", "/review/bellroad", "/compare/online", "/compare/30s",
   "/review/minaoshi-madoguchi", "/review/kekkon-hikaku-net", "/review/mirayu", "/review/happy-comecome",
   "/review/komochikon", "/review/rkon", "/review/inakakon", "/review/purekon",
+  "/review/ibj-matching",
   "/about", "/editorial-policy", "/knowledge", "/knowledge/cost",
   "/knowledge/how-to-choose", "/knowledge/flow", "/knowledge/seikon-ritsu",
   "/knowledge/kaiyaku",
