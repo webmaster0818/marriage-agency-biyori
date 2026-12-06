@@ -161,7 +161,7 @@ export default function NacoDoReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           naco-do（ナコード）の口コミ・評判｜料金・返金保証・運営会社を公式情報で確認
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月23日（料金は{feeCheckedOn("naco-do")}、成婚お祝い金は2026年11月15日、実績は2026年10月14日に公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月6日（料金・入会金0円キャンペーンの告知は{feeCheckedOn("naco-do")}、成婚お祝い金は2026年11月15日、実績は2026年10月14日に公式サイトで確認）</p>
 
         <div className="rounded-xl overflow-hidden border border-gray-200 shadow-sm mb-8">
           <img src="/ss-naco-do.jpg" alt="naco-do（ナコード） 公式サイト" className="w-full h-auto" />
@@ -246,7 +246,7 @@ export default function NacoDoReview() {
           officialUrl="https://naco-do.com/"
           feeHead={["項目", "金額", "補足"]}
           feeRows={[
-            ["初期費用", "66,000円", "シンプルプラン（2026年11月21日確認。11/13〜11/23の入会金0円キャンペーンは終了し、2026年11月24日時点で公式トップに告知はありません）"],
+            ["初期費用", "66,000円", "シンプルプラン（2026年12月6日確認）。公式トップでは、入会金33,000円を0円とするキャンペーンの期間延長を告知しています（対象：11月13日〜12月6日に無料面談を予約した方。他キャンペーンとの併用不可・出典：https://naco-do.com/ ・公式2026年12月6日確認）"],
             ["月会費", "16,800円", "シンプルプラン（プレミアムプランは初期費用220,000円・月会費17,600円）"],
             ["成婚料", "0円", ""],
             ["成婚お祝い金（支給）", "シンプルプラン上限1万円／プレミアムプラン上限5万円", "2026年10月22日開始。成婚退会後の所定の手続きが条件で、金額は支払総額の20%まで（出典：https://naco-do.com/ ・2026年11月15日確認）"],

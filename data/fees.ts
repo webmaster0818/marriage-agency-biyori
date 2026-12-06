@@ -54,6 +54,11 @@
  *   ツヴァイ（https://www.zwei.com/price/ ）・オーネット（https://onet.co.jp/service/entry/ ・ /service/entry/prestige/ ）・
  *   マリッジプロ（https://prop-p.com/price/ ）の料金を公式で照合し、FEES・各レビューの料金表の値はすべて一致（金額の変更なし）。4社の FEE_CHECKED を 2026-12-05 に更新。
  *   スマリッジは公式サイトが引き続きメンテナンス表示（11/19 第一報のまま・運営会社ニュースにも続報なし）で料金ページを確認できないため、FEE_CHECKED は 11-15 のまま。
+ * 2026-12-06: naco-do（https://naco-do.com/price ・ /premium）・セブン（https://seven-007.net/price/ ）・Bridalチューリップ（https://bridal-tulip.info/BasicPlan.htm ）・
+ *   ベルロード（https://online.bell-road.com/plan/ の料金表画像）・P!っと縁結び（https://pi-enmusubi.pipjapan.co.jp/plan/ ）・ヒーローマリッジ（https://heromarriage.jp/newplan/ ）・
+ *   パートナーエージェント（https://www.p-a.jp/guide/course/ ）の料金を公式で照合し、FEES・PLAN_FEES の値はすべて一致（金額の変更なし）。7社の FEE_CHECKED を 2026-12-06 に更新。
+ *   naco-do は公式トップで入会金0円キャンペーンの期間延長（対象：11/13〜12/6に無料面談を予約した方）を告知しており、レビューの「終了」の記載を是正。
+ *   スマリッジは公式サイトが引き続きメンテナンス表示（11/19 第一報のまま・運営会社ニュースにも続報なし）で料金ページを確認できないため、FEE_CHECKED は 11-15 のまま。
  *
  * ここを作った理由: このサイトが競合に対して持っている唯一の資産は
  * 「24社の料金を同じ基準で並べたデータ」であるため、各レビューページから
@@ -112,29 +117,29 @@ export const FEES: Fee[] = [
  */
 export type FeeChecked = { date: string; approx?: boolean };
 export const FEE_CHECKED: Record<string, FeeChecked> = {
-  "naco-do": { date: "2026-11-21" },
-  seven: { date: "2026-11-21" },
-  "bridal-tulip": { date: "2026-11-21" },
+  "naco-do": { date: "2026-12-06" },
+  seven: { date: "2026-12-06" },
+  "bridal-tulip": { date: "2026-12-06" },
   "excellence-aoyama": { date: "2026-12-02" },
   // 2026-11-22: スマリッジは /compare/online/ で 2026-11-15 に公式料金を再照合済み（一致）。11/19 からサービス一時停止中で、
   // 11/22 時点は公式サイトがメンテナンス表示のため料金ページを確認できない。最後に確認できた 11-15 を記録する。
   smartread: { date: "2026-11-15" },
-  bellroad: { date: "2026-11-21" },
+  bellroad: { date: "2026-12-06" },
   "nagareyama-otakanomori": { date: "2026-12-04" },
   "mars-cafe": { date: "2026-12-04" },
   "code-for-marriage": { date: "2026-12-02" },
-  pitto: { date: "2026-11-21" },
+  pitto: { date: "2026-12-06" },
   wellsma: { date: "2026-12-04" },
   "niko-bridal": { date: "2026-12-05" },
   "en-konkatsu": { date: "2026-11-27" },
-  "hero-marriage": { date: "2026-11-21" },
+  "hero-marriage": { date: "2026-12-06" },
   musbell: { date: "2026-11-30" },
   zwei: { date: "2026-12-05" },
   onet: { date: "2026-12-05" },
   sunmarie: { date: "2026-12-02" },
   "folli-partner": { date: "2026-12-02" },
   "ibj-members": { date: "2026-11-30" },
-  "partner-agent": { date: "2026-11-21" },
+  "partner-agent": { date: "2026-12-06" },
   fiore: { date: "2026-12-02" },
   "marriage-pro": { date: "2026-12-05" },
   ringbell: { date: "2026-12-04" },
