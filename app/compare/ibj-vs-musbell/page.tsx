@@ -8,10 +8,12 @@ import { feeCheckedOn, rateCheckedOn } from "@/data/fees";
 export const metadata: Metadata = {
   title: "IBJメンバーズとムスベルの比較｜直営と加盟店の違い・成婚までの総額【2026年】",
   description:
-    "IBJメンバーズ（IBJ直営）とムスベル（IBJ含む複数連盟加盟の加盟店）を比較しています。同じIBJネットワークで活動できる2社の直営と加盟店の違い、入会時費用252,450円vs181,500円〜、成婚退会時の総額試算（約677,050円vs約709,500円〜）を公表料金にもとづいて整理しています。",
+    "IBJメンバーズ（IBJ直営）とムスベル（IBJ含む複数連盟加盟の加盟店）を比較しています。同じIBJネットワークで活動できる2社の直営と加盟店の違い、入会時費用308,000円vs181,500円〜、成婚退会時の総額試算（約807,400円vs約709,500円〜）を公表料金にもとづいて整理しています。",
   alternates: { canonical: "/compare/ibj-vs-musbell/" },
 };
 
+// 2026-12-07: IBJメンバーズの料金が12/4の公式サイトリニューアル後に改定（活動サポート費219,450→275,000円・月会費17,050→18,700円・成婚料220,000→275,000円、税込）。
+//   /price と /faq で確認し、総額の試算と「差の方向が逆」の記述を是正。ムスベルは /price/ で一致。
 // 料金は data/fees.ts の値。確認日は FEE_CHECKED から表示する（2026-11-30 に両社公式で再照合し一致：
 // IBJメンバーズ https://www.loungemembers.com/price ・/faq ・/result ・トップの店舗一覧／ムスベル https://www.musbell.co.jp/price/ ・/faq/ ・トップ）。
 // ムスベルの会員数94,763人は公式料金ページの比較表（※2024年10月時点の各社Webサイト掲載会員数）。成婚率の％数値の公表はなく、「仲人推薦は本人申込比で成婚率約5倍」の表記のみ。
@@ -23,16 +25,16 @@ const rows: Row[] = [
   { item: "タイプ", ibj: "ハイブリッド型（婚約までのフルサポート）", musbell: "ハイブリッド型（仲人＋データマッチング）" },
   { item: "出会える会員", ibj: `IBJ登録会員${IBJ_MEMBERS.count}（${IBJ_MEMBERS.asOf}・${IBJ_MEMBERS.checkedOn}にIBJ公式で確認）`, musbell: "IBJに加えJBU・BIU・TMSの4連盟（公式料金ページ掲載の会員数94,763人・2024年10月時点の値）" },
   { item: "店舗", ibj: "全国9店舗（東京・銀座・有楽町・新宿西口・横浜・名古屋・大阪・神戸・福岡）", musbell: "全国に拠点を展開（拠点数は公式サイト参照）" },
-  { item: "初期費用", ibj: "252,450円（登録料33,000円＋活動サポート費219,450円）", musbell: "181,500円〜（初期費用33,000円＋入会金148,500円・カジュアルコース）" },
-  { item: "月会費", ibj: "17,050円", musbell: "16,500円〜（エクセレントコースは17,000円）" },
-  { item: "成婚料", ibj: "220,000円（成婚＝婚約時点）", musbell: "330,000円（成婚退会時・全コース共通）" },
+  { item: "初期費用", ibj: "308,000円（登録料33,000円＋活動サポート費275,000円）", musbell: "181,500円〜（初期費用33,000円＋入会金148,500円・カジュアルコース）" },
+  { item: "月会費", ibj: "18,700円", musbell: "16,500円〜（エクセレントコースは17,000円）" },
+  { item: "成婚料", ibj: "275,000円（成婚＝婚約時点）", musbell: "330,000円（成婚退会時・全コース共通）" },
   { item: "お見合い料", ibj: "公式料金ページに都度課金の記載は確認できず", musbell: "カジュアルコースは11,000円/回（レギュラー・エクセレントは無料）" },
   { item: "成婚実績の公表", ibj: "成婚退会者の割合1/2以上（定義公開・2025年1月〜12月主要コース実績）", musbell: "成婚率の％数値は非公開（「仲人推薦は本人申込比で成婚率約5倍」と公表）" },
 ];
 
 const totals = [
-  { label: "1年活動の総額目安（成婚なし）", ibj: "約457,050円", musbell: "約379,500円〜" },
-  { label: "1年で成婚退会した場合の総額目安", ibj: "約677,050円", musbell: "約709,500円〜" },
+  { label: "1年活動の総額目安（成婚なし）", ibj: "約532,400円", musbell: "約379,500円〜" },
+  { label: "1年で成婚退会した場合の総額目安", ibj: "約807,400円", musbell: "約709,500円〜" },
 ];
 
 const faqs = [
@@ -42,7 +44,7 @@ const faqs = [
   },
   {
     q: "成婚までの総額が安いのはどちらですか？",
-    a: `公表料金ベースの試算では、1年で成婚退会した場合の総額目安はIBJメンバーズ約677,050円（初期252,450円＋月17,050円×12＋成婚料220,000円）、ムスベル約709,500円〜（カジュアルコース：初期181,500円＋月16,500円×12＋成婚料330,000円）で、IBJメンバーズのほうが約3万円低い試算です。一方、成婚前の1年間の負担はムスベル約379,500円〜、IBJメンバーズ約457,050円で、ムスベルのほうが約8万円低くなります。ムスベルのカジュアルコースはお見合い1回ごとに11,000円がかかるため、活動量が多いほどムスベルの総額は増えます（料金は両社とも${musbellChecked === ibjChecked ? `${ibjChecked}に公式サイトで確認` : `IBJメンバーズは${ibjChecked}、ムスベルは${musbellChecked}に公式サイトで確認`}）。正確な総額は、両社の無料相談で見積もりを取って比較してください。`,
+    a: `公表料金ベースの試算では、1年で成婚退会した場合の総額目安はIBJメンバーズ約807,400円（初期308,000円＋月18,700円×12＋成婚料275,000円）、ムスベル約709,500円〜（カジュアルコース：初期181,500円＋月16,500円×12＋成婚料330,000円）で、ムスベルのほうが約10万円低い試算です。成婚前の1年間の負担もムスベル約379,500円〜、IBJメンバーズ約532,400円で、ムスベルのほうが約15万円低くなります。ただし、ムスベルのカジュアルコースはお見合い1回ごとに11,000円がかかるため、1年でお見合いが9回以上になると、成婚時の総額はIBJメンバーズを上回る計算です（当サイトの試算）（料金は両社とも${musbellChecked === ibjChecked ? `${ibjChecked}に公式サイトで確認` : `IBJメンバーズは${ibjChecked}、ムスベルは${musbellChecked}に公式サイトで確認`}）。正確な総額は、両社の無料相談で見積もりを取って比較してください。`,
   },
   {
     q: "直営のIBJメンバーズと加盟店のムスベル、どちらを選ぶべきですか？",
@@ -118,7 +120,7 @@ export default function IbjVsMusbellPage() {
               <tbody>
                 <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">IBJ会員への接点</td><td className="px-4 py-3 text-center" colSpan={2}>同じIBJネットワーク（{IBJ_MEMBERS.count}・{IBJ_MEMBERS.asOf}）で検索・お見合い可能</td></tr>
                 <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">IBJ以外の会員</td><td className="px-4 py-3 text-center">対象外（IBJネットワークのみ）</td><td className="px-4 py-3 text-center">JBU・BIU・TMSの会員にも出会える（一部の連盟は地域により利用不可・別途費用あり）</td></tr>
-                <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">料金の決まり方</td><td className="px-4 py-3 text-center">全店共通（初期252,450円・月17,050円・成婚料220,000円）</td><td className="px-4 py-3 text-center">相談所が独自に設定（3コース：入会時費用181,500円〜484,000円・月16,500円〜17,000円・成婚料330,000円）</td></tr>
+                <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">料金の決まり方</td><td className="px-4 py-3 text-center">全店共通（初期308,000円・月18,700円・成婚料275,000円）</td><td className="px-4 py-3 text-center">相談所が独自に設定（3コース：入会時費用181,500円〜484,000円・月16,500円〜17,000円・成婚料330,000円）</td></tr>
                 <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">サポート</td><td className="px-4 py-3 text-center">カウンセラー1人あたり約60人の担当制・婚約までフルサポート</td><td className="px-4 py-3 text-center">専任仲人の紹介＋データ検索の併用（拠点・担当により特色）</td></tr>
                 <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">実績の公表</td><td className="px-4 py-3 text-center">成婚退会者の割合1/2以上・お見合い実現率94%などを定義とともに公表</td><td className="px-4 py-3 text-center">成婚率の％数値は非公開（仲人推薦は本人申込比で成婚率約5倍と公表）</td></tr>
               </tbody>
@@ -155,7 +157,7 @@ export default function IbjVsMusbellPage() {
             </table>
           </div>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-3">
-            総額は「初期費用＋月会費×12ヶ月＋成婚料」の試算で、2社の料金構造は<strong>差の方向が逆になる</strong>点が特徴です。IBJメンバーズは初期費用252,450円と入会時の負担が大きい一方、成婚料は220,000円です。ムスベルは入会時費用181,500円〜（カジュアルコース）と入会時の負担が小さい一方、成婚料は330,000円と成婚時の負担が大きめです。成婚前の1年間はムスベルが約8万円低く、1年で成婚した場合はIBJメンバーズが約3万円低くなります。ムスベルのカジュアルコースはお見合い料11,000円/回がかかり、レギュラーコースは入会時費用363,000円のため、<strong>想定する活動期間とプラン条件次第で差は変わります</strong>。
+            総額は「初期費用＋月会費×12ヶ月＋成婚料」の試算で、IBJメンバーズは初期費用308,000円と入会時の負担が大きく、成婚料は275,000円です。ムスベルは入会時費用181,500円〜（カジュアルコース）と入会時の負担が小さい一方、成婚料は330,000円と成婚時の負担が大きめです。2026年12月の改定後の料金では、成婚前の1年間はムスベルが約15万円低く、1年で成婚した場合もムスベルが約10万円低くなります（お見合い料を含めない試算。カジュアルコースでお見合いが年9回以上になると、成婚時の総額はIBJメンバーズを上回ります）。ムスベルのカジュアルコースはお見合い料11,000円/回がかかり、レギュラーコースは入会時費用363,000円のため、<strong>想定する活動期間とプラン条件次第で差は変わります</strong>。
           </p>
           <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">
             ※IBJメンバーズは税込・{ibjChecked}公式サイト確認、ムスベルは税込・{musbellChecked}公式サイト確認（カジュアルコース基準）です。成婚実績の表記は{rateCheckedOn("ibj-members")}にIBJメンバーズ公式「実績」ページで確認しています。IBJメンバーズには休会制度（1ヶ月単位・最長3ヶ月・休会中の月会費不要）やクーリングオフ・未活動分返金の制度が公式FAQに明示されています。正確な総額は各社の無料相談での見積もりでご確認ください。
@@ -169,7 +171,7 @@ export default function IbjVsMusbellPage() {
               <li className="flex gap-2"><span className="text-green-500 shrink-0">+</span>「成婚＝婚約」と定義したフルサポートで、婚約まで支援を受けたい</li>
               <li className="flex gap-2"><span className="text-green-500 shrink-0">+</span>成婚退会者の割合1/2以上など、定義が明記された公表実績で選びたい</li>
               <li className="flex gap-2"><span className="text-green-500 shrink-0">+</span>上場企業直営・全店共通料金の分かりやすさを重視したい</li>
-              <li className="flex gap-2"><span className="text-green-500 shrink-0">+</span>成婚料が低め（220,000円）で、1年で成婚した場合の総額も抑えたい</li>
+              <li className="flex gap-2"><span className="text-green-500 shrink-0">+</span>成婚料（275,000円）をムスベル（330,000円）より抑えたい</li>
             </ul>
             <p className="mt-4 text-sm"><Link href="/review/ibj-members/" className="text-[#A08447] underline">IBJメンバーズの評判・料金を詳しく見る</Link></p>
           </div>

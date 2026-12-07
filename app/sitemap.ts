@@ -229,6 +229,8 @@ for (const r of ["/review/ibj-matching", "/review/ibj-members"]) UPDATED[r] = "2
 UPDATED["/review/sunmarie"] = "2026-12-06";
 // 2026-12-06 朝③: 料金7社の公式照合（FEE_CHECKED 12/6）。naco-do はキャンペーン期間延長の是正。料金確認日を FEE_CHECKED から出すページ
 for (const r of ["/review/naco-do", "/review/seven", "/review/partner-agent", "/compare", "/compare/cheap", "/compare/online", "/compare/tulip-vs-musbell"]) UPDATED[r] = "2026-12-06";
+// 2026-12-07 朝③: 料金7社の公式照合（FEE_CHECKED 12/7）。IBJメンバーズは12/4リニューアル後の改定料金に是正（掲載ページ・総額試算）。スマリッジは停止告知継続（12/7確認）
+for (const r of ["", "/review/ibj-members", "/review/en-konkatsu", "/review/musbell", "/review/excellence-aoyama", "/review/code-for-marriage", "/review/sunmarie", "/review/folli-partner", "/review/smartread", "/review/pitto", "/compare", "/compare/cheap", "/compare/ibj-vs-musbell", "/compare/online", "/compare/sunmarie-vs-musbell", "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/mens", "/knowledge/cost", "/knowledge/renmei"]) UPDATED[r] = "2026-12-07";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [

@@ -59,6 +59,11 @@
  *   パートナーエージェント（https://www.p-a.jp/guide/course/ ）の料金を公式で照合し、FEES・PLAN_FEES の値はすべて一致（金額の変更なし）。7社の FEE_CHECKED を 2026-12-06 に更新。
  *   naco-do は公式トップで入会金0円キャンペーンの期間延長（対象：11/13〜12/6に無料面談を予約した方）を告知しており、レビューの「終了」の記載を是正。
  *   スマリッジは公式サイトが引き続きメンテナンス表示（11/19 第一報のまま・運営会社ニュースにも続報なし）で料金ページを確認できないため、FEE_CHECKED は 11-15 のまま。
+ * 2026-12-07: エン婚活エージェント（https://en-konkatsu.com/price/ ・ /faq/ Q58）・ムスベル（https://www.musbell.co.jp/price/ ）・エクセレンス青山（https://www.excellence-aoyama.jp/price.html ）・
+ *   Code For Marriage（https://cf-m.jp/price ）・サンマリエ（https://www.sunmarie.co.jp/price/ ）・東京フォリパートナー（https://folli.jp/price/ ）の料金は公式と一致（金額の変更なし）。
+ *   IBJメンバーズは公式料金ページ（https://www.loungemembers.com/price ）と /faq の「料金はどれぐらいかかりますか？」が、12/4 の公式サイトリニューアル後に
+ *   登録料33,000円＋活動サポート費275,000円（旧219,450円）・月会費18,700円（旧17,050円）・成婚料275,000円（旧220,000円）に変わっていたため是正（改定日の告知は公式に見当たらず）。
+ *   7社の FEE_CHECKED を 2026-12-07 に更新。スマリッジは公式サイトが引き続きメンテナンス表示（11/19 第一報のまま・運営会社ニュースにも続報なし）で、FEE_CHECKED は 11-15 のまま。
  *
  * ここを作った理由: このサイトが競合に対して持っている唯一の資産は
  * 「24社の料金を同じ基準で並べたデータ」であるため、各レビューページから
@@ -101,7 +106,7 @@ export const FEES: Fee[] = [
   { slug: "onet", name: "オーネット", monthly: 13200, initial: 99000, success: null, monthlyText: "月会費13,200円〜24,200円", initialText: "入会時費用99,000円〜143,000円／成婚料はIBJ会員との成婚時のみ220,000円（オーネット会員同士は0円・別途交際サポート料27,500円）", type: "大手・会員数多数" },
   { slug: "sunmarie", name: "サンマリエ", monthly: 18700, initial: 165000, success: 220000, monthlyText: "月会費18,700円", initialText: "入会金33,000円＋初期活動費132,000円／成婚料220,000円", type: "仲人型・1981年創業" },
   { slug: "folli-partner", name: "東京フォリパートナー", monthly: 16500, initial: 110000, success: 250000, monthlyText: "月会費16,500円〜22,000円", initialText: "初期費用110,000円〜250,000円（入会金・登録料＋活動サポート費）／成婚料250,000円〜300,000円", type: "少人数担当・成婚重視" },
-  { slug: "ibj-members", name: "IBJメンバーズ", monthly: 17050, initial: 252450, success: 220000, monthlyText: "月会費17,050円", initialText: "初期費用252,450円／成婚料220,000円", type: "IBJ直営・大手" },
+  { slug: "ibj-members", name: "IBJメンバーズ", monthly: 18700, initial: 308000, success: 275000, monthlyText: "月会費18,700円", initialText: "初期費用308,000円／成婚料275,000円", type: "IBJ直営・大手" },
   { slug: "partner-agent", name: "パートナーエージェント", monthly: 14300, initial: 99000, success: 220000, monthlyText: "月会費14,300円〜26,400円", initialText: "登録料33,000円＋初期費用66,000円〜／成婚料220,000円", type: "成婚重視・コンシェルジュ" },
   { slug: "fiore", name: "FIORE（フィオーレ）", monthly: 5830, initial: 33000, success: null, monthlyText: "月会費5,830円〜17,600円", initialText: "入会登録費33,000円／成婚料0円〜220,000円（コース別）", type: "仲人型＋AI・会員検索" },
   { slug: "marriage-pro", name: "マリッジプロ", monthly: 9000, initial: 80000, success: 180000, monthlyText: "月会費9,000円〜13,000円", initialText: "入会金＋登録料80,000円〜110,000円／成婚料180,000円〜220,000円（プラン別）", type: "IBJ加盟・20代30代専門" },
@@ -120,25 +125,25 @@ export const FEE_CHECKED: Record<string, FeeChecked> = {
   "naco-do": { date: "2026-12-06" },
   seven: { date: "2026-12-06" },
   "bridal-tulip": { date: "2026-12-06" },
-  "excellence-aoyama": { date: "2026-12-02" },
+  "excellence-aoyama": { date: "2026-12-07" },
   // 2026-11-22: スマリッジは /compare/online/ で 2026-11-15 に公式料金を再照合済み（一致）。11/19 からサービス一時停止中で、
   // 11/22 時点は公式サイトがメンテナンス表示のため料金ページを確認できない。最後に確認できた 11-15 を記録する。
   smartread: { date: "2026-11-15" },
   bellroad: { date: "2026-12-06" },
   "nagareyama-otakanomori": { date: "2026-12-04" },
   "mars-cafe": { date: "2026-12-04" },
-  "code-for-marriage": { date: "2026-12-02" },
+  "code-for-marriage": { date: "2026-12-07" },
   pitto: { date: "2026-12-06" },
   wellsma: { date: "2026-12-04" },
   "niko-bridal": { date: "2026-12-05" },
-  "en-konkatsu": { date: "2026-11-27" },
+  "en-konkatsu": { date: "2026-12-07" },
   "hero-marriage": { date: "2026-12-06" },
-  musbell: { date: "2026-11-30" },
+  musbell: { date: "2026-12-07" },
   zwei: { date: "2026-12-05" },
   onet: { date: "2026-12-05" },
-  sunmarie: { date: "2026-12-02" },
-  "folli-partner": { date: "2026-12-02" },
-  "ibj-members": { date: "2026-11-30" },
+  sunmarie: { date: "2026-12-07" },
+  "folli-partner": { date: "2026-12-07" },
+  "ibj-members": { date: "2026-12-07" },
   "partner-agent": { date: "2026-12-06" },
   fiore: { date: "2026-12-02" },
   "marriage-pro": { date: "2026-12-05" },

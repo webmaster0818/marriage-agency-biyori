@@ -329,13 +329,13 @@ const rowsRaw: Row[] = [
     slug: "ibj-members",
     name: "IBJメンバーズ",
     type: "仲人型（IBJ直営）",
-    initial: "252,450円",
-    monthly: "17,050円",
+    initial: "308,000円",
+    monthly: "18,700円",
     omiai: "公式料金ページに都度課金の記載なし",
-    seikon: "220,000円",
-    total1y: "457,050円",
-    totalSeikon: "677,050円",
-    note: "登録料33,000円＋活動サポート費219,450円です。今回比較した24社の中で、総額はムスベルに次いで高い水準です。中途退会時には、未活動分が返金される制度があります。",
+    seikon: "275,000円",
+    total1y: "532,400円",
+    totalSeikon: "807,400円",
+    note: "登録料33,000円＋活動サポート費275,000円です（2026年12月4日の公式サイトのリニューアル後の料金。11月30日の確認時点は活動サポート費219,450円・月会費17,050円・成婚料220,000円）。今回比較した24社の中で、1年総額・成婚込みの総額とも最も高い水準です。中途退会時には、未活動分が返金される制度があります。",
   },
 ];
 const yen = (t: string) => Number(t.replace(/[^0-9]/g, "")) || 0;
@@ -416,7 +416,7 @@ export default function CheapComparePage() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>1年総額の最安はスマリッジの125,400円</strong>で、次いで<strong>セブン結婚相談所の127,400円</strong>です。スマリッジは成婚料0円のため、成婚しても総額は増えません。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>担当者が付く相談所で<strong>「成婚まで」安いのはセブン結婚相談所（成婚込177,400円・成婚料50,000円）とベルロード縁結びサポート（成婚込227,600円・成婚料80,000円）</strong>です。どちらもIBJ加盟で、他のIBJ加盟店の多く（成婚料220,000円）と比べて成婚料が大幅に低い水準です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>⚠️ <strong>「1年総額」と「成婚込み総額」で順位が入れ替わります</strong>。エクセレンス青山は1年総額では{RANK("excellence-aoyama")}位（147,400円）ですが、成婚料220,000円を加えると367,400円になります。一方、ベルロードは1年総額では{RANK("bellroad")}位ですが、成婚込みの総額は227,600円に抑えられます。また、月会費が7千円台でもお見合い料が都度かかる相談所（エクセレンス青山・ブライダルチューリップ）は、活動量に応じて総額が増えます。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>成婚時総額の幅は<strong>12.5万円（スマリッジ）〜67.7万円（IBJメンバーズ）で、差は最大約5.4倍</strong>です。仲人型は費用が高い分、伴走サポートが手厚く、<strong>費用の安さとサポートの手厚さは両立しにくい関係</strong>にあります。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span>成婚時総額の幅は<strong>12.5万円（スマリッジ）〜80.7万円（IBJメンバーズ）で、差は最大約6.4倍</strong>です。仲人型は費用が高い分、伴走サポートが手厚く、<strong>費用の安さとサポートの手厚さは両立しにくい関係</strong>にあります。</span></li>
           </ul>
         </div>
 

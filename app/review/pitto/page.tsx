@@ -433,7 +433,7 @@ export default function PittoReview() {
                 <tr className="border-t border-gray-100 align-top"><td className="px-3 py-2">大手企業運営の安心感</td><td className="px-3 py-2">良い</td><td className="px-3 py-2">3媒体</td><td className="px-3 py-2 text-[#2C2C2C]/75">ピップ株式会社の本体運営で、2024年7月30日に同社が開業を発表しています。</td></tr>
                 <tr className="border-t border-gray-100 align-top"><td className="px-3 py-2">オンラインで全国から活動できる</td><td className="px-3 py-2">良い</td><td className="px-3 py-2">2媒体</td><td className="px-3 py-2 text-[#2C2C2C]/75">無料相談は基本オンラインで、Zoom等のオンラインお見合いに対応しています（公式FAQ）。</td></tr>
                 <tr className="border-t border-gray-100 align-top"><td className="px-3 py-2">対面相談・拠点が限られる</td><td className="px-3 py-2">気になる</td><td className="px-3 py-2">2媒体</td><td className="px-3 py-2 text-[#2C2C2C]/75">対面相談は東京周辺のみです（公式FAQ）。拠点は東京・神田の1か所です。</td></tr>
-                <tr className="border-t border-gray-100 align-top"><td className="px-3 py-2">成婚料が高め</td><td className="px-3 py-2">気になる</td><td className="px-3 py-2">1媒体</td><td className="px-3 py-2 text-[#2C2C2C]/75">成婚料は220,000円（税込）です。当サイトのIBJメンバーズのレビュー（2026年10月14日確認）でも成婚料は220,000円で、同じ金額です。一方、成婚料を低く設定した相談所もあるため、総額で比較することをおすすめします。</td></tr>
+                <tr className="border-t border-gray-100 align-top"><td className="px-3 py-2">成婚料が高め</td><td className="px-3 py-2">気になる</td><td className="px-3 py-2">1媒体</td><td className="px-3 py-2 text-[#2C2C2C]/75">成婚料は220,000円（税込）です。IBJ直営のIBJメンバーズの成婚料は275,000円です（2026年12月7日に公式サイトで確認）。一方、成婚料を低く設定した相談所もあるため、総額で比較することをおすすめします。</td></tr>
               </tbody>
             </table>
           </div>

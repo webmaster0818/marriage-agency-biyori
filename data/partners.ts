@@ -124,7 +124,7 @@ export const PARTNERS: Partner[] = [
     nationwide: false,
     prefs: ["tokyo", "kanagawa", "aichi", "osaka", "hyogo", "fukuoka"],
     area: "全国9店舗（東京・銀座・有楽町・新宿西口・横浜・名古屋・大阪・神戸・福岡）",
-    fee: "登録料33,000円／月会費17,050円／成婚料220,000円（税込）",
+    fee: "登録料33,000円＋活動サポート費275,000円／月会費18,700円／成婚料275,000円（税込）",
     point: `IBJの直営店です。IBJの登録会員${IBJ_MEMBERS.count}（${IBJ_MEMBERS.asOf}）からお相手を探せます。`,
   },
   {
