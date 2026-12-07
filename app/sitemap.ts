@@ -231,6 +231,8 @@ UPDATED["/review/sunmarie"] = "2026-12-06";
 for (const r of ["/review/naco-do", "/review/seven", "/review/partner-agent", "/compare", "/compare/cheap", "/compare/online", "/compare/tulip-vs-musbell"]) UPDATED[r] = "2026-12-06";
 // 2026-12-07 朝③: 料金7社の公式照合（FEE_CHECKED 12/7）。IBJメンバーズは12/4リニューアル後の改定料金に是正（掲載ページ・総額試算）。スマリッジは停止告知継続（12/7確認）
 for (const r of ["", "/review/ibj-members", "/review/en-konkatsu", "/review/musbell", "/review/excellence-aoyama", "/review/code-for-marriage", "/review/sunmarie", "/review/folli-partner", "/review/smartread", "/review/pitto", "/compare", "/compare/cheap", "/compare/ibj-vs-musbell", "/compare/online", "/compare/sunmarie-vs-musbell", "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/mens", "/knowledge/cost", "/knowledge/renmei"]) UPDATED[r] = "2026-12-07";
+// 2026-12-07(2): サンマリエ・naco-do の title 月を【2026年12月】に（施主承認 A）。前に本文の事実を公式で再確認：サンマリエ 22→23店舗（公式 /store/）、naco-do 年齢層「公表なし」→会員データ（2022年12月時点）・インタビュー37→50件・キャンペーン受付終了
+for (const r of ["/review/sunmarie", "/review/naco-do", "/compare/cheap", "/compare/sunmarie-vs-musbell", "/compare", "/compare/online", "/knowledge/seikon-ritsu"]) UPDATED[r] = "2026-12-07";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [

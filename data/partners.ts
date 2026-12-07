@@ -100,7 +100,7 @@ export const PARTNERS: Partner[] = [
     nationwide: false,
     // 2026-10-15: 当サイトのGoogleマップ実測DBにサロンがある県だけに絞った（北海道はサロン未確認のため外した）
     prefs: ["tokyo", "osaka", "kanagawa", "aichi", "fukuoka", "hyogo", "saitama", "chiba", "kyoto", "miyagi", "hiroshima", "shizuoka"],
-    area: "全国22店舗＋オンライン相談",
+    area: "全国23店舗＋オンライン相談",
     fee: "入会金33,000円＋初期活動費132,000円／月会費18,700円／成婚料220,000円（税込）",
     point: "お見合いのセッティングを代行する、仲人型の老舗相談所です。",
   },
