@@ -240,6 +240,8 @@ for (const r of ["/review/sunmarie", "/review/naco-do", "/compare/cheap", "/comp
 // 2026-12-08 朝③: naco-do の「後から費用が発生することはない」（公式の明記として掲載）を公式ドメイン全体・利用規約・料金画像で確認できず削除。
 // 料金8社（マーズカフェ・ウェルスマ・流山・リングベル・niko・ツヴァイ・オーネット・マリッジプロ）は公式と一致（FEE_CHECKED 12/8）。スマリッジは停止告知継続（12/8確認）
 for (const r of ["/review/naco-do", "/review/smartread", "/review/marriage-pro", "/review/ringbell", "/review/mirayu", "/review/partner-agent", "/review/kekkon-hikaku-net", "/review/fiore", "/review/sunmarie", "/compare", "/compare/cheap", "/compare/musbell-vs-ringbell", "/compare/online"]) UPDATED[r] = "2026-12-08";
+// 2026-12-08 12:00: /review/seven/ 会員数（IBJ約10.9万＋SCRUM約6.7万）・LINE特典12月末変更予告・退会FAQ・無料入会説明の実施数を追記
+UPDATED["/review/seven"] = "2026-12-08";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [

@@ -93,7 +93,11 @@ const faqs = [
   },
   {
     q: "退会するときに費用はかかりますか？",
-    a: "退会・成婚退会の手数料として1,800円がかかります。成婚退会の場合は別に成婚料50,000円（プロポーズ・結婚の口約束が成立した時点）が必要です。公式料金ページでは、短期間の退会でも違約金はかからないこと、退会当月の月会費は日割り返金がなく翌月以降分は返金されること、休会制度がないことも記載されています（2026年10月27日確認）。",
+    a: "退会・成婚退会の手数料として1,800円がかかります。成婚退会の場合は別に成婚料50,000円（プロポーズ・結婚の口約束が成立した時点）が必要です。公式料金ページでは、短期間の退会でも違約金はかからないこと、退会当月の月会費は日割り返金がなく翌月以降分は返金されること、休会制度がないことも記載されています。公式の「よくある質問」では、進行中の案件（お見合い・交際）がすべて無くなればいつでも退会でき、来社も不要と案内されています（2026年12月8日確認）。",
+  },
+  {
+    q: "IBJとSCRUMを合わせて何人の会員を検索できますか？",
+    a: "公式の料金ページではIBJ約109,000人・SCRUM約67,000人、公式のお知らせ（2026年12月1日付）ではIBJ約11万人・SCRUM約6.7万人の合計約17万人と案内されています。掲載ページによって数え方の時点が異なるため、当サイトでは両方を併記しています。SCRUMは任意の追加で、IBJと同時に使う場合も申し込みは合わせて月50人までです（2026年12月8日確認）。",
   },
   {
     q: "セブン結婚相談所の入会条件・必要書類を教えてください",
@@ -127,7 +131,7 @@ export default function SevenReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           セブン結婚相談所（結婚相談所セブン）の口コミ・評判｜料金・1年総額・サロンを公式情報で確認
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月27日（成婚実績を公式トップページの画像に掲載されている798組に訂正しました。料金は{feeCheckedOn("seven")}、入会資格は2026年11月14日に<a href="https://seven-007.net/price/" target="_blank" rel="noopener noreferrer" className="underline">公式サイトの料金ページ</a>で再確認し、10月14日確認時から変更はありません。運営会社・サロンの所在地・サポート体制・無料説明会を公式サイトで確認して追記しました）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月8日（公式サイトで、IBJ・SCRUMの会員数、LINE友だち追加特典の2026年12月末の変更予告、退会の手続き、無料入会説明の実施数を確認して追記しました。11月27日に成婚実績を公式トップページの画像に掲載されている798組に訂正しました。料金は{feeCheckedOn("seven")}、入会資格は2026年11月14日に<a href="https://seven-007.net/price/" target="_blank" rel="noopener noreferrer" className="underline">公式サイトの料金ページ</a>で再確認し、10月14日確認時から変更はありません。運営会社・サロンの所在地・サポート体制・無料説明会を公式サイトで確認して追記しました）</p>
 
         <div className="rounded-xl overflow-hidden border border-gray-200 shadow-sm mb-8">
           <img src="/ss-seven.jpg" alt="結婚相談所セブン 公式サイト" className="w-full h-auto" />
@@ -198,7 +202,8 @@ export default function SevenReview() {
                 {([
                   ["五反田サロン", "東京都品川区東五反田2-3-5 五反田中央ビル7階（LiFEREE WORK五反田内）。JR・東急池上線「五反田駅」から徒歩3分、都営浅草線「五反田駅」から徒歩4分。郵送物は梅田サロン宛て"],
                   ["梅田サロン", "大阪市北区梅田1-2-2-300 大阪駅前第2ビル3階303（コモレンタルオフィス307号）。地下鉄谷町線「東梅田駅」・JR「北新地駅」から徒歩2分、地下鉄御堂筋線「梅田駅」から徒歩3分、JR「大阪駅」から徒歩7分"],
-                  ["無料説明会", "オンラインか来社（五反田・梅田）を選択。所要60分ほどで、実際の会員検索と活動の流れを確認できる。予約は公式お問い合わせページの「LINE登録・無料相談」から"],
+                  ["無料説明会", "オンラインか来社（五反田・梅田）を選択。所要60分ほど（早ければ30分ほど）で、実際の会員検索と活動の流れを確認できる。予約は公式お問い合わせページの「LINE登録・無料相談」から"],
+                  ["年末年始の休業", "2026年12月29日〜2027年1月6日（公式お知らせ・2026年11月30日付）"],
                   ["定休日", "火曜・水曜（営業時間は公式サイトに記載なし）"],
                   ["活動開始まで", "提出書類とプロフィール写真がそろえば1週間ほど"],
                   ["お見合いの場所", "ホテルのカフェかZoomで50分前後。日時と場所はスタッフ同士が調整し、お茶代は男性会員の負担"],
@@ -211,6 +216,25 @@ export default function SevenReview() {
           </div>
           <p className="text-xs text-[#8B8580] leading-relaxed">
             出典（2026年11月14日確認）: <a href="https://seven-007.net/company/gotanda/" target="_blank" rel="noopener noreferrer" className="underline">五反田サロン</a>・<a href="https://seven-007.net/company/umeda/" target="_blank" rel="noopener noreferrer" className="underline">梅田サロン</a>・<a href="https://seven-007.net/contact/" target="_blank" rel="noopener noreferrer" className="underline">お問い合わせ</a>・<a href="https://seven-007.net/" target="_blank" rel="noopener noreferrer" className="underline">トップページ</a>・<a href="https://seven-007.net/support/" target="_blank" rel="noopener noreferrer" className="underline">サポート内容</a>（いずれも公式サイト）
+          </p>
+          <h3 className="font-medium text-[#2C2C2C] mt-6 mb-3 tracking-wider">公式が公表している無料入会説明の実施数</h3>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-3">
+            セブン結婚相談所は、公式サイトのお知らせで月ごとの入会説明の実施数を公表していました。当サイトで公表分を一覧にしたものです。2025年7月以降の実施数はお知らせに掲載されていません（2026年12月8日確認）。
+          </p>
+          <div className="overflow-x-auto mb-3">
+            <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
+              <thead>
+                <tr className="bg-[#F5F0EB]"><th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">月</th><th className="px-4 py-3 text-left font-medium text-[#2C2C2C]">実施数（来社・オンラインの合計）</th></tr>
+              </thead>
+              <tbody>
+                {([["2025年3月", "63件"], ["2025年4月", "52件"], ["2025年5月", "55件"], ["2025年6月", "51件"], ["4か月の平均（当サイト計算）", "約55件"]] as [string, string][]).map(([k, v]) => (
+                  <tr className="border-t border-gray-50"><td className="px-4 py-3">{k}</td><td className="px-4 py-3">{v}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-[#8B8580] leading-relaxed">
+            出典: <a href="https://seven-007.net/news/" target="_blank" rel="noopener noreferrer" className="underline">公式サイト お知らせ一覧</a>（各月の「入会説明の実施数」の記事）。いずれの月も、オンライン説明が来社説明をやや上回ったと書かれています。実施数は相談所自身の集計で、当サイトでは検証していません。
           </p>
         </section>
 
@@ -227,7 +251,7 @@ export default function SevenReview() {
                   ["入会者数", "ここ数年は毎月40人前後・年間500人前後が入会（公式「クチコミについて」ページの記載）"],
                   ["加盟連盟", "IBJ・SCRUM（料金ページで活動対象として案内）"],
                   ["担当体制", "男性スタッフ1名・女性スタッフ1名の計2名が専任で担当。サポートの担当は正社員スタッフで、代表は原則として活動サポートには関わらない"],
-                  ["相手の探し方", "①検索して自分から申し込み（月50人まで）②申し込まれは人数無制限 ③共感キーワード検索（30種類以上＋フリーワード）④担当スタッフの紹介 ⑤AIマッチングの紹介。④⑤は定期紹介ではなく、会員が依頼する方式で回数制限なし・無料"],
+                  ["相手の探し方", "①検索して自分から申し込み（月50人まで）②申し込まれは人数無制限 ③共感キーワード検索（30種類以上＋フリーワード）④担当スタッフの紹介 ⑤AIマッチングの紹介。④⑤は定期紹介ではなく、会員が依頼する方式で回数制限なし・無料。①の月50人は、1年間続けると最大600人（当サイトの換算）"],
                   ["成婚の定義", "結婚の口約束・プロポーズが成立した時点"],
                 ] as [string, string][]).map(([k, v]) => (
                   <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 whitespace-nowrap">{k}</td><td className="px-4 py-3">{v}</td></tr>
@@ -258,7 +282,7 @@ export default function SevenReview() {
               <tbody>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">月会費</td><td className="px-4 py-3 text-center">9,800円</td><td className="px-4 py-3 text-center">16,800円</td><td className="px-4 py-3 text-center">9,900円</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">初期費用</td><td className="px-4 py-3 text-center">9,800円</td><td className="px-4 py-3 text-center">66,000円</td><td className="px-4 py-3 text-center">6,600円</td></tr>
-                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">会員数</td><td className="px-4 py-3 text-center">IBJ約10.9万人</td><td className="px-4 py-3 text-center">検索会員数19.1万人（3連盟・2026年11月12日公式確認）</td><td className="px-4 py-3 text-center">約5.1万人</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">会員数</td><td className="px-4 py-3 text-center">IBJ約10.9万人＋SCRUM約6.7万人（SCRUMは任意追加・2026年12月8日公式料金ページ確認）</td><td className="px-4 py-3 text-center">検索会員数19.1万人（3連盟・2026年11月12日公式確認）</td><td className="px-4 py-3 text-center">約5.1万人</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">タイプ</td><td className="px-4 py-3 text-center">担当カウンセラー制</td><td className="px-4 py-3 text-center">オンライン完結型</td><td className="px-4 py-3 text-center">オンライン完結型</td></tr>
                 <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">特徴</td><td className="px-4 py-3 text-center">成婚料50,000円</td><td className="px-4 py-3 text-center">3連盟連携</td><td className="px-4 py-3 text-center">成婚料0円</td></tr>
               </tbody>
@@ -312,7 +336,7 @@ export default function SevenReview() {
             ["SCRUM追加（任意）", "初回3,300円＋月1,500円", "IBJと合わせて申し込みは合計50人まで"],
           ]}
           feeNotes={[
-            "公式サイトのお知らせ（2026年11月1日付）では、LINE友だち追加特典として入会金9,800円・SCRUM追加料3,300円・SCRUM月額加算料1,500円がいずれも0円、IBJオンラインが3か月間無料と案内されています。予告なく終了する場合があるとされています（2026年11月14日確認）。",
+            "公式サイトのお知らせ（2026年12月1日付で再掲）では、LINE友だち追加特典として入会金9,800円・SCRUM追加料3,300円・SCRUM月額加算料1,500円がいずれも0円、IBJオンラインが3か月間無料と案内されています。一度入会すれば退会するまでSCRUM月額加算料0円が続くこと、最低活動期間の定めがないことも記載されています。同じお知らせには「2026年12月末で内容に一部変更あり」とあり、変更後の内容はまだ公表されていません。予告なく終了する場合があるとされているため、入会前に公式サイトで最新の条件を確認してください（2026年12月8日確認）。",
             "上の表は特典を使わない通常料金です。2026年11月23日に公式の料金ページ（https://seven-007.net/price/ ）で、入会金・月会費・成婚料・SCRUM追加・申し込み追加・更新料・退会手数料が上の表と同じであることを再確認しました。",
           ]}
           estimate={[{ label: "IBJのみ・1年で成婚退会", formula: "9,800円＋9,800円×12＋50,000円＋退会手数料1,800円", total: "179,200円" }]}
@@ -339,7 +363,9 @@ export default function SevenReview() {
             { name: "セブン結婚相談所 サポート内容（公式・2026年11月14日確認）", url: "https://seven-007.net/support/" },
             { name: "セブン結婚相談所 クチコミについて（公式・2026年11月14日確認）", url: "https://seven-007.net/greeting/" },
             { name: "セブン結婚相談所 プライバシーポリシー（公式・運営会社の記載）", url: "https://seven-007.net/privacy/" },
-            { name: "セブン結婚相談所 LINE友だち追加特典のお知らせ（公式・2026年11月1日付）", url: "https://seven-007.net/news/5889/" },
+            { name: "セブン結婚相談所 LINE友だち追加特典のお知らせ（公式・2026年12月1日付・2026年12月8日確認）", url: "https://seven-007.net/news/5889/" },
+            { name: "セブン結婚相談所 よくある質問（公式・2026年12月8日確認）", url: "https://seven-007.net/qa/" },
+            { name: "セブン結婚相談所 お知らせ一覧（公式・無料入会説明の実施数・2026年12月8日確認）", url: "https://seven-007.net/news/" },
             { name: "みん評 セブン結婚相談所", url: "https://minhyo.jp/seven-marriagecounselor" },
             { name: "結婚相談所の口コミ評判サイト セブン（2026年10月22日確認）", url: "https://jm-h.com/kuchikomi-seven" },
           ]}
