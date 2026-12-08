@@ -127,7 +127,7 @@ export default function KomochikonReview() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className="px-4 py-3">確認した情報源</th><th className="px-4 py-3">内容</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">公式サイト</td><td className="px-4 py-3">利用者の感想文の掲載はありません。トップの「カップルになられた方」は、年齢・職業・年収・交際成立までの期間のみの掲載です。</td></tr>
-                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70"><a href="https://kachigumilady.com/komochikon-kuchikomi" {...extNofollow} className="underline">勝組婚！（2026年1月4日公開・PR表記あり）</a></td><td className="px-4 py-3">口コミ4件（良い2件・悪い2件）を掲載。良い口コミは「最初から理解のある方と出会える」「仲人が間に入るので安心」、悪い口コミは「大手より登録者が少なく地域によっては出会いが限られる」「担当者によって対応に差がある」という内容です。各口コミの投稿元・投稿日の記載はありません。</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70"><a href="https://kachigumilady.com/komochikon-kuchikomi" {...extNofollow} className="underline">勝組婚！（2025年3月19日公開・2026年1月4日更新・PR表記あり）</a></td><td className="px-4 py-3">口コミ4件（良い2件・悪い2件）を掲載。良い口コミは「最初から理解のある方と出会える」「仲人が間に入るので安心」、悪い口コミは「大手より登録者が少なく地域によっては出会いが限られる」「担当者によって対応に差がある」という内容です。各口コミの投稿元・投稿日の記載はありません。</td></tr>
                   <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70"><a href="https://www.vertu.co.jp/archives/20475" {...extNofollow} className="underline">vertu（PR表記あり）</a></td><td className="px-4 py-3">X（旧Twitter）・Instagram・Facebook・Googleの口コミ・公式サイトを調べた結果、良い口コミ・悪い口コミとも見つからなかったと記載しています。</td></tr>
                 </tbody>
               </table>

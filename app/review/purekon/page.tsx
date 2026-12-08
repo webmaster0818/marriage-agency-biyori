@@ -133,7 +133,7 @@ export default function PurekonReview() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className="px-4 py-3">確認した情報源</th><th className="px-4 py-3">内容</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">公式サイト</td><td className="px-4 py-3">利用者の感想文の掲載はありません。トップの「カップルになられた方」は、年齢・職業・年収・交際成立までの期間のみの掲載です。</td></tr>
-                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70"><a href="https://kachigumilady.com/purekon-hyouban" {...extNofollow} className="underline">勝組婚！（2026年1月4日公開・PR表記あり）</a></td><td className="px-4 py-3">口コミ5件（良い3件・悪い2件）を「勝組婚調査より」として掲載。良い口コミは「同じような状況の会員が多く安心できた」「デート場所も提案してもらえる」など、悪い口コミは「実際の会員数が少なく感じた」「自分から検索できず紹介を待つのみ」という内容です。個々の口コミの投稿元・投稿日の記載はありません。</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70"><a href="https://kachigumilady.com/purekon-hyouban" {...extNofollow} className="underline">勝組婚！（2025年3月5日公開・2026年1月4日更新・PR表記あり）</a></td><td className="px-4 py-3">口コミ5件（良い3件・悪い2件）を「勝組婚調査より」として掲載。良い口コミは「同じような状況の会員が多く安心できた」「デート場所も提案してもらえる」など、悪い口コミは「実際の会員数が少なく感じた」「自分から検索できず紹介を待つのみ」という内容です。個々の口コミの投稿元・投稿日の記載はありません。</td></tr>
                 </tbody>
               </table>
             </div>

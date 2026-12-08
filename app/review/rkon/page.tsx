@@ -124,7 +124,7 @@ export default function RkonReview() {
                 <thead><tr className="bg-[#FAF7F2] text-left"><th className="px-4 py-3">確認した情報源</th><th className="px-4 py-3">内容</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70">公式サイト</td><td className="px-4 py-3">利用者の感想文の掲載はありません。トップの「カップルになられた方」は、年齢・職業・年収・交際成立までの期間のみの掲載です。</td></tr>
-                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70"><a href="https://kachigumilady.com/rkon-hyouban" {...extNofollow} className="underline">勝組婚！（2026年1月4日公開・PR表記あり）</a></td><td className="px-4 py-3">口コミ5件（良い3件・悪い2件）を「勝組婚調査より」として掲載。良い口コミは「同じ境遇の方と出会えた」「趣味の合う方と出会えた」など、悪い口コミは「年齢が上の方が多い」「自分から積極的に探せない」という内容です。個々の口コミの投稿元・投稿日の記載はありません。</td></tr>
+                  <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70"><a href="https://kachigumilady.com/rkon-hyouban" {...extNofollow} className="underline">勝組婚！（2025年2月27日公開・2026年1月4日更新・PR表記あり）</a></td><td className="px-4 py-3">口コミ5件（良い3件・悪い2件）を「勝組婚調査より」として掲載。良い口コミは「同じ境遇の方と出会えた」「趣味の合う方と出会えた」など、悪い口コミは「年齢が上の方が多い」「自分から積極的に探せない」という内容です。個々の口コミの投稿元・投稿日の記載はありません。</td></tr>
                   <tr className="border-t border-gray-50 align-top"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70"><a href="https://www.vertu.co.jp/archives/19091" {...extNofollow} className="underline">vertu（PR表記あり）</a></td><td className="px-4 py-3">Googleの口コミ・X（旧Twitter）・Instagram・Facebook・公式サイトを調べた結果、良い口コミ・悪い口コミとも見つからなかったと記載しています。</td></tr>
                 </tbody>
               </table>
