@@ -66,6 +66,11 @@
  *   7社の FEE_CHECKED を 2026-12-07 に更新。スマリッジは公式サイトが引き続きメンテナンス表示（11/19 第一報のまま・運営会社ニュースにも続報なし）で、FEE_CHECKED は 11-15 のまま。
  * 2026-12-07(2): naco-do（https://naco-do.com/ ・ /price ・ /premium の料金画像）を再照合し、FEES・PLAN_FEES の値は一致（金額の変更なし）。FEE_CHECKED を 2026-12-07 に。
  *   入会金0円キャンペーンは対象（11/13〜12/6に無料面談を予約）の受付期間が終了したため、レビューの記載を「受付期間は終了」に是正。
+ * 2026-12-08: マーズカフェ（https://marzcafe.com/price/ ）・ウェルスマ（https://www.wealsma.com/plan-2/ ・3プラン）・流山おおたかの森（https://n-otakanomori.com/price/ ）・
+ *   リングベル（https://ringbell-marriage.com/price ・3プラン）・nikoブライダル（https://www.niko-bridal.jp/plan ）・ツヴァイ（https://www.zwei.com/price/ ）・
+ *   オーネット（https://onet.co.jp/service/entry/ ・ /service/entry/prestige/ ）・マリッジプロ（https://prop-p.com/price/ ・7プラン）の料金を公式で照合し、
+ *   FEES・PLAN_FEES の値はすべて一致（金額の変更なし）。8社の FEE_CHECKED を 2026-12-08 に更新。
+ *   スマリッジは公式サイトが引き続きメンテナンス表示（11/19 第一報のまま・運営会社 https://www.semo.co.jp/ のお知らせにも続報なし）で、FEE_CHECKED は 11-15 のまま。
  *
  * ここを作った理由: このサイトが競合に対して持っている唯一の資産は
  * 「24社の料金を同じ基準で並べたデータ」であるため、各レビューページから
@@ -132,24 +137,24 @@ export const FEE_CHECKED: Record<string, FeeChecked> = {
   // 11/22 時点は公式サイトがメンテナンス表示のため料金ページを確認できない。最後に確認できた 11-15 を記録する。
   smartread: { date: "2026-11-15" },
   bellroad: { date: "2026-12-06" },
-  "nagareyama-otakanomori": { date: "2026-12-04" },
-  "mars-cafe": { date: "2026-12-04" },
+  "nagareyama-otakanomori": { date: "2026-12-08" },
+  "mars-cafe": { date: "2026-12-08" },
   "code-for-marriage": { date: "2026-12-07" },
   pitto: { date: "2026-12-06" },
-  wellsma: { date: "2026-12-04" },
-  "niko-bridal": { date: "2026-12-05" },
+  wellsma: { date: "2026-12-08" },
+  "niko-bridal": { date: "2026-12-08" },
   "en-konkatsu": { date: "2026-12-07" },
   "hero-marriage": { date: "2026-12-06" },
   musbell: { date: "2026-12-07" },
-  zwei: { date: "2026-12-05" },
-  onet: { date: "2026-12-05" },
+  zwei: { date: "2026-12-08" },
+  onet: { date: "2026-12-08" },
   sunmarie: { date: "2026-12-07" },
   "folli-partner": { date: "2026-12-07" },
   "ibj-members": { date: "2026-12-07" },
   "partner-agent": { date: "2026-12-06" },
   fiore: { date: "2026-12-02" },
-  "marriage-pro": { date: "2026-12-05" },
-  ringbell: { date: "2026-12-04" },
+  "marriage-pro": { date: "2026-12-08" },
+  ringbell: { date: "2026-12-08" },
 };
 
 /** "2026-10-14" → "2026年10月14日"、"2026-06" → "2026年6月" */

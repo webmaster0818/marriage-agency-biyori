@@ -237,6 +237,9 @@ for (const r of ["/review/naco-do", "/review/seven", "/review/partner-agent", "/
 for (const r of ["", "/review/ibj-members", "/review/en-konkatsu", "/review/musbell", "/review/excellence-aoyama", "/review/code-for-marriage", "/review/sunmarie", "/review/folli-partner", "/review/smartread", "/review/pitto", "/compare", "/compare/cheap", "/compare/ibj-vs-musbell", "/compare/online", "/compare/sunmarie-vs-musbell", "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/mens", "/knowledge/cost", "/knowledge/renmei"]) UPDATED[r] = "2026-12-07";
 // 2026-12-07(2): サンマリエ・naco-do の title 月を【2026年12月】に（施主承認 A）。前に本文の事実を公式で再確認：サンマリエ 22→23店舗（公式 /store/）、naco-do 年齢層「公表なし」→会員データ（2022年12月時点）・インタビュー37→50件・キャンペーン受付終了
 for (const r of ["/review/sunmarie", "/review/naco-do", "/compare/cheap", "/compare/sunmarie-vs-musbell", "/compare", "/compare/online", "/knowledge/seikon-ritsu"]) UPDATED[r] = "2026-12-07";
+// 2026-12-08 朝③: naco-do の「後から費用が発生することはない」（公式の明記として掲載）を公式ドメイン全体・利用規約・料金画像で確認できず削除。
+// 料金8社（マーズカフェ・ウェルスマ・流山・リングベル・niko・ツヴァイ・オーネット・マリッジプロ）は公式と一致（FEE_CHECKED 12/8）。スマリッジは停止告知継続（12/8確認）
+for (const r of ["/review/naco-do", "/review/smartread", "/review/marriage-pro", "/review/ringbell", "/review/mirayu", "/review/partner-agent", "/review/kekkon-hikaku-net", "/review/fiore", "/review/sunmarie", "/compare", "/compare/cheap", "/compare/musbell-vs-ringbell", "/compare/online"]) UPDATED[r] = "2026-12-08";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [
