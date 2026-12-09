@@ -121,7 +121,7 @@ export default function FioreReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           結婚相談所フィオーレ（FIORE）の口コミ・評判｜オリコン18件の集計・料金3コース・割引まで
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月2日（料金・割引・解約条件・会員数の内訳・成婚率の注記・店舗数を{feeCheckedOn("fiore")}に公式サイトで再確認。基準の料金は変更なし、店舗数を17店舗から16店舗に訂正し、12月28日までのキャンペーンを追記。料金・割引・解約条件は2026年11月11日にも確認。オリコン顧客満足度の利用者の声18件を同日に集計）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月9日（料金と12月28日までのキャンペーンを{feeCheckedOn("fiore")}に公式の料金ページで再確認し、変更はありません。割引・解約条件・会員数の内訳・成婚率の注記・店舗数は2026年12月2日に公式サイトで再確認し、店舗数を17店舗から16店舗に訂正し、キャンペーンを追記。料金・割引・解約条件は2026年11月11日にも確認。オリコン顧客満足度の利用者の声18件を同日に集計）</p>
 
         <div className="rounded-xl overflow-hidden border border-gray-200 shadow-sm mb-8">
           <img src="/ss-fiore.jpg" alt="FIORE（フィオーレ） 公式サイト" className="w-full h-auto" />

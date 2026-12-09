@@ -246,6 +246,9 @@ for (const r of ["/review/sunmarie", "/review/naco-do", "/compare/cheap", "/comp
 for (const r of ["/review/naco-do", "/review/smartread", "/review/marriage-pro", "/review/ringbell", "/review/mirayu", "/review/partner-agent", "/review/kekkon-hikaku-net", "/review/fiore", "/review/sunmarie", "/compare", "/compare/cheap", "/compare/musbell-vs-ringbell", "/compare/online"]) UPDATED[r] = "2026-12-08";
 // 2026-12-08 12:00: /review/seven/ 会員数（IBJ約10.9万＋SCRUM約6.7万）・LINE特典12月末変更予告・退会FAQ・無料入会説明の実施数を追記
 UPDATED["/review/seven"] = "2026-12-08";
+// 2026-12-09 朝③: 料金7社（フィオーレ・セブン・チューリップ・ベルロード・P!っと・ヒーロー・パートナーエージェント）は公式と一致（FEE_CHECKED 12/9）。
+// ヒーローマリッジは成婚料の割引条件の記載を公式表記に訂正。スマリッジは停止告知継続（12/9確認）。料金確認日を FEE_CHECKED から出すページも更新
+for (const r of ["/review/fiore", "/review/hero-marriage", "/review/smartread", "/review/seven", "/review/partner-agent", "/compare", "/compare/cheap", "/compare/online", "/compare/tulip-vs-musbell"]) UPDATED[r] = "2026-12-09";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [
