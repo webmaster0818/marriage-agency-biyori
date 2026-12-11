@@ -256,6 +256,8 @@ for (const r of ["/review/fiore", "/review/hero-marriage", "/review/smartread", 
 // 2026-12-11 朝③: 料金9社（エン婚活・ムスベル・エクセレンス青山・CFM・サンマリエ・フォリ・IBJメンバーズ・naco-do・ヒーロー）は公式と一致（FEE_CHECKED 12/11）。
 // ヒーローマリッジに公式の乗り換え特典・返金保証の条件6項目を追記。8社のレビュー本文の料金確認日の直書きを FEE_CHECKED 由来に。スマリッジは停止告知継続（12/11確認）
 for (const r of ["/review/ibj-members", "/review/en-konkatsu", "/review/musbell", "/review/excellence-aoyama", "/review/code-for-marriage", "/review/sunmarie", "/review/folli-partner", "/review/naco-do", "/review/hero-marriage", "/review/smartread", "/review/komochikon", "/review/rkon", "/review/inakakon", "/review/purekon", "/compare", "/compare/cheap", "/compare/ibj-vs-musbell", "/compare/online", "/compare/sunmarie-vs-musbell", "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/knowledge/cost"]) UPDATED[r] = "2026-12-11";
+// 2026-12-11 12:00③: パートナーエージェントに公式の入会後プロセス（8段階）・出会い方9種類・入会資格と必要書類（FAQ2）を追記
+for (const r of ["/review/partner-agent"]) UPDATED[r] = "2026-12-11";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [
