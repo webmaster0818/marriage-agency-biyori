@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { feeCheckedOn } from "@/data/fees";
 import Breadcrumb from "@/components/Breadcrumb";
 import FeePosition from "@/components/FeePosition";
 import AuthorBox from "@/components/AuthorBox";
@@ -8,7 +9,7 @@ import BrandStores from "@/components/BrandStores";
 export const metadata = {
   title: "ムスベルの評判・口コミ・料金｜「やばい」と検索される理由を解説【2026年】",
   description:
-    "ムスベルの評判・口コミ・料金を解説しています。3コースの入会時費用181,500円〜484,000円・月会費16,500円〜・成婚料330,000円（2026年11月21日公式確認）と1年総額、「やばい」と検索される理由、4連盟が使える特徴を整理しています。",
+    `ムスベルの評判・口コミ・料金を解説しています。3コースの入会時費用181,500円〜484,000円・月会費16,500円〜・成婚料330,000円（${feeCheckedOn("musbell")}公式確認）と1年総額、「やばい」と検索される理由、4連盟が使える特徴を整理しています。`,
 };
 
 const overview = {
@@ -54,7 +55,7 @@ const cons = [
 const faqs = [
   {
     q: "ムスベルが「やばい」と検索されるのはなぜですか？",
-    a: "「ムスベル やばい」と検索されることがありますが、詐欺的という意味ではなく、成婚料330,000円を含む総額への不安が主な理由と考えられます。ムスベルは全国展開・複数連盟加盟の正規の結婚相談所です。無料相談で料金体系を確認しておくことで、入会後のミスマッチを防げます（料金は2026年11月21日に公式サイトで確認した値です）。",
+    a: `「ムスベル やばい」と検索されることがありますが、詐欺的という意味ではなく、成婚料330,000円を含む総額への不安が主な理由と考えられます。ムスベルは全国展開・複数連盟加盟の正規の結婚相談所です。無料相談で料金体系を確認しておくことで、入会後のミスマッチを防げます（料金は${feeCheckedOn("musbell")}に公式サイトで確認した値です）。`,
   },
   {
     q: "ムスベルの評判・口コミはどうですか？",
@@ -62,7 +63,7 @@ const faqs = [
   },
   {
     q: "ムスベルの料金は総額いくらかかりますか？",
-    a: "公式サイトの料金（税込・2026年11月21日確認）は、カジュアルコースが初期費用33,000円＋入会金148,500円・月会費16,500円・お見合い料11,000円/回、レギュラーコースが初期費用33,000円＋入会金330,000円・月会費16,500円（お見合い料無料）、エクセレントコースが初期費用33,000円＋入会金451,000円・月会費17,000円です。成婚料は全コース共通で330,000円、更新時は更新料55,000円がかかります。カジュアルコースで1年活動して成婚した場合の総額目安は約709,500円（お見合い料を除く）です。",
+    a: `公式サイトの料金（税込・${feeCheckedOn("musbell")}確認）は、カジュアルコースが初期費用33,000円＋入会金148,500円・月会費16,500円・お見合い料11,000円/回、レギュラーコースが初期費用33,000円＋入会金330,000円・月会費16,500円（お見合い料無料）、エクセレントコースが初期費用33,000円＋入会金451,000円・月会費17,000円です。成婚料は全コース共通で330,000円、更新時は更新料55,000円がかかります。カジュアルコースで1年活動して成婚した場合の総額目安は約709,500円（お見合い料を除く）です。`,
   },
   {
     q: "ムスベルの入会条件はありますか？",
@@ -118,7 +119,7 @@ export default function MusbellReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           ムスベルの口コミ・評判｜料金・特徴・サポートを解説
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月21日（料金は2026年11月21日に公式サイトで確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月11日（料金は{feeCheckedOn("musbell")}に公式サイトで確認）</p>
 
         <div className="rounded-xl overflow-hidden border border-gray-200 shadow-sm mb-8">
           <img src="/ss-musbell.jpg" alt="ムスベル 公式サイト" className="w-full h-auto" />
@@ -135,7 +136,7 @@ export default function MusbellReview() {
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：入会時費用181,500円〜＋月会費16,500円〜＋成婚料330,000円。カジュアルコースで1年で成婚した場合の総額目安は<strong>約70.9万円</strong>です（2026年11月21日公式確認・お見合い料を除く試算）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>適している方</strong>：会員数の多さを重視する方、地方在住で対面サポートを受けたい方、仲人とデータ検索を併用したい方に適しています。</span></li>
           </ul>
-          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本ページの料金は2026年11月21日に公式サイトで確認した値（税込）です。会員数は公式サイト掲載の2024年10月時点の値です。ご利用前に、<strong>公式サイトおよび無料相談</strong>にて最新の数値・契約条件をご確認ください。</p>
+          <p className="text-xs text-[#2C2C2C]/50 mt-4 leading-relaxed">※本ページの料金は{feeCheckedOn("musbell")}に公式サイトで確認した値（税込）です。会員数は公式サイト掲載の2024年10月時点の値です。ご利用前に、<strong>公式サイトおよび無料相談</strong>にて最新の数値・契約条件をご確認ください。</p>
         </div>
 
         <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden mb-12">
@@ -244,7 +245,7 @@ export default function MusbellReview() {
               <p className="text-sm text-[#2C2C2C]/70">ムスベルは全国に拠点を持ち、複数の連盟に加盟する正規の結婚相談所です（拠点数・会員数は公式参照）。「やばい」と検索される主な理由は、成婚料を含む総額への不安です。<strong>無料相談で総額（初期費用＋月会費×想定活動月数＋成婚料）の見積もりを確認</strong>しておくことで、入会後のミスマッチを防げます。</p>
             </div>
           </div>
-          <p className="text-xs text-[#2C2C2C]/50 mt-3">※料金は2026年11月21日に公式サイトで確認した値です。契約条件は公式サイトおよび無料相談でご確認ください。</p>
+          <p className="text-xs text-[#2C2C2C]/50 mt-3">※料金は{feeCheckedOn("musbell")}に公式サイトで確認した値です。契約条件は公式サイトおよび無料相談でご確認ください。</p>
         </section>
 
         <section className="mb-12">

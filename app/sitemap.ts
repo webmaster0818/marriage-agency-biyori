@@ -253,6 +253,9 @@ UPDATED["/review/seven"] = "2026-12-08";
 // 2026-12-09 朝③: 料金7社（フィオーレ・セブン・チューリップ・ベルロード・P!っと・ヒーロー・パートナーエージェント）は公式と一致（FEE_CHECKED 12/9）。
 // ヒーローマリッジは成婚料の割引条件の記載を公式表記に訂正。スマリッジは停止告知継続（12/9確認）。料金確認日を FEE_CHECKED から出すページも更新
 for (const r of ["/review/fiore", "/review/hero-marriage", "/review/smartread", "/review/seven", "/review/partner-agent", "/compare", "/compare/cheap", "/compare/online", "/compare/tulip-vs-musbell"]) UPDATED[r] = "2026-12-09";
+// 2026-12-11 朝③: 料金9社（エン婚活・ムスベル・エクセレンス青山・CFM・サンマリエ・フォリ・IBJメンバーズ・naco-do・ヒーロー）は公式と一致（FEE_CHECKED 12/11）。
+// ヒーローマリッジに公式の乗り換え特典・返金保証の条件6項目を追記。8社のレビュー本文の料金確認日の直書きを FEE_CHECKED 由来に。スマリッジは停止告知継続（12/11確認）
+for (const r of ["/review/ibj-members", "/review/en-konkatsu", "/review/musbell", "/review/excellence-aoyama", "/review/code-for-marriage", "/review/sunmarie", "/review/folli-partner", "/review/naco-do", "/review/hero-marriage", "/review/smartread", "/review/komochikon", "/review/rkon", "/review/inakakon", "/review/purekon", "/compare", "/compare/cheap", "/compare/ibj-vs-musbell", "/compare/online", "/compare/sunmarie-vs-musbell", "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/knowledge/cost"]) UPDATED[r] = "2026-12-11";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [

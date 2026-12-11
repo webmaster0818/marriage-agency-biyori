@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { feeCheckedOn } from "@/data/fees";
 import BrandStores from "@/components/BrandStores";
 import { ReviewVoices } from "@/components/ReviewFacts";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -70,7 +71,7 @@ const faqs = [
   },
   {
     q: "お見合い料がかからないコースはありますか？",
-    a: "公式の料金ページ（2026年12月2日確認）では、女性のプライム・エグゼクティブ、男性のエグゼクティブ、男女のラグジュアリーコースで、お見合い料が月4名まで無料です。5名以降は1名5,500円で、男性のラグジュアリーコースのみ1名8,800円です。男性のプライムコースはお見合い料5,500円/回で、無料の対象ではありません。お見合い回数が多くなりそうな方は、スタンダードコースとの総額を比較することをおすすめします。",
+    a: `公式の料金ページ（${feeCheckedOn("excellence-aoyama")}確認）では、女性のプライム・エグゼクティブ、男性のエグゼクティブ、男女のラグジュアリーコースで、お見合い料が月4名まで無料です。5名以降は1名5,500円で、男性のラグジュアリーコースのみ1名8,800円です。男性のプライムコースはお見合い料5,500円/回で、無料の対象ではありません。お見合い回数が多くなりそうな方は、スタンダードコースとの総額を比較することをおすすめします。`,
   },
   {
     q: "20代でも入会しやすいプランはありますか？",
@@ -176,7 +177,7 @@ export default function ExcellenceAoyamaReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           エクセレンス青山の口コミ・評判｜4連盟33万人・料金コース・成婚率の注意点まで検証
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月2日（料金・解約条件・4連盟の会員数・成婚率の注記・キャンペーンを2026年12月2日に公式サイトで再確認し、ラグジュアリーコースのお見合い料を男女別に修正。IBJ公式サイトの口コミ41件のテーマ別集計を追加）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月11日（料金を{feeCheckedOn("excellence-aoyama")}に公式の料金ページで再確認・変更なし。料金・解約条件・4連盟の会員数・成婚率の注記・キャンペーンを2026年12月2日に公式サイトで再確認し、ラグジュアリーコースのお見合い料を男女別に修正。IBJ公式サイトの口コミ41件のテーマ別集計を追加）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-6">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">

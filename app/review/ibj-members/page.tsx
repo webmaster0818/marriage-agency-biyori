@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { feeCheckedOn } from "@/data/fees";
 import { ReviewVoices } from "@/components/ReviewFacts";
 import Breadcrumb from "@/components/Breadcrumb";
 import FeePosition from "@/components/FeePosition";
@@ -11,7 +12,7 @@ import ReviewExtra from "@/components/ReviewExtra";
 export const metadata = {
   title: "IBJメンバーズの口コミ・評判｜オリコン利用者コメント21件をテーマ別に集計・料金・年収基準【2026年10月】",
   description:
-    "IBJメンバーズ（株式会社IBJ直営）の口コミ・評判を、オリコンの利用者コメント21件のテーマ別集計と項目別得点で整理しています。料金（2026年12月7日公式確認）、男性の年収基準、成婚率の定義、IBJ加盟店との違いも掲載しています。",
+    `IBJメンバーズ（株式会社IBJ直営）の口コミ・評判を、オリコンの利用者コメント21件のテーマ別集計と項目別得点で整理しています。料金（${feeCheckedOn("ibj-members")}公式確認）、男性の年収基準、成婚率の定義、IBJ加盟店との違いも掲載しています。`,
 };
 
 const overview = {
@@ -90,7 +91,7 @@ const faqs = [
   },
   {
     q: "IBJメンバーズの1年間の活動費用総額はいくらですか？",
-    a: "初期費用308,000円＋月会費18,700円×12ヶ月＝約532,400円が活動費用の目安です（税込・2026年12月7日に公式サイトで確認した料金）。婚約に至って成婚退会する場合は成婚料275,000円が加わり、総額の目安は約807,400円です。6ヶ月で成婚退会した場合は308,000円＋18,700円×6ヶ月＋275,000円＝695,200円です（公式料金ページの金額から当サイトが計算。2026年12月7日確認）。なお、2026年11月30日の確認時点では登録料33,000円＋活動サポート費219,450円・月会費17,050円・成婚料220,000円でしたが、2026年12月4日の公式サイトのリニューアル後、料金ページとよくあるご質問の金額が変わっています。最新の料金・キャンペーンは無料相談で確認することをおすすめします。",
+    a: `初期費用308,000円＋月会費18,700円×12ヶ月＝約532,400円が活動費用の目安です（税込・${feeCheckedOn("ibj-members")}に公式サイトで確認した料金）。婚約に至って成婚退会する場合は成婚料275,000円が加わり、総額の目安は約807,400円です。6ヶ月で成婚退会した場合は308,000円＋18,700円×6ヶ月＋275,000円＝695,200円です（公式料金ページの金額から当サイトが計算。${feeCheckedOn("ibj-members")}確認）。なお、2026年11月30日の確認時点では登録料33,000円＋活動サポート費219,450円・月会費17,050円・成婚料220,000円でしたが、2026年12月4日の公式サイトのリニューアル後、料金ページとよくあるご質問の金額が変わっています。最新の料金・キャンペーンは無料相談で確認することをおすすめします。`,
   },
   {
     q: "IBJメンバーズの悪い口コミにはどのような内容がありますか？",
@@ -157,7 +158,7 @@ const REVIEW_EXTRA = {
     {
       "seen": "エントリー/アシスト/プライムの3コース・すべてのコースに中途退会時の返金保証・国家公務員割引（初期費用30,000円引き）",
       "source": "駅探PICKS婚活（2022年11月23日更新）",
-      "now": "公式料金ページは登録料33,000円＋活動サポート費275,000円・月会費18,700円・成婚料275,000円の1体系です（2026年12月7日確認）。返金保証・国家公務員割引の記載はありません（中途退会時の未活動分返金は公式FAQに記載）。"
+      "now": `公式料金ページは登録料33,000円＋活動サポート費275,000円・月会費18,700円・成婚料275,000円の1体系です（${feeCheckedOn("ibj-members")}確認）。返金保証・国家公務員割引の記載はありません（中途退会時の未活動分返金は公式FAQに記載）。`
     },
     {
       "seen": "成婚率50.5%（2021年1〜6月の主要コース実績）",
@@ -182,7 +183,7 @@ export default function IbjMembersReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           IBJメンバーズの口コミ・評判｜料金・成婚の定義・加盟店との違いを公式情報で確認
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月7日（料金を2026年12月7日に公式サイトで確認し、改定後の金額に更新。会員数・のりかえ割・お見合い後の流れ・婚約実績を2026年11月20日に公式サイトで確認。入会条件は2026年12月4日の公式サイトのリニューアルに合わせて更新。オリコンの利用者コメント21件のテーマ別集計を追加）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月11日（料金を{feeCheckedOn("ibj-members")}に公式の料金ページで再確認・変更なし。2026年12月7日に公式サイトで確認し、改定後の金額に更新。会員数・のりかえ割・お見合い後の流れ・婚約実績を2026年11月20日に公式サイトで確認。入会条件は2026年12月4日の公式サイトのリニューアルに合わせて更新。オリコンの利用者コメント21件のテーマ別集計を追加）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -190,7 +191,7 @@ export default function IbjMembersReview() {
           </h2>
           <ul className="space-y-2.5 text-sm text-[#2C2C2C]/80 leading-relaxed">
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>運営・形態</strong>：結婚相談所の連盟「IBJ」を運営する株式会社IBJ（東証プライム上場）の<strong>直営の結婚相談所</strong>です。全国9店舗で、IBJの登録会員111,572名（2026年10月時点）からお相手を探せます。</span></li>
-            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：登録料33,000円＋活動サポート費275,000円＋月会費18,700円＋成婚料275,000円（税込・2026年12月7日公式確認）。<strong>1年で婚約・成婚退会した場合の総額目安は約80.7万円</strong>です。</span></li>
+            <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>料金</strong>：登録料33,000円＋活動サポート費275,000円＋月会費18,700円＋成婚料275,000円（税込・{feeCheckedOn("ibj-members")}公式確認）。<strong>1年で婚約・成婚退会した場合の総額目安は約80.7万円</strong>です。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>入会条件</strong>：男性25〜44歳・女性20〜39歳（年収250万円以上）。男性は店舗のエリアと年代に応じた年収基準（400万〜650万円以上）があります。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>口コミの傾向</strong>：オリコンの利用者コメント21件では、担当者の助言・対応を評価する内容が5件と最も多い一方、「気になる点」6件はサポートが受け身だったという内容3件、お見合いが成立しにくかったという内容3件に分かれます（<a href="#review-themes" className="underline text-[#A08447]">テーマ別の集計</a>）。</span></li>
             <li className="flex gap-2"><span className="text-[#A08447] shrink-0">●</span><span><strong>実績の表記</strong>：成婚の定義は「婚約」で、成婚退会者の割合は1/2以上（2025年1〜12月の主要コース実績）です。公式サイトの「成婚率No.1」は、日本マーケティングリサーチ機構による2024年8月の主要8社を対象とした調査（公開情報と関係者へのヒアリングにもとづく比較）が根拠として注記されています。</span></li>
@@ -212,7 +213,7 @@ export default function IbjMembersReview() {
               </div>
             ))}
           </div>
-          <p className="px-6 pb-4 text-xs text-[#2C2C2C]/50 leading-relaxed">※成婚率の定義: 2025年1月〜12月の主要コース実績。全退会者のうち成婚退会者が占める割合（IBJシステム外での成婚を含む）。IBJメンバーズの「成婚」はプロポーズ成功後の「婚約」時点を指します。料金はすべて税込で、2026年12月7日に公式サイトで確認しています（成婚率の公表値は2026年10月24日に公式「実績」ページで確認）。</p>
+          <p className="px-6 pb-4 text-xs text-[#2C2C2C]/50 leading-relaxed">※成婚率の定義: 2025年1月〜12月の主要コース実績。全退会者のうち成婚退会者が占める割合（IBJシステム外での成婚を含む）。IBJメンバーズの「成婚」はプロポーズ成功後の「婚約」時点を指します。料金はすべて税込で、{feeCheckedOn("ibj-members")}に公式サイトで確認しています（成婚率の公表値は2026年10月24日に公式「実績」ページで確認）。</p>
         </div>
 
         <A8Banner ad="ibj-members" />
@@ -245,7 +246,7 @@ export default function IbjMembersReview() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">IBJメンバーズの料金（税込・2026年12月7日公式確認）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">IBJメンバーズの料金（税込・{feeCheckedOn("ibj-members")}公式確認）</h2>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border border-gray-100 rounded-2xl overflow-hidden">
               <thead>
@@ -333,7 +334,7 @@ export default function IbjMembersReview() {
         <ReviewVoices
           name="IBJメンバーズ"
           checkedOn="2026年10月24日"
-          reviewNote="Googleマップでは、IBJメンバーズ9店舗（東京・銀座・有楽町・新宿西口・横浜・名古屋・大阪・神戸・福岡）に計1,444件の口コミがあり、評価は4.7〜4.9（口コミ件数で加重した平均4.72）でした（当サイトが2026年8〜9月に取得。店舗別はページ下部）。料金は登録料33,000円＋活動サポート費275,000円、月会費18,700円、成婚料275,000円（税込・2026年12月7日公式確認）で、1年で成婚退会した場合の単純計算は807,400円です。"
+          reviewNote={`Googleマップでは、IBJメンバーズ9店舗（東京・銀座・有楽町・新宿西口・横浜・名古屋・大阪・神戸・福岡）に計1,444件の口コミがあり、評価は4.7〜4.9（口コミ件数で加重した平均4.72）でした（当サイトが2026年8〜9月に取得。店舗別はページ下部）。料金は登録料33,000円＋活動サポート費275,000円、月会費18,700円、成婚料275,000円（税込・${feeCheckedOn("ibj-members")}公式確認）で、1年で成婚退会した場合の単純計算は807,400円です。`}
           good={[{ text: "担当者の助言が的確・レスポンスが早いなど、担当者の対応を評価する声（5件）", source: "オリコン顧客満足度調査 IBJメンバーズ（利用者コメント21件・2026年10月24日確認）" }, { text: "アプリより効率よく多くの方と会えた、普段出会えない人と出会えたという声（3件）", source: "同上" }, { text: "独身証明書の提出があり、結婚目的の相手と安心して会えたという声（3件）", source: "同上" }]}
           bad={[{ text: "自分から動かないと担当者からの助言がなく、サポートを十分に受けられなかったという声（3件）", source: "オリコン顧客満足度調査 IBJメンバーズ（2026年10月24日確認）" }, { text: "申し込んでもお見合いが成立しにくく、会える人数が少なかったという声（3件）", source: "同上" }]}
           sources={[{ name: "オリコン顧客満足度 IBJメンバーズ", url: "https://life.oricon.co.jp/rank_marriage/company/loungemembers/" }]}

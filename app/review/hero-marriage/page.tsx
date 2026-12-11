@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ReviewVoices } from "@/components/ReviewFacts";
-import { rateCheckedOn } from "@/data/fees";
+import { feeCheckedOn, rateCheckedOn } from "@/data/fees";
 import Breadcrumb from "@/components/Breadcrumb";
 import FeePosition from "@/components/FeePosition";
 import AuthorBox from "@/components/AuthorBox";
@@ -11,7 +11,7 @@ import ReviewExtra from "@/components/ReviewExtra";
 export const metadata = {
   title: "ヒーローマリッジの口コミ・評判｜IBJ口コミ44件の集計・3プランの違い・解約条件【男性専門・2026年11月】",
   description:
-    "男性専門の結婚相談所ヒーローマリッジ（IBJ加盟）の口コミ・評判を、IBJ公式サイトの口コミのテーマ別集計と公式情報で検証しています。初期費用165,000円・月会費14,300円〜・成婚料220,000円（2026年12月9日公式確認）の総額目安、3プランの違い、中途解約の条件を解説します。",
+    `男性専門の結婚相談所ヒーローマリッジ（IBJ加盟）の口コミ・評判を、IBJ公式サイトの口コミのテーマ別集計と公式情報で検証しています。初期費用165,000円・月会費14,300円〜・成婚料220,000円（${feeCheckedOn("hero-marriage")}公式確認）の総額目安、3プランの違い、乗り換え特典と返金保証の条件を解説します。`,
   alternates: { canonical: "/review/hero-marriage/" },
 };
 
@@ -80,7 +80,11 @@ const faqs = [
   },
   {
     q: "ヒーローマリッジの料金は総額いくらかかりますか？",
-    a: "公式公表の料金（税込・2026年12月9日確認）は、入会金165,000円（全プラン共通。ヒーローマリッジ登録費用・IBJシステム登録費用・活動までの事務手続きサポート費用）＋月会費（ライト14,300円／スタンダード16,500円／プロ27,500円）＋成婚料220,000円で、お見合い料は0円です。スタンダードプランで1年活動して成婚した場合の総額目安は約583,000円（165,000＋16,500×12＋220,000）です。ご利用前に、公式サイトおよび無料相談にて最新の料金・契約条件をご確認ください。",
+    a: `公式公表の料金（税込・${feeCheckedOn("hero-marriage")}確認）は、入会金165,000円（全プラン共通。ヒーローマリッジ登録費用・IBJシステム登録費用・活動までの事務手続きサポート費用）＋月会費（ライト14,300円／スタンダード16,500円／プロ27,500円）＋成婚料220,000円で、お見合い料は0円です。スタンダードプランで1年活動して成婚した場合の総額目安は約583,000円（165,000＋16,500×12＋220,000）です。ご利用前に、公式サイトおよび無料相談にて最新の料金・契約条件をご確認ください。`,
+  },
+  {
+    q: "ほかの結婚相談所からの乗り換え特典や、返金保証はありますか？",
+    a: "公式サイトの乗り換えのページ（2026年12月11日確認）では、ほかの結婚相談所に在籍中の方、または退会から6か月以内の方を対象に、入会金165,000円（全プラン共通）が50%OFFの82,500円になる特典を案内しています。在籍していたことが分かるもの（前の相談所の会員証・契約書・退会手続きのメールなど）を無料相談の際に提示する必要があり、ほかの割引・キャンペーンとは併用できません。マッチングアプリからの乗り換えは特典の対象外です。また、公式の料金ページ（2026年12月11日確認）には「1人も会えなかったら返金保証」の記載があり、返金の条件として、入会後の面談①・②の2回を受けている、400件の申し込みをしている、申し込んだ相手の年齢がご自身の年齢の±3歳を対象にしている、申し受けが0件だった、写真の撮り直しを1回実施している、プロフィール文の修正を1回実施している、の6項目（すべてに当てはまる場合に適用）が示されています。返金の対象となる金額と手続きは無料相談で説明すると記載されています。",
   },
   {
     q: "ヒーローマリッジの成婚率はどのくらいですか？",
@@ -96,7 +100,7 @@ const faqs = [
   },
   {
     q: "ヒーローマリッジのライト・スタンダード・プロの違いは何ですか？",
-    a: "公式の料金表（2026年12月9日確認・税込）では、月会費はライト14,300円・スタンダード16,500円・プロ27,500円です。アドバイザーとの定期面談はライトがなし・スタンダードが月1回・プロが月2回、プロコーチ相談はスタンダードとプロで利用でき、LINE相談は全プラン（プロは優先）です。お見合い申込（いいね）の上限は月50件・100件・200件、お相手候補の紹介はプロのみ最大10名、「推し会員」としての表示はスタンダードが最初の2か月・プロが期間中です。入会金165,000円と成婚退会費220,000円は全プラン共通です。",
+    a: `公式の料金表（${feeCheckedOn("hero-marriage")}確認・税込）では、月会費はライト14,300円・スタンダード16,500円・プロ27,500円です。アドバイザーとの定期面談はライトがなし・スタンダードが月1回・プロが月2回、プロコーチ相談はスタンダードとプロで利用でき、LINE相談は全プラン（プロは優先）です。お見合い申込（いいね）の上限は月50件・100件・200件、お相手候補の紹介はプロのみ最大10名、「推し会員」としての表示はスタンダードが最初の2か月・プロが期間中です。入会金165,000円と成婚退会費220,000円は全プラン共通です。`,
   },
   {
     q: "入会に必要な書類は何ですか？",
@@ -151,7 +155,7 @@ const REVIEW_EXTRA = {
   "facts": [
     "公式サイトのトップページには成婚者3人の活動データが掲載されています。E.S.様（33歳・大阪）申込33・申受61・お見合い21・仮交際7（お見合い成立率22.3%）／K.F.様（23歳・愛知）申込84・申受0・お見合い5・仮交際2（同6.0%）／H.T.様（28歳・福岡）申込137・申受2・お見合い18・仮交際6（同13.0%）。在籍の数値はそれぞれ166・152・241（単位の記載なし）。",
     "東京・新宿の拠点「ヒーローベース」は「Now Open 東京・新宿にて営業中」と表記されています（模擬お見合い・身だしなみチェック等）。",
-    "「1人も会えなかったら返金保証」（保証条件あり・詳細は無料相談）の記載があります。",
+    "「1人も会えなかったら返金保証」の記載があり、公式の料金ページに返金の条件6項目（2026年12月11日確認・本文の「乗り換え特典と返金保証の条件」に掲載）が示されています。返金の対象となる金額と手続きは無料相談で説明するとされています。",
     "プロカメラマン撮影・撮影A/Bテスト・プロフィール作成は無料で、リアル模擬お見合いは3,000円、買物同行は入会時1回無料です。",
     "グループ累計支援男性数45,000人以上、IBJ AWARD 5期連続受賞を掲げています（自社公称・2026年11月11日確認。10月14日の確認時点は46,000人以上の表記でした）。"
   ]
@@ -167,7 +171,7 @@ export default function HeroMarriageReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           ヒーローマリッジの口コミ・評判｜料金・成婚実績を公式情報で検証
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月9日（料金・プラン別の内容を2026年12月9日に公式の料金ページで再確認・変更なし。成婚料の割引の条件を公式の表記（当社主催イベントでIBJ会員以外の方と結婚が決まった場合は50%）に合わせて訂正。料金は2026年11月21日にも確認。料金・プラン別の内容・中途解約の条件・入会書類を2026年11月11日に公式サイトと特定商取引法の表記で確認。IBJの口コミ件数は11月11日、テーマ別集計と受賞歴は10月23日に確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月11日（料金・プラン別の内容を{feeCheckedOn("hero-marriage")}に公式の料金ページで再確認・変更なし。公式の乗り換え特典と返金保証の条件6項目を2026年12月11日に確認して追記。2026年12月9日には成婚料の割引の条件を公式の表記（当社主催イベントでIBJ会員以外の方と結婚が決まった場合は50%）に合わせて訂正しました。料金は2026年11月21日にも確認。料金・プラン別の内容・中途解約の条件・入会書類を2026年11月11日に公式サイトと特定商取引法の表記で確認。IBJの口コミ件数は11月11日、テーマ別集計と受賞歴は10月23日に確認）</p>
 
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">
           <h2 className="text-base font-medium text-[#A08447] mb-4 tracking-widest flex items-center gap-2">
@@ -238,7 +242,7 @@ export default function HeroMarriageReview() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">料金プランと総額の目安（税込・2026年11月21日公式再確認）</h2>
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">料金プランと総額の目安（税込・{feeCheckedOn("hero-marriage")}公式再確認）</h2>
           <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
             初期費用と成婚料は全プラン共通で、月会費が3プランに分かれています。お見合い料は0円のため、<strong>初期費用＋月会費×活動月数＋成婚料</strong>で総額を見積もれます。
           </p>
@@ -258,6 +262,43 @@ export default function HeroMarriageReview() {
           </div>
           <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">
             ※金額はすべて税込・2026年11月11日に公式サイトの料金ページ（/newplan/）と特定商取引法の表記で確認した公表値です（10月14日の確認時から変更なし。2026年11月21日に料金ページで再確認し、変更はありません）。公式の料金ページでも、スタンダードで12か月活動して成婚した場合の総額を583,000円と示しています。2026年10月23日にIBJの相談所ページでも、スタンダードプランの初期費用165,000円・月会費16,500円・成婚料220,000円・お見合い料0円が同額で掲載されていることを確認しました。契約は6ヶ月ごとの自動更新、契約書面受領日から8日以内はクーリングオフ可能とされています。プランごとのサポート内容の違い・中途解約時の精算条件は、無料相談および契約書面にてご確認ください。相場との比較は<Link href="/knowledge/cost/" className="underline text-[#A08447]">料金相場の解説</Link>も参考になります。
+          </p>
+        </section>
+
+        <section className="mb-12">
+          <h2 className="text-xl font-light mb-6 border-l-4 border-[#A08447] pl-4 tracking-widest">乗り換え特典と返金保証の条件（2026年12月11日公式確認）</h2>
+          <h3 className="font-medium text-[#A08447] mb-3 tracking-wider">ほかの結婚相談所からの乗り換え特典</h3>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-4">
+            公式サイトの乗り換えのページでは、ほかの結婚相談所からの乗り換えで<strong>入会金（全プラン共通）165,000円が50%OFFの82,500円</strong>になる特典を案内しています（税込。月額費・成婚退会費は通常どおり）。公式に記載された条件は次のとおりです。
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border border-gray-100 rounded-lg overflow-hidden">
+              <tbody>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2] whitespace-nowrap">対象の方</td><td className="px-4 py-3">ほかの結婚相談所に在籍中の方、または退会から6か月以内の方（マッチングアプリからの乗り換えは対象外）</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2] whitespace-nowrap">対象プラン</td><td className="px-4 py-3">ライト・スタンダード・プロのすべて</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2] whitespace-nowrap">確認されるもの</td><td className="px-4 py-3">前の相談所の会員証、契約書、退会の手続きのメールなど、在籍していたことが分かるもの（無料相談のときに提示）</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2] whitespace-nowrap">申し込み方法</td><td className="px-4 py-3">無料相談の申し込みフォームの「婚活アドバイザーに当日聞きたい質問等」の欄に「乗り換え診断」と記入</td></tr>
+                <tr className="border-t border-gray-50"><td className="px-4 py-3 font-medium text-[#2C2C2C]/70 bg-[#FAF7F2] whitespace-nowrap">注意</td><td className="px-4 py-3">ほかの割引・キャンペーンとの併用は不可。特典の内容は予告なく変更・終了する場合があると記載されています</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-[#2C2C2C]/50 leading-relaxed mb-6">
+            ※出典：<a href="https://heromarriage.jp/change/" target="_blank" rel="nofollow noopener noreferrer" className="underline">ヒーローマリッジ公式「ほかの結婚相談所からの乗り換え」</a>（2026年12月11日確認）。公式の料金ページでは、入会金165,000円の内訳を入会金33,000円・登録料66,000円・活動サポート料66,000円と示しており、本ページの初期費用165,000円と同じ金額です。
+          </p>
+          <h3 className="font-medium text-[#A08447] mb-3 tracking-wider">「1人も会えなかったら返金保証」の条件</h3>
+          <p className="text-sm text-[#2C2C2C]/80 leading-relaxed mb-3">
+            公式の料金ページには、返金の条件として次の6項目が示されており、<strong>すべてに当てはまる場合に適用</strong>されます。
+          </p>
+          <ol className="list-decimal pl-6 space-y-1.5 text-sm text-[#2C2C2C]/80 leading-relaxed mb-3">
+            <li>オリエンテーション面談：入会後の面談①・②の2回を受けている</li>
+            <li>申し込み数：400件の申し込みをしている</li>
+            <li>申し込んだ相手の年齢：ご自身の年齢の±3歳を対象にしている</li>
+            <li>申し受け：0件だった</li>
+            <li>写真の撮り直し：1回実施している</li>
+            <li>プロフィール文の修正：1回実施している</li>
+          </ol>
+          <p className="text-xs text-[#2C2C2C]/50 leading-relaxed">
+            ※出典：<a href="https://heromarriage.jp/newplan/" target="_blank" rel="nofollow noopener noreferrer" className="underline">ヒーローマリッジ公式「料金・プラン」</a>（2026年12月11日確認）。返金の対象となる金額と手続きは無料相談で説明すると記載されており、公式サイト上では確認できませんでした。申し込み数の400件をいつまでに満たす必要があるかの期間の記載もないため、プランごとの申込上限（月50件・100件・200件）との関係を含め、無料相談と契約書面でご確認ください。
           </p>
         </section>
 

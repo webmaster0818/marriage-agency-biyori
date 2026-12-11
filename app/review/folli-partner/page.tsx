@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { feeCheckedOn } from "@/data/fees";
 import BrandStores from "@/components/BrandStores";
 import { ReviewVoices } from "@/components/ReviewFacts";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -11,7 +12,7 @@ import ReviewExtra from "@/components/ReviewExtra";
 export const metadata = {
   title: "東京フォリパートナーの口コミ・評判｜IBJ口コミ87件をテーマ別に集計・成婚率71.5%の定義・5コース料金【2026年10月】",
   description:
-    "東京フォリパートナー（IBJ加盟の仲人型）の口コミ・評判を、IBJ公式サイトの口コミ87件（平均4.8）の全件テーマ別集計と低評価2件の内容、エキテンの掲載状況で整理しています。5コースの料金（2026年12月2日公式確認）・申込上限・紹介人数、成婚率71.5%（自社公称）の定義、解約条件も掲載しています。",
+    `東京フォリパートナー（IBJ加盟の仲人型）の口コミ・評判を、IBJ公式サイトの口コミ87件（平均4.8）の全件テーマ別集計と低評価2件の内容、エキテンの掲載状況で整理しています。5コースの料金（${feeCheckedOn("folli-partner")}公式確認）・申込上限・紹介人数、成婚率71.5%（自社公称）の定義、解約条件も掲載しています。`,
 };
 
 const overview = {
@@ -186,7 +187,7 @@ export default function FolliPartnerReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           東京フォリパートナーの口コミ・評判｜成婚率71.5%の算出定義・5コース料金・No.1表記の読み方を検証
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月2日（料金・申込上限・紹介人数・成婚率の算出期間は2026年12月2日、受賞歴は2026年10月21日に公式サイトで確認。IBJ公式サイトの口コミ87件のテーマ別集計を追加）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月11日（料金を{feeCheckedOn("folli-partner")}に公式の料金ページで再確認・変更なし。料金・申込上限・紹介人数・成婚率の算出期間は2026年12月2日、受賞歴は2026年10月21日に公式サイトで確認。IBJ公式サイトの口コミ87件のテーマ別集計を追加）</p>
 
         {/* 結論box */}
         <div className="bg-[#FAF7F2] border border-[#E5DCCF] rounded-2xl p-6 sm:p-7 mb-10">

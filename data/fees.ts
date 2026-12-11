@@ -77,6 +77,14 @@
  *   料金を公式で照合し、FEES・PLAN_FEES の値はすべて一致（金額の変更なし）。7社の FEE_CHECKED を 2026-12-09 に更新。
  *   ヒーローマリッジのレビューの料金表にあった成婚料の割引の記載を、公式の条件（当社主催イベントでIBJ会員以外の方と結婚が決まった場合は50%）に合わせて訂正。
  *   スマリッジは公式サイトが引き続きメンテナンス表示（11/19 第一報のまま・運営会社 https://www.semo.co.jp/ のお知らせにも続報なし）で、FEE_CHECKED は 11-15 のまま。
+ * 2026-12-11: エン婚活エージェント（https://en-konkatsu.com/price/ ・ /faq/ Q58）・ムスベル（https://www.musbell.co.jp/price/ ・3コース）・
+ *   エクセレンス青山（https://www.excellence-aoyama.jp/price.html ・男女別コース）・Code For Marriage（https://cf-m.jp/price ・3プラン）・
+ *   サンマリエ（https://www.sunmarie.co.jp/price/ ）・東京フォリパートナー（https://folli.jp/price/ ・5コース）・
+ *   IBJメンバーズ（https://www.loungemembers.com/price ：登録料33,000円＋活動サポート費275,000円・月会費18,700円・成婚料275,000円）・
+ *   naco-do（https://naco-do.com/price ・ /premium の料金画像の代替テキスト）・ヒーローマリッジ（https://heromarriage.jp/newplan/ ・ /help-tradelaw/ ）の料金を
+ *   公式で照合し、FEES・各レビューの料金表の値はすべて一致（金額の変更なし）。9社の FEE_CHECKED を 2026-12-11 に更新。
+ *   ヒーローマリッジのレビューに、公式の乗り換え特典（https://heromarriage.jp/change/ ）と返金保証の条件6項目（/newplan/）を追記。
+ *   スマリッジは公式サイトが引き続きメンテナンス表示（11/19 第一報のまま・運営会社 https://www.semo.co.jp/ のお知らせにも続報なし）で、FEE_CHECKED は 11-15 のまま。
  *
  * ここを作った理由: このサイトが競合に対して持っている唯一の資産は
  * 「24社の料金を同じ基準で並べたデータ」であるため、各レビューページから
@@ -135,28 +143,28 @@ export const FEES: Fee[] = [
  */
 export type FeeChecked = { date: string; approx?: boolean };
 export const FEE_CHECKED: Record<string, FeeChecked> = {
-  "naco-do": { date: "2026-12-07" },
+  "naco-do": { date: "2026-12-11" },
   seven: { date: "2026-12-09" },
   "bridal-tulip": { date: "2026-12-09" },
-  "excellence-aoyama": { date: "2026-12-07" },
+  "excellence-aoyama": { date: "2026-12-11" },
   // 2026-11-22: スマリッジは /compare/online/ で 2026-11-15 に公式料金を再照合済み（一致）。11/19 からサービス一時停止中で、
   // 11/22 時点は公式サイトがメンテナンス表示のため料金ページを確認できない。最後に確認できた 11-15 を記録する。
   smartread: { date: "2026-11-15" },
   bellroad: { date: "2026-12-09" },
   "nagareyama-otakanomori": { date: "2026-12-08" },
   "mars-cafe": { date: "2026-12-08" },
-  "code-for-marriage": { date: "2026-12-07" },
+  "code-for-marriage": { date: "2026-12-11" },
   pitto: { date: "2026-12-09" },
   wellsma: { date: "2026-12-08" },
   "niko-bridal": { date: "2026-12-08" },
-  "en-konkatsu": { date: "2026-12-07" },
-  "hero-marriage": { date: "2026-12-09" },
-  musbell: { date: "2026-12-07" },
+  "en-konkatsu": { date: "2026-12-11" },
+  "hero-marriage": { date: "2026-12-11" },
+  musbell: { date: "2026-12-11" },
   zwei: { date: "2026-12-08" },
   onet: { date: "2026-12-08" },
-  sunmarie: { date: "2026-12-07" },
-  "folli-partner": { date: "2026-12-07" },
-  "ibj-members": { date: "2026-12-07" },
+  sunmarie: { date: "2026-12-11" },
+  "folli-partner": { date: "2026-12-11" },
+  "ibj-members": { date: "2026-12-11" },
   "partner-agent": { date: "2026-12-09" },
   fiore: { date: "2026-12-09" },
   "marriage-pro": { date: "2026-12-08" },

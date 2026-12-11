@@ -188,7 +188,7 @@ export default function EnKonkatsuReview() {
         <h1 className="text-2xl sm:text-3xl font-light mb-8 tracking-wider text-[#2C2C2C]">
           エン婚活エージェントの口コミ・評判｜料金・返金保証・利用者の声の傾向
         </h1>
-        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年11月27日（料金は{feeCheckedOn("en-konkatsu")}、全額返金保証規約・よくある質問は{ruleCheckedOn("en-konkatsu")}、成婚率の表記は{rateCheckedOn("en-konkatsu")}に公式サイトで確認。{ruleCheckedOn("en-konkatsu")}に全額返金保証規約の条件・対象外となる7つの場合・返金時期、よくある質問の紹介人数・提供エリア、料金・累計成婚数の表記を公式サイトで照合し、変更がないことを確認）</p>
+        <p className="text-xs text-[#8B8580] mb-6">最終更新: 2026年12月11日（料金は{feeCheckedOn("en-konkatsu")}、全額返金保証規約・よくある質問は{ruleCheckedOn("en-konkatsu")}、成婚率の表記は{rateCheckedOn("en-konkatsu")}に公式サイトで確認。{ruleCheckedOn("en-konkatsu")}に全額返金保証規約の条件・対象外となる7つの場合・返金時期、よくある質問の紹介人数・提供エリア、料金・累計成婚数の表記を公式サイトで照合し、変更がないことを確認）</p>
 
         <div className="rounded-xl overflow-hidden border border-gray-200 shadow-sm mb-8">
           <img src="/ss-en-konkatsu.jpg" alt="エン婚活エージェント 公式サイト" className="w-full h-auto" />
