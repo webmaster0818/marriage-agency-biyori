@@ -131,7 +131,7 @@ const rowsRaw: Row[] = [
     seikon: fmtYen(mpW.success),
     total1y: fmtYen(y1(mpW)),
     totalSeikon: fmtYen(y1(mpW) + mpW.success),
-    note: `誰でも選べる女性プラン（入会金50,000円＋登録料50,000円）を基準としています。男性プランは初期費用${fmtYen(mpM.initial)}・月会費${fmtYen(mpM.monthly)}・成婚料${fmtYen(mpM.success)}で、1年で成婚した場合は${fmtYen(y1(mpM) + mpM.success)}です。28歳以下の女性向けのU-28プラン、東京・神奈川・千葉・埼玉・愛知・大阪・京都の方とお見合いをしない方向けの地方プラン、乗換えプランなど、条件付きでより安いプランがあります。`,
+    note: `誰でも選べる女性プラン（入会金50,000円＋登録料50,000円）を基準としています。男性プランは初期費用${fmtYen(mpM.initial)}・月会費${fmtYen(mpM.monthly)}・成婚料${fmtYen(mpM.success)}で、1年で成婚した場合は${fmtYen(y1(mpM) + mpM.success)}です。28歳以下の女性向けのU-28プラン、東京・神奈川・千葉・埼玉・愛知・大阪・京都の方とお見合いをしない方向けの地方プランなど、条件付きでより安いプランがあります。`,
   },
   {
     slug: "wellsma",

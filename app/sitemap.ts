@@ -262,6 +262,9 @@ for (const r of ["/review/fiore", "/review/hero-marriage", "/review/smartread", 
 for (const r of ["/review/ibj-members", "/review/en-konkatsu", "/review/musbell", "/review/excellence-aoyama", "/review/code-for-marriage", "/review/sunmarie", "/review/folli-partner", "/review/naco-do", "/review/hero-marriage", "/review/smartread", "/review/komochikon", "/review/rkon", "/review/inakakon", "/review/purekon", "/compare", "/compare/cheap", "/compare/ibj-vs-musbell", "/compare/online", "/compare/sunmarie-vs-musbell", "/compare/musbell-vs-ringbell", "/compare/tulip-vs-musbell", "/knowledge/cost"]) UPDATED[r] = "2026-12-11";
 // 2026-12-11 12:00③: パートナーエージェントに公式の入会後プロセス（8段階）・出会い方9種類・入会資格と必要書類（FAQ2）を追記
 for (const r of ["/review/partner-agent"]) UPDATED[r] = "2026-12-11";
+// 2026-12-12 朝③: 料金10社（マーズカフェ・ウェルスマ・流山・リングベル・niko・ツヴァイ・オーネット・マリッジプロ・チューリップ・セブン）を公式で照合（FEE_CHECKED 12/12）。
+// マリッジプロは公式 price の 12/11 更新で乗換えプランの掲載がなくなったため外した。8社のレビュー本文の料金確認日の直書きを FEE_CHECKED 由来に。スマリッジ停止告知継続（12/12確認）
+for (const r of ["/review/marriage-pro", "/review/wellsma", "/review/nagareyama-otakanomori", "/review/ringbell", "/review/niko-bridal", "/review/zwei", "/review/onet", "/review/bridal-tulip", "/review/seven", "/review/smartread", "/compare", "/compare/cheap", "/compare/online", "/compare/tulip-vs-musbell", "/compare/musbell-vs-ringbell", "/knowledge/renmei"]) UPDATED[r] = "2026-12-12";
 // 2026-10-21: 打ち手3（10/21再計測で動かず）＝TOP・/compare/・/compare/cheap/ から各レビューへのアンカーを「社名＋口コミ・評判」に
 
 const STATIC_ROUTES = [

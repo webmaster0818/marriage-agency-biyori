@@ -85,6 +85,14 @@
  *   公式で照合し、FEES・各レビューの料金表の値はすべて一致（金額の変更なし）。9社の FEE_CHECKED を 2026-12-11 に更新。
  *   ヒーローマリッジのレビューに、公式の乗り換え特典（https://heromarriage.jp/change/ ）と返金保証の条件6項目（/newplan/）を追記。
  *   スマリッジは公式サイトが引き続きメンテナンス表示（11/19 第一報のまま・運営会社 https://www.semo.co.jp/ のお知らせにも続報なし）で、FEE_CHECKED は 11-15 のまま。
+ * 2026-12-12: マーズカフェ（https://marzcafe.com/price/ ・3コース）・ウェルスマ（https://www.wealsma.com/plan-2/ ・3プラン）・流山おおたかの森（https://n-otakanomori.com/price/ ）・
+ *   リングベル（https://ringbell-marriage.com/price ・3プラン）・nikoブライダル（https://www.niko-bridal.jp/plan ・2プラン）・ツヴァイ（https://www.zwei.com/price/ ・2プラン、headless で取得）・
+ *   オーネット（https://onet.co.jp/service/entry/ ・ /service/entry/prestige/ ）・マリッジプロ（https://prop-p.com/price/ ）の料金を公式で照合し、FEES の値はすべて一致。
+ *   8社の FEE_CHECKED を 2026-12-12 に更新。マリッジプロは公式 price ページが 2026-12-11 に更新され、乗換えプラン（男性・女性）の掲載がなくなったため
+ *   PLAN_FEES とレビュー・/compare/cheap/ の記載から外した（男性・女性・U-28・地方・パパママキッズ婚活の5プランは金額一致）。
+ *   あわせて Bridalチューリップ（https://bridal-tulip.info/BasicPlan.htm ・3プランと入会金の内訳・ /Trial.htm ）・セブン（https://seven-007.net/price/ ）も公式と一致し、FEE_CHECKED を 2026-12-12 に。
+ *   両社と上記のうちマーズカフェを除く7社（マーズカフェ・ベルロードは 0:00 受け皿強化の10日ルール対象のため据え置き）のレビュー本文に残っていた料金確認日の直書きを feeCheckedOn() 由来にした。
+ *   スマリッジは公式サイトが引き続きメンテナンス表示（11/19 第一報のまま・運営会社 https://www.semo.co.jp/ のお知らせにも続報なし）で、FEE_CHECKED は 11-15 のまま。
  *
  * ここを作った理由: このサイトが競合に対して持っている唯一の資産は
  * 「24社の料金を同じ基準で並べたデータ」であるため、各レビューページから
@@ -144,31 +152,31 @@ export const FEES: Fee[] = [
 export type FeeChecked = { date: string; approx?: boolean };
 export const FEE_CHECKED: Record<string, FeeChecked> = {
   "naco-do": { date: "2026-12-11" },
-  seven: { date: "2026-12-09" },
-  "bridal-tulip": { date: "2026-12-09" },
+  seven: { date: "2026-12-12" },
+  "bridal-tulip": { date: "2026-12-12" },
   "excellence-aoyama": { date: "2026-12-11" },
   // 2026-11-22: スマリッジは /compare/online/ で 2026-11-15 に公式料金を再照合済み（一致）。11/19 からサービス一時停止中で、
   // 11/22 時点は公式サイトがメンテナンス表示のため料金ページを確認できない。最後に確認できた 11-15 を記録する。
   smartread: { date: "2026-11-15" },
   bellroad: { date: "2026-12-09" },
-  "nagareyama-otakanomori": { date: "2026-12-08" },
-  "mars-cafe": { date: "2026-12-08" },
+  "nagareyama-otakanomori": { date: "2026-12-12" },
+  "mars-cafe": { date: "2026-12-12" },
   "code-for-marriage": { date: "2026-12-11" },
   pitto: { date: "2026-12-09" },
-  wellsma: { date: "2026-12-08" },
-  "niko-bridal": { date: "2026-12-08" },
+  wellsma: { date: "2026-12-12" },
+  "niko-bridal": { date: "2026-12-12" },
   "en-konkatsu": { date: "2026-12-11" },
   "hero-marriage": { date: "2026-12-11" },
   musbell: { date: "2026-12-11" },
-  zwei: { date: "2026-12-08" },
-  onet: { date: "2026-12-08" },
+  zwei: { date: "2026-12-12" },
+  onet: { date: "2026-12-12" },
   sunmarie: { date: "2026-12-11" },
   "folli-partner": { date: "2026-12-11" },
   "ibj-members": { date: "2026-12-11" },
   "partner-agent": { date: "2026-12-09" },
   fiore: { date: "2026-12-09" },
-  "marriage-pro": { date: "2026-12-08" },
-  ringbell: { date: "2026-12-08" },
+  "marriage-pro": { date: "2026-12-12" },
+  ringbell: { date: "2026-12-12" },
 };
 
 /** "2026-10-14" → "2026年10月14日"、"2026-06" → "2026年6月" */
@@ -368,8 +376,7 @@ export const PLAN_FEES: PlanFee[] = [
   { slug: "marriage-pro", plan: "地方プラン", initial: 95000, monthly: 9000, perOmiai: 0, perKosai: null, success: 220000 },
   // 2026-11-20: 同じ公式ページ（https://prop-p.com/price/ ）で乗換えプラン2種とパパママキッズ婚活を確認して追加。既存4プランの値も同日に再確認（変更なし）。
   // 交際成立時の費用は料金表に項目がない（記載なし）ため perKosai は null。パパママキッズ婚活は登録料・月会費が「無料」、お見合い料3,000円、紹介件数10件。
-  { slug: "marriage-pro", plan: "乗換え男性プラン", initial: 80000, monthly: 11000, perOmiai: 0, perKosai: null, success: 220000, eligibility: "1年以内にIBJ日本結婚相談所連盟に所属していた方" },
-  { slug: "marriage-pro", plan: "乗換え女性プラン", initial: 70000, monthly: 9800, perOmiai: 0, perKosai: null, success: 200000, eligibility: "1年以内にIBJ日本結婚相談所連盟に所属していた方" },
+  // 2026-12-12: 公式 price ページ（2026-12-11 更新）に乗換えプラン（男性・女性）の掲載がなくなったため PLAN_FEES から外した（公式ドメイン内の検索でも料金の記載なし）。
   { slug: "marriage-pro", plan: "パパママキッズ婚活", initial: 30000, monthly: 0, perOmiai: 3000, perKosai: null, success: 200000, eligibility: "18歳以下のお子様と同居のシングルマザー・シングルファーザーの方" },
   // ringbell: 公式「料金プラン」ページ（2026-10-26確認・税込）。2026-12-04: 12/1 改定（ハイブリッド入会金119,800円・月会費18,700円／コミットメント月会費22,000円）を公式で確認して反映（施主 mi26rock 12/4「新料金に直して」）。お見合い料なし（公式FAQ）。
   { slug: "ringbell", plan: "ベーシック", initial: 55000, monthly: 17600, perOmiai: 0, perKosai: null, success: 109800 },
